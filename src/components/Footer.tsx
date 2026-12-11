@@ -1,7 +1,7 @@
 import { useTranslations } from 'next-intl';
 import { useLocale } from 'next-intl';
 
-export default function Footer() {
+export default function Footer({ parkName = 'Parque Nacional Camino de Cruces' }: { parkName?: string }) {
   const t = useTranslations('footer');
   const locale = useLocale();
   const prefix = `/${locale}`;
@@ -19,7 +19,7 @@ export default function Footer() {
           <div className="max-w-md">
             <h3 className="font-display text-lg font-semibold mb-1" style={{ color: 'var(--text-primary)' }}>
               <a href={prefix} className="hover:underline" style={{ color: 'var(--text-primary)' }}>
-                Parque Nacional Camino de Cruces
+                {parkName}
               </a>
             </h3>
             <p className="text-xs mb-4" style={{ color: 'var(--text-muted)' }}>

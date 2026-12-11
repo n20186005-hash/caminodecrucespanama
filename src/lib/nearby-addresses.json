@@ -1,0 +1,242 @@
+{
+  "soberania": {
+    "en": "Gamboa, Panama",
+    "zh": "巴拿马甘博阿一带"
+  },
+  "summit": {
+    "en": "Km 18, Omar Torrijos Herrera Avenue, Ancón",
+    "zh": "安孔区奥马尔·托里霍斯·埃雷拉大道 18 公里处"
+  },
+  "metropolitano": {
+    "en": "Juan Pablo II Avenue, Panama City",
+    "zh": "巴拿马城胡安·巴勃罗二世大道"
+  },
+  "chagres": {
+    "en": "Panamá and Colón provinces",
+    "zh": "巴拿马省与科隆省"
+  },
+  "gamboa": {
+    "en": "Gamboa, Colón Province, Panama",
+    "zh": "巴拿马科隆省甘博阿"
+  },
+  "gatun-lake": {
+    "en": "Panama Canal watershed",
+    "zh": "巴拿马运河流域"
+  },
+  "miraflores": {
+    "en": "Miraflores, Panama",
+    "zh": "巴拿马米拉弗洛雷斯"
+  },
+  "agua-clara": {
+    "en": "Golf Street, Colón",
+    "zh": "科隆高尔夫街"
+  },
+  "centenario": {
+    "en": "Culebra Cut, Panama Canal",
+    "zh": "巴拿马运河库莱布拉水道"
+  },
+  "americas": {
+    "en": "Between Balboa and Veracruz, Panama",
+    "zh": "巴拿马巴尔博亚与韦拉克鲁斯之间"
+  },
+  "barro-colorado": {
+    "en": "Gatún Lake, Panama",
+    "zh": "巴拿马加通湖"
+  },
+  "amador": {
+    "en": "Amador, Panama City",
+    "zh": "巴拿马城阿马多尔"
+  },
+  "biomuseo": {
+    "en": "Amador Causeway, Panama City",
+    "zh": "巴拿马城阿马多尔堤道"
+  },
+  "punta-culebra": {
+    "en": "Naos Island, Panama City",
+    "zh": "巴拿马城瑙斯岛"
+  },
+  "ancon": {
+    "en": "Ancón, Panama City",
+    "zh": "巴拿马城安孔区"
+  },
+  "panama-viejo": {
+    "en": "Fiftieth Anniversary Avenue, Panama City",
+    "zh": "巴拿马城五十周年大道"
+  },
+  "casco-antiguo": {
+    "en": "San Felipe, Panama City",
+    "zh": "巴拿马城圣费利佩区"
+  },
+  "museo-del-canal": {
+    "en": "Independence Square, San Felipe",
+    "zh": "圣费利佩区独立广场"
+  },
+  "teatro-nacional": {
+    "en": "Avenue B, San Felipe",
+    "zh": "圣费利佩区 B 大道"
+  },
+  "plaza-francia": {
+    "en": "Las Bóvedas, San Felipe",
+    "zh": "圣费利佩区拉斯博韦达斯"
+  },
+  "catedral-metropolitana": {
+    "en": "Independence Square, San Felipe",
+    "zh": "圣费利佩区独立广场"
+  },
+  "mercado-mariscos": {
+    "en": "Balboa Avenue, Panama City",
+    "zh": "巴拿马城巴尔博亚大道"
+  },
+  "cinta-costera": {
+    "en": "Balboa Avenue, Panama City",
+    "zh": "巴拿马城巴尔博亚大道"
+  },
+  "museo-mola": {
+    "en": "José de Obaldía Street, San Felipe",
+    "zh": "圣费利佩区何塞·德奥瓦尔迪亚街"
+  },
+  "museo-libertad": {
+    "en": "Amador, Panama City",
+    "zh": "巴拿马城阿马多尔"
+  },
+  "portobelo": {
+    "en": "Portobelo Bay, Colón",
+    "zh": "科隆省波托韦洛湾"
+  },
+  "san-lorenzo": {
+    "en": "Mouth of the Chagres River, Colón",
+    "zh": "科隆省查格雷斯河口"
+  },
+  "iglesia-san-felipe": {
+    "en": "Central Portobelo, Colón",
+    "zh": "科隆省波托韦洛镇中心"
+  },
+  "gatun-dam": {
+    "en": "Gatún, Colón",
+    "zh": "科隆省加通"
+  },
+  "monumento-goethals": {
+    "en": "Balboa, Panama City",
+    "zh": "巴拿马城巴尔博亚"
+  },
+  "rainforest-discovery": {
+    "en": "Pipeline Road, Gamboa",
+    "zh": "甘博阿输油管道步道"
+  },
+  "canal-interactivo": {
+    "en": "Central Avenue and Second Street, Santiago de Veraguas",
+    "zh": "贝拉瓜斯省圣地亚哥，中央大道与第二街交叉口"
+  },
+  "edificio-administracion": {
+    "en": "Balboa, Ancón, Panama City",
+    "zh": "巴拿马城安孔区巴尔博亚"
+  },
+  "pipeline-road": {
+    "en": "Gamboa entrance, Soberanía National Park",
+    "zh": "索韦拉尼亚国家公园甘博阿入口"
+  },
+  "sendero-plantacion": {
+    "en": "Omar Torrijos Road, Soberanía National Park",
+    "zh": "索韦拉尼亚国家公园奥马尔·托里霍斯公路"
+  },
+  "sendero-el-charco": {
+    "en": "Omar Torrijos Road, Soberanía National Park",
+    "zh": "索韦拉尼亚国家公园奥马尔·托里霍斯公路"
+  },
+  "achiote": {
+    "en": "Achiote, west of the canal, Colón",
+    "zh": "科隆省运河西侧阿乔特"
+  },
+  "punta-galeta": {
+    "en": "Punta Galeta, Colón",
+    "zh": "科隆省蓬塔加莱塔"
+  },
+  "altos-campana": {
+    "en": "Capira, Panamá Oeste",
+    "zh": "西巴拿马省卡皮拉"
+  },
+  "pedro-miguel": {
+    "en": "Pedro Miguel, Panama",
+    "zh": "巴拿马佩德罗米格尔"
+  },
+  "gatun-locks": {
+    "en": "Gatún, Colón",
+    "zh": "科隆省加通"
+  },
+  "puente-atlantico": {
+    "en": "Atlantic entrance to the Panama Canal, Colón",
+    "zh": "科隆省巴拿马运河大西洋入口"
+  },
+  "corte-culebra": {
+    "en": "Between Pedro Miguel and Gamboa, Panama Canal",
+    "zh": "巴拿马运河佩德罗米格尔至甘博阿之间"
+  },
+  "lago-alajuela": {
+    "en": "Upper Chagres River watershed, Panama",
+    "zh": "巴拿马查格雷斯河上游流域"
+  },
+  "represa-madden": {
+    "en": "Chagres River, south end of Lake Alajuela",
+    "zh": "阿拉胡埃拉湖南端查格雷斯河"
+  },
+  "fuerte-sherman": {
+    "en": "Sherman, Colón",
+    "zh": "科隆省谢尔曼"
+  },
+  "fort-davis": {
+    "en": "José Dominador Bazán, Colón",
+    "zh": "科隆省何塞·多米纳多尔·巴赞"
+  },
+  "ferrocarril-panama": {
+    "en": "Corozal, Ancón, Panama City",
+    "zh": "巴拿马城安孔区科罗萨尔"
+  },
+  "taboga": {
+    "en": "Gulf of Panama, off Amador",
+    "zh": "巴拿马湾，阿马多尔外海"
+  },
+  "veracruz": {
+    "en": "Veracruz, Arraiján District, Panamá Oeste",
+    "zh": "西巴拿马省阿赖汉区韦拉克鲁斯"
+  },
+  "humedales-costa-del-este": {
+    "en": "Costa del Este, Panama City",
+    "zh": "巴拿马城东海岸区"
+  },
+  "parque-omar": {
+    "en": "Vía Porras, San Francisco, Panama City",
+    "zh": "巴拿马城圣弗朗西斯科区波拉斯大道"
+  },
+  "parque-andres-bello": {
+    "en": "Vía Argentina, El Cangrejo, Panama City",
+    "zh": "巴拿马城埃尔坎格雷霍街区阿根廷大道"
+  },
+  "plaza-5-mayo": {
+    "en": "Calidonia, Panama City",
+    "zh": "巴拿马城卡利多尼亚区"
+  },
+  "museo-afroantillano": {
+    "en": "24th Street East, El Marañón, Panama City",
+    "zh": "巴拿马城埃尔马拉尼翁街区东二十四街"
+  },
+  "antigua-estacion-ferrocarril": {
+    "en": "5 de Mayo Square, Calidonia, Panama City",
+    "zh": "巴拿马城卡利多尼亚区五月五日广场"
+  },
+  "monumento-martires": {
+    "en": "Former Balboa High School, Balboa, Panama City",
+    "zh": "巴拿马城巴尔博亚区原巴尔博亚高中"
+  },
+  "aduana-portobelo": {
+    "en": "Central Portobelo, Colón",
+    "zh": "科隆省波托韦洛镇中心"
+  },
+  "punta-chame": {
+    "en": "Punta Chame, Panamá Oeste",
+    "zh": "西巴拿马省蓬塔查梅"
+  },
+  "parque-nacional-portobelo": {
+    "en": "Portobelo District, Colón",
+    "zh": "科隆省波托韦洛区"
+  }
+}

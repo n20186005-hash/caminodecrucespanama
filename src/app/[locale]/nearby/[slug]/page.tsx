@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 import NearbyLayout from '@/components/NearbyLayout';
 import { routing, type Locale } from '@/i18n/routing';
-import { groups, nearbyLabels, nearbyPlaces, nearbySource, nearbyTitle, placeMap, placeRatings, routeAlternates, visitDetails } from '@/lib/nearby';
+import { groups, nearbyAddress, nearbyLabels, nearbyParkName, nearbyPlaces, nearbySource, nearbyTitle, placeMap, placeRatings, routeAlternates, visitDetails } from '@/lib/nearby';
 import { SITE } from '@/lib/site';
 import photos from '@/lib/nearby-photos.json';
 import guides from '@/lib/nearby-guides.json';
@@ -76,6 +76,7 @@ export default async function NearbyDetail({ params }: Props) {
   setRequestLocale(locale);
 
   const name = place.name[locale];
+  const address = nearbyAddress(place, locale);
   const guide = enhancedGuides[slug];
   const planning = planFor(slug);
   const history = (guide ?? context[slug]).history[locale];
@@ -101,7 +102,7 @@ export default async function NearbyDetail({ params }: Props) {
   const link = 'font-medium underline underline-offset-4 text-[var(--accent)]';
   const url = routeAlternates(detailPath(slug))[locale];
   const questions = [
-    [labels.questions.location[locale], place.address, mapLabel(locale, name), map],
+    [labels.questions.location[locale], address, mapLabel(locale, name), map],
     [labels.questions.access[locale], place.access[locale]],
     [labels.questions.see[locale], place.description[locale]],
     [labels.questions.reviews[locale], '', labels.readReviews[locale], map],
@@ -125,13 +126,13 @@ export default async function NearbyDetail({ params }: Props) {
         image: guide?.photo && photo
           ? [new URL(photo.file, SITE.url).href, new URL(guide.photo.file, SITE.url).href]
           : photo && new URL(photo.file, SITE.url).href,
-        address: place.address,
+        address: address,
         hasMap: map,
       },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: SITE.fullName, item: `${SITE.url}/${locale}/` },
+          { '@type': 'ListItem', position: 1, name: nearbyParkName[locale], item: `${SITE.url}/${locale}/` },
           { '@type': 'ListItem', position: 2, name: nearbyTitle[locale], item: routeAlternates('/nearby/')[locale] },
           { '@type': 'ListItem', position: 3, name, item: url },
         ],
@@ -175,7 +176,7 @@ export default async function NearbyDetail({ params }: Props) {
         <dl className="grid grid-cols-[max-content_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-xl border p-4"
           style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
           <dt className="font-medium">{headings.type[locale]}</dt><dd>{planning.type[locale]}</dd>
-          <dt className="font-medium">{labels.address[locale]}</dt><dd>{place.address}</dd>
+          <dt className="font-medium">{labels.address[locale]}</dt><dd>{address}</dd>
           {operator && <><dt className="font-medium">{labels.operator[locale]}</dt><dd><a className={link} href={source.url}>{operator}</a></dd></>}
           <dt className="font-medium">{labels.hours[locale]}</dt><dd>{hours}</dd>
           <dt className="font-medium">{labels.admission[locale]}</dt><dd>{admission}</dd>
@@ -240,7 +241,7 @@ export default async function NearbyDetail({ params }: Props) {
       </GuideSection>
 
       <GuideSection heading={headings.works[locale]}>
-        <p>{place.address}</p>
+        <p>{address}</p>
         <a className={link} href={map}>{mapLabel(locale, name)}</a>
       </GuideSection>
 

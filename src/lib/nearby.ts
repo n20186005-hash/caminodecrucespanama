@@ -1,9 +1,12 @@
 import type { Locale } from '@/i18n/routing';
 import { SITE } from '@/lib/site';
 import places from './nearby-places.json';
+import addresses from './nearby-addresses.json';
 import ratings from './nearby-ratings.json';
 
 const localized = (es: string, en: string, zh: string) => ({ es, en, zh });
+
+export const nearbyParkName = localized(SITE.fullName, 'Camino de Cruces National Park', '克鲁塞斯古道国家公园');
 
 export const nearbyTitle = localized('Lugares para visitar cerca', 'Nearby attractions', '周边景点');
 
@@ -81,6 +84,11 @@ export const sources: Record<string, { url: string; operator?: Record<Locale, st
 
 export const nearbyPlaces = places;
 export type NearbyPlace = (typeof nearbyPlaces)[number];
+
+export function nearbyAddress(place: NearbyPlace, locale: Locale) {
+  if (locale === 'es') return place.address;
+  return addresses[place.slug as keyof typeof addresses][locale];
+}
 
 export function nearbySource(place: NearbyPlace) {
   return sources[place.source] ?? sources.tour;
