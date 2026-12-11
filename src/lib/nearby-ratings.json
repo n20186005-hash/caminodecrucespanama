@@ -48,5 +48,116 @@
     "id": "ChIJ4wqZ56uorI8RfuGqpupdnf8",
     "rating": 4.8,
     "count": 1339
+  },
+  "soberania": {
+    "rating": 4.6,
+    "count": 2361,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/14279"
+  },
+  "metropolitano": {
+    "rating": 4.6,
+    "count": 5554,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/14281/parque-natural-metropolitano"
+  },
+  "gatun-lake": {
+    "rating": 4.6,
+    "count": 531,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/14274"
+  },
+  "agua-clara": {
+    "rating": 4.7,
+    "count": 1108,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/4186373/centro-de-visitantes-agua-clara"
+  },
+  "biomuseo": {
+    "rating": 4.6,
+    "count": 9802,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/23373/biomuseo"
+  },
+  "ancon": {
+    "rating": 4.7,
+    "count": 467,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/23364"
+  },
+  "museo-del-canal": {
+    "rating": 4.6,
+    "count": 3671,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/14277/panama-canal-museum"
+  },
+  "catedral-metropolitana": {
+    "rating": 4.8,
+    "count": 1877,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/23366/metropolitan-cathedral-basilica-of-santa-maria-the-ancient"
+  },
+  "museo-mola": {
+    "rating": 4.9,
+    "count": 944,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/1750382/museo-de-la-mola-mumo"
+  },
+  "san-lorenzo": {
+    "rating": 4.7,
+    "count": 2418,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/place/details/281948/castillo-de-san-lorenzo-real-de-chagres"
+  },
+  "mercado-mariscos": {
+    "rating": 4.2,
+    "count": 15828,
+    "source": "wanderlog",
+    "url": "https://wanderlog.com/es/place/details/163060/mercado-de-mariscos"
+  },
+  "gamboa": {
+    "id": "ChIJr2VinStfq48RXoXmkVOdEdg",
+    "rating": 4.9,
+    "count": 7
+  },
+  "centenario": {
+    "id": "ChIJK5YLyUSnrI8RVxElQJfj0Lw",
+    "rating": 4.5,
+    "count": 993
+  },
+  "amador": {
+    "id": "ChIJ63hfBSuvrI8RGf4v4xrSgiM",
+    "rating": 4.8,
+    "count": 947
+  },
+  "casco-antiguo": {
+    "rating": 4.4,
+    "count": 12120,
+    "source": "tripadvisor",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294480-d317494-Reviews-Casco_Viejo-Panama_City_Panama_Province.html"
+  },
+  "americas": {
+    "rating": 4.1,
+    "count": 1831,
+    "source": "tripadvisor",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294480-d300289-Reviews-Bridge_of_the_Americas-Panama_City_Panama_Province.html"
+  },
+  "cinta-costera": {
+    "rating": 4.6,
+    "count": 1852,
+    "source": "tripadvisor",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294480-d4341815-Reviews-Cinta_Costera-Panama_City_Panama_Province.html"
+  },
+  "museo-libertad": {
+    "rating": 4.2,
+    "count": 9,
+    "source": "tripadvisor",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g294480-d19357292-Reviews-Museo_de_la_Libertad-Panama_City_Panama_Province.html"
+  },
+  "portobelo": {
+    "rating": 3,
+    "count": 1,
+    "source": "tripadvisor",
+    "url": "https://www.tripadvisor.com/Attraction_Review-g1637879-d24043803-Reviews-Complejo_De_Fuertes_De_Portobelo_Panama-Portobelo_Colon_Province.html"
   }
 }

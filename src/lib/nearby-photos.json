@@ -1,9 +1,27 @@
 {
+  "achiote": {
+    "file": "/nearby/achiote.webp",
+    "source": "https://www.panama-real-estate.com/a/janettsantiago/propiedad/46826/",
+    "width": 768,
+    "height": 423
+  },
+  "aduana-portobelo": {
+    "file": "/nearby/aduana-portobelo.webp",
+    "source": "https://es.tourismpanama.com/blog/post/top-actividades-para-conocer-la-cultura-congos/",
+    "width": 1200,
+    "height": 800
+  },
   "agua-clara": {
     "file": "/nearby/agua-clara.webp",
     "source": "https://www.marlonitorres.com/blog/2018/02/01/agua-clara-locks-visitor-center-at-the-panama-canal",
     "width": 1000,
     "height": 749
+  },
+  "altos-campana": {
+    "file": "/nearby/altos-campana.webp",
+    "source": "https://elsiglo.com.pa/panama/nacionales/parque-nacional-altos-de-campana-celebra-59-anos-con-actividades-AD14062893",
+    "width": 700,
+    "height": 393
   },
   "amador": {
     "file": "/nearby/amador.webp",
@@ -23,6 +41,12 @@
     "width": 1200,
     "height": 900
   },
+  "antigua-estacion-ferrocarril": {
+    "file": "/nearby/antigua-estacion-ferrocarril.webp",
+    "source": "https://www.prensa.com/vivir/visitas-guiadas-al-publico-para-conocer-los-avances-de-la-restauracion-del-museo-antropologico-reina-torres-de-arauz/",
+    "width": 1112,
+    "height": 676
+  },
   "barro-colorado": {
     "file": "/nearby/barro-colorado.webp",
     "source": "https://stri.si.edu/facility/barro-colorado",
@@ -34,6 +58,12 @@
     "source": "https://commons.wikimedia.org/wiki/File:Biomuseo_rear_stereo_pair_R.agr_%28cropped%29.jpg",
     "width": 1200,
     "height": 782
+  },
+  "canal-interactivo": {
+    "file": "/nearby/canal-interactivo.webp",
+    "source": "https://lemon.com.co/portfolio-item/museo-interactivo-del-canal-de-panama/",
+    "width": 960,
+    "height": 720
   },
   "casco-antiguo": {
     "file": "/nearby/casco-antiguo.webp",
@@ -65,6 +95,36 @@
     "width": 1200,
     "height": 900
   },
+  "corte-culebra": {
+    "file": "/nearby/corte-culebra.webp",
+    "source": "https://www.nationalgeographic.com/history/article/140815-panama-canal-culebra-cut-lake-gatun-focus",
+    "width": 1200,
+    "height": 900
+  },
+  "edificio-administracion": {
+    "file": "/nearby/edificio-administracion.webp",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAdministration_Building%2C_Panama_Canal.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "ferrocarril-panama": {
+    "file": "/nearby/ferrocarril-panama.webp",
+    "source": "https://goldenfrog.net/photos_jose_canal.htm",
+    "width": 700,
+    "height": 525
+  },
+  "fort-davis": {
+    "file": "/nearby/fort-davis.webp",
+    "source": "https://en.wikipedia.org/wiki/Panama_Canal_Zone",
+    "width": 1200,
+    "height": 800
+  },
+  "fuerte-sherman": {
+    "file": "/nearby/fuerte-sherman.webp",
+    "source": "https://livefree2travelslow.com/2022/09/07/shelter-bay-marina-and-the-history-of-fort-sherman-by-the-helmsmistress/",
+    "width": 1200,
+    "height": 900
+  },
   "gamboa": {
     "file": "/nearby/gamboa.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Gamboa_and_the_Canal_%28Jan_2003%29.jpg",
@@ -83,11 +143,29 @@
     "width": 880,
     "height": 495
   },
+  "gatun-locks": {
+    "file": "/nearby/gatun-locks.webp",
+    "source": "https://www.getyourguide.com/gatun-locks-l230598/",
+    "width": 800,
+    "height": 530
+  },
+  "humedales-costa-del-este": {
+    "file": "/nearby/humedales-costa-del-este.webp",
+    "source": "https://panama-wildlife.blogspot.com/2014/10/lifes-beach-shorebirds-photos-in-costa.html",
+    "width": 800,
+    "height": 534
+  },
   "iglesia-san-felipe": {
     "file": "/nearby/iglesia-san-felipe.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Iglsia_San_Felipe.JPG",
     "width": 1200,
     "height": 900
+  },
+  "lago-alajuela": {
+    "file": "/nearby/lago-alajuela.webp",
+    "source": "https://www.travelpulse.ca/news/destinations/travelpulse-canada-on-location-what-to-see-and-do-in-panama",
+    "width": 684,
+    "height": 513
   },
   "mercado-mariscos": {
     "file": "/nearby/mercado-mariscos.webp",
@@ -113,6 +191,18 @@
     "width": 675,
     "height": 900
   },
+  "monumento-martires": {
+    "file": "/nearby/monumento-martires.webp",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMonumento_a_los_m%C3%A1rtires_del_9_de_enero_de_1964.-.jpg",
+    "width": 600,
+    "height": 900
+  },
+  "museo-afroantillano": {
+    "file": "/nearby/museo-afroantillano.webp",
+    "source": "https://revistapanorama.com/calidonia-transformada/",
+    "width": 1108,
+    "height": 763
+  },
   "museo-del-canal": {
     "file": "/nearby/museo-del-canal.webp",
     "source": "https://commons.wikimedia.org/wiki/File:La_Historia_del_Canal_de_Panam%C3%A1%2C_en_un_solo_lugar.jpg",
@@ -137,6 +227,42 @@
     "width": 600,
     "height": 900
   },
+  "parque-andres-bello": {
+    "file": "/nearby/parque-andres-bello.webp",
+    "source": "https://www.allaboutpanamacity.com/guides/articles/argentina-street",
+    "width": 1000,
+    "height": 750
+  },
+  "parque-nacional-portobelo": {
+    "file": "/nearby/parque-nacional-portobelo.webp",
+    "source": "https://www.hotelcielymiel.com/national-park/",
+    "width": 1200,
+    "height": 759
+  },
+  "parque-omar": {
+    "file": "/nearby/parque-omar.webp",
+    "source": "https://www.tripadvisor.com/Attraction_Review-g294480-d7726789-Reviews-Parque_Recreativo_Omar_Torrijos-Panama_City_Panama_Province.html",
+    "width": 1200,
+    "height": 675
+  },
+  "pedro-miguel": {
+    "file": "/nearby/pedro-miguel.webp",
+    "source": "https://www.getyourguide.com/pedro-miguel-locks-l170248/",
+    "width": 800,
+    "height": 530
+  },
+  "pipeline-road": {
+    "file": "/nearby/pipeline-road.webp",
+    "source": "https://www.wikiloc.com/trail-bike-trails/camino-del-oleoducto-26545758",
+    "width": 1200,
+    "height": 900
+  },
+  "plaza-5-mayo": {
+    "file": "/nearby/plaza-5-mayo.webp",
+    "source": "https://airial.travel/attractions/panama/panam%C3%A1/plaza-5-de-mayo-szQNwyfM",
+    "width": 1200,
+    "height": 675
+  },
   "plaza-francia": {
     "file": "/nearby/plaza-francia.webp",
     "source": "https://www.plazadefranciapanama.com/es",
@@ -149,17 +275,59 @@
     "width": 1200,
     "height": 800
   },
+  "puente-atlantico": {
+    "file": "/nearby/puente-atlantico.webp",
+    "source": "https://www.infociments.fr/ponts-et-passerelles/pont-de-latlantique-sur-le-canal-de-panama",
+    "width": 634,
+    "height": 422
+  },
+  "punta-chame": {
+    "file": "/nearby/punta-chame.webp",
+    "source": "https://panamafantastico.com/rundflug-uber-die-perleninseln-im-golf-von-panama/punta-chame-panama/",
+    "width": 1024,
+    "height": 585
+  },
   "punta-culebra": {
     "file": "/nearby/punta-culebra.webp",
     "source": "https://www.organojudicial.gob.pa/excursion-al-centro-natural-punta-culebra",
     "width": 800,
     "height": 533
   },
+  "punta-galeta": {
+    "file": "/nearby/punta-galeta.webp",
+    "source": "https://stri.si.edu/facility/punta-galeta",
+    "width": 1200,
+    "height": 717
+  },
+  "rainforest-discovery": {
+    "file": "/nearby/rainforest-discovery.webp",
+    "source": "https://www.tripadvisor.es/Attraction_Review-g1193053-d1841830-Reviews-Panama_Rainforest_Discovery_Center-Gamboa_Colon_Province.html",
+    "width": 900,
+    "height": 900
+  },
+  "represa-madden": {
+    "file": "/nearby/represa-madden.webp",
+    "source": "https://www.metrolibre.com/nacionales/canal-de-panama-anuncia-el-inicio-de-la-temporada-de-control-de-inundaciones-XD9072617",
+    "width": 855,
+    "height": 550
+  },
   "san-lorenzo": {
     "file": "/nearby/san-lorenzo.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Toma_a%C3%A9rea_del_Fuerte_San_Lorenzo.jpg",
     "width": 1200,
     "height": 900
+  },
+  "sendero-el-charco": {
+    "file": "/nearby/sendero-el-charco.webp",
+    "source": "https://www.wikiloc.com/hiking-trails/el-charco-126449136",
+    "width": 700,
+    "height": 525
+  },
+  "sendero-plantacion": {
+    "file": "/nearby/sendero-plantacion.webp",
+    "source": "https://www.ingrids-welt.de/reise/pan/html/gamboa-platacion.htm",
+    "width": 571,
+    "height": 450
   },
   "soberania": {
     "file": "/nearby/soberania.webp",
@@ -173,10 +341,22 @@
     "width": 800,
     "height": 533
   },
+  "taboga": {
+    "file": "/nearby/taboga.webp",
+    "source": "https://www.expedia.com/Things-To-Do-In-Taboga.d6268388.Travel-Guide-Activities",
+    "width": 1200,
+    "height": 674
+  },
   "teatro-nacional": {
     "file": "/nearby/teatro-nacional.webp",
     "source": "https://commons.wikimedia.org/wiki/File:Teatro_Nacional_-_Flickr_-_Chito.jpg",
     "width": 1200,
     "height": 800
+  },
+  "veracruz": {
+    "file": "/nearby/veracruz.webp",
+    "source": "https://www.afar.com/places/veracruz-beach-veracruz",
+    "width": 720,
+    "height": 540
   }
 }

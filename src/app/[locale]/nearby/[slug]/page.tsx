@@ -131,7 +131,10 @@ export default async function NearbyDetail({ params }: Props) {
           <p>
             <strong>{rating.rating.toLocaleString(locale, { minimumFractionDigits: 1 })} / 5</strong>
             {' · '}{rating.count.toLocaleString(locale)} {labels.reviewCount[locale]}
-            <span className="block text-sm" style={{ color: 'var(--text-muted)' }}>{labels.ratingSource[locale]}</span>
+            <span className="block text-sm" style={{ color: 'var(--text-muted)' }}>
+              <a className={link} href={rating.url ?? map}>{labels.ratingSource[rating.source ?? 'google'][locale]}</a>
+              {' · '}{labels.ratingChecked[locale]}
+            </span>
           </p>
         )}
         <a className={link} href={map}>{labels.readReviews[locale]}</a>

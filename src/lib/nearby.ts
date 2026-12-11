@@ -10,8 +10,8 @@ export const nearbyTitle = localized('Lugares para visitar cerca', 'Nearby attra
 export const groups = {
   forest: localized('Bosques y cuenca del canal', 'Forests and the canal watershed', '雨林与运河流域'),
   canal: localized('Canal de Panamá', 'Panama Canal', '巴拿马运河'),
-  city: localized('Ciudad de Panamá y Amador', 'Panama City and Amador', '巴拿马城与阿马多尔'),
-  heritage: localized('Casco Antiguo', 'Casco Antiguo', '巴拿马历史城区'),
+  city: localized('Ciudad de Panamá y litoral pacífico', 'Panama City and the Pacific coast', '巴拿马城与太平洋海岸'),
+  heritage: localized('Patrimonio de Ciudad de Panamá', 'Panama City heritage', '巴拿马城历史遗产'),
   caribbean: localized('Costa caribeña de Colón', 'Colón’s Caribbean coast', '科隆加勒比海岸'),
 };
 
@@ -19,6 +19,9 @@ const tourism = 'https://www.tourismpanama.com/places-to-visit/panama-city/thing
 const casco = 'https://www.tourismpanama.com/places-to-visit/panama-city/things-to-do/historical-sites/casco-antiguo/';
 
 const acp = localized('Autoridad del Canal de Panamá', 'Panama Canal Authority', '巴拿马运河管理局');
+const environment = localized('Ministerio de Ambiente', 'Ministry of Environment', '巴拿马环境部');
+const culture = localized('Ministerio de Cultura', 'Ministry of Culture', '巴拿马文化部');
+const municipality = localized('Municipio de Panamá', 'Municipality of Panama', '巴拿马市政府');
 const smithsonian = localized('Instituto Smithsonian de Investigaciones Tropicales', 'Smithsonian Tropical Research Institute', '史密森尼热带研究所');
 
 export const sources: Record<string, { url: string; operator?: Record<Locale, string> }> = {
@@ -46,6 +49,30 @@ export const sources: Record<string, { url: string; operator?: Record<Locale, st
   market: { url: 'https://mupa.gob.pa/', operator: localized('Municipio de Panamá', 'Municipality of Panama', '巴拿马市政府') },
   archdiocese: { url: 'https://arquidiocesisdepanama.org/' },
   goethals: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/monumento-a-goethals/', operator: acp },
+  avifauna: { url: 'https://www.pipelineroad.org/en/avifauna', operator: localized('Fundación Avifauna Eugene Eisenmann', 'Eugene Eisenmann Avifauna Foundation', '尤金·艾森曼鸟类基金会') },
+  interactive: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/centro-de-interactivo-del-canal-de-panama/', operator: acp },
+  admin: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/edificio-de-la-administracion-del-canal-de-panama/', operator: acp },
+  trails: { url: 'https://www.tourismpanama.com/outdoors-and-nature/nature-parks/national-parks/soberania-national-park/', operator: environment },
+  achiote: { url: 'https://miambiente.gob.pa/mejoras-al-parque-nacional-san-lorenzo-impulsaran-el-turismo-ecologico-y-brindaran-mejores-experiencias-al-visitante/', operator: localized('Ministerio de Ambiente (tramo del área protegida)', 'Ministry of Environment (protected-area section)', '巴拿马环境部（保护区路段）') },
+  galeta: { url: 'https://stri.si.edu/es/visitenos/punta-galeta/planifique-su-visita', operator: smithsonian },
+  campana: { url: 'https://miambiente.gob.pa/mejoras-al-parque-nacional-san-lorenzo-impulsaran-el-turismo-ecologico-y-brindaran-mejores-experiencias-al-visitante/', operator: environment },
+  gatunview: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/centro-de-visitantes-de-agua-clara/', operator: acp },
+  alajuela: { url: 'https://pancanal.com/cuenca-hidrografica/', operator: acp },
+  sanlorenzo: { url: 'https://www.miambiente.gob.pa/wp-content/uploads/2024/02/SAN-LORENZO-DOCUMENTO-DE-LA-SOLICITUD-DE-CONCESION-SENDEROS-EN-EL-BPPPSL-vFINAL-ajustado-04022024b.pdf', operator: localized('Ministerio de Ambiente (sector del área protegida)', 'Ministry of Environment (protected-area sector)', '巴拿马环境部（保护区范围）') },
+  fortdavis: { url: 'https://s3-legispan.asamblea.gob.pa/legispan/GACETAS/2020/2025/30388_2025.pdf#page=12', operator: localized('Unidad Administrativa de Bienes Revertidos (Zona Franca Davis)', 'Reverted Assets Administration Unit (Davis Free Trade Zone)', '回归资产管理局（戴维斯自由贸易区）') },
+  rail: { url: 'https://www.panarail.com/en/passenger/passenger-stations.html', operator: localized('Panama Canal Railway Company', 'Panama Canal Railway Company', '巴拿马运河铁路公司') },
+  taboga: { url: 'https://www.tourismpanama.com/places-to-visit/taboga-island/', operator: localized('Municipio de Taboga (jurisdicción local)', 'Municipality of Taboga (local jurisdiction)', '塔沃加市政府（地方辖区）') },
+  veracruz: { url: 'https://www.gacetaoficial.gob.pa/storage/gacetas/2026/11/30662_E/105962.pdf', operator: localized('Municipio de Arraiján', 'Municipality of Arraiján', '阿赖汉市政府') },
+  wetlands: { url: 'https://www.audubonpanama.org/aves-de-panama/monitoreo-invernal-del-playero-occidental.html', operator: localized('Ministerio de Ambiente (refugio de vida silvestre)', 'Ministry of Environment (wildlife refuge)', '巴拿马环境部（野生动物保护区）') },
+  omar: { url: 'https://parqueomar.gob.pa/nuestro-parque/', operator: localized('Despacho de la Primera Dama', 'Office of the First Lady', '巴拿马第一夫人办公室') },
+  andres: { url: 'https://www.jcbellavista.gob.pa/reservas', operator: localized('Junta Comunal de Bella Vista (reservas de espacios)', 'Bella Vista Community Board (space reservations)', '贝拉维斯塔社区委员会（场地预约）') },
+  plaza: { url: 'https://mupa.gob.pa/avanza-rescate-de-arquitectura-historica-de-la-peatonal-de-la-central/', operator: municipality },
+  afro: { url: 'https://micultura.gob.pa/wp-content/uploads/2025/09/1.-MUSEO-AFROANTILLANO-2025.pdf', operator: culture },
+  station: { url: 'https://micultura.gob.pa/2025/09/17/restauracion-del-museo-antropologico-reina-torres-de-arauz-avanza-a-buen-ritmo/', operator: culture },
+  martires: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/monumento-a-los-martires-del-9-de-enero-de-1964/', operator: acp },
+  aduana: { url: 'https://www.gacetaoficial.gob.pa/storage/gacetas/2025/06/30291_A/112455.pdf', operator: localized('Patronato de Portobelo y San Lorenzo', 'Portobelo and San Lorenzo governing board', '波托韦洛与圣洛伦索管理委员会') },
+  chame: { url: 'https://chame.municipios.gob.pa/sitios/', operator: localized('Municipio de Chame (jurisdicción local)', 'Municipality of Chame (local jurisdiction)', '查梅市政府（地方辖区）') },
+  portopark: { url: 'https://es.tourismpanama.com/lugares-para-visitar/portobelo/cosas-para-hacer/aire-libre-y-naturaleza/senderismo/', operator: environment },
   tour: { url: tourism },
 };
 
@@ -56,11 +83,21 @@ export function nearbySource(place: NearbyPlace) {
   return sources[place.source] ?? sources.tour;
 }
 
-export const placeRatings: Record<string, { id: string; rating: number; count: number }> = ratings;
+type RatingPlatform = 'google' | 'wanderlog' | 'tripadvisor';
+
+type PlaceRating = {
+  id?: string;
+  rating: number;
+  count: number;
+  source?: RatingPlatform;
+  url?: string;
+};
+
+export const placeRatings = ratings as Record<string, PlaceRating>;
 
 export function placeMap(place: NearbyPlace) {
   const listing = placeRatings[place.slug];
-  const placeId = listing ? `&query_place_id=${encodeURIComponent(listing.id)}` : '';
+  const placeId = listing?.id ? `&query_place_id=${encodeURIComponent(listing.id)}` : '';
   return 'https://www.google.com/maps/search/?api=1&query=' +
     encodeURIComponent(`${place.name.es}, ${place.address}, Panamá`) + placeId;
 }
@@ -77,7 +114,12 @@ export function routeAlternates(path: string) {
 export const nearbyLabels = {
   map: localized('Ver en Google Maps', 'Open in Google Maps', '在 Google 地图中打开'),
   reviews: localized('Opiniones de visitantes', 'Visitor reviews', '游客评价'),
-  ratingSource: localized('Google Maps · 11 de diciembre de 2026', 'Google Maps · December 11, 2026', 'Google 地图 · 2026 年 12 月 11 日'),
+  ratingSource: {
+    google: localized('Google Maps', 'Google Maps', 'Google 地图'),
+    wanderlog: localized('Google Maps vía Wanderlog', 'Google Maps via Wanderlog', 'Google 地图（Wanderlog 转录）'),
+    tripadvisor: localized('Tripadvisor', 'Tripadvisor', 'Tripadvisor'),
+  },
+  ratingChecked: localized('consulta: 11 de diciembre de 2026', 'checked December 11, 2026', '查询于 2026 年 12 月 11 日'),
   reviewCount: localized('reseñas', 'reviews', '条评价'),
   readReviews: localized('Consultar puntuación y reseñas en Google Maps', 'See the rating and reviews on Google Maps', '在 Google 地图查看评分和评价'),
   information: localized('Información básica', 'Basic information', '基础信息'),
@@ -113,6 +155,22 @@ export const visitDetails: Record<string, { hours?: Record<Locale, string>; admi
   'agua-clara': {
     hours: localized('Todos los días, 08:00–17:00. La taquilla cierra a las 15:30.', 'Daily, 08:00–17:00. The ticket desk closes at 15:30.', '每日 08:00–17:00，售票处 15:30 关闭。'),
     admission: localized('No residentes: B/.10 adultos, B/.5 de 6 a 12 años. Menores de 6 años gratis.', 'Nonresidents: B/.10 for adults and B/.5 for ages 6–12. Children under 6 enter free.', '非居民成人 10 巴波亚，6–12 岁儿童 5 巴波亚，未满 6 岁免费。'),
+  },
+  'rainforest-discovery': {
+    hours: localized('Todos los días, 07:00–17:00. La taquilla cierra a las 16:00.', 'Daily 07:00–17:00. The ticket desk closes at 16:00.', '每日 07:00–17:00，售票处 16:00 关闭。'),
+    admission: localized('Extranjeros: US$30; residentes: US$12; niños de 6 a 12 años: US$5.', 'International visitors: US$30; residents: US$12; children ages 6–12: US$5.', '国际游客 30 美元，居民 12 美元，6至12岁儿童 5 美元。'),
+  },
+  'canal-interactivo': {
+    hours: localized('Martes a domingo, 09:00–17:00. La taquilla cierra a las 16:30.', 'Tuesday to Sunday, 09:00–17:00. The ticket desk closes at 16:30.', '周二至周日 09:00–17:00，售票处 16:30 关闭。'),
+    admission: localized('Entrada gratuita.', 'Free admission.', '免费入场。'),
+  },
+  'edificio-administracion': {
+    hours: localized('Lunes a viernes, 07:00–16:00; cerrado los fines de semana.', 'Monday to Friday, 07:00–16:00; closed on weekends.', '周一至周五 07:00–16:00，周末关闭。'),
+    admission: localized('Entrada gratuita, sin reserva.', 'Free admission with no advance reservation.', '免费入场，无须预约。'),
+  },
+  'gatun-locks': {
+    hours: localized('Mirador: todos los días, 08:30–16:30.', 'Viewpoint: daily, 08:30–16:30.', '观景台每日 08:30–16:30 开放。'),
+    admission: localized('El boleto del Centro de Visitantes de Agua Clara incluye el mirador.', 'The Agua Clara Visitor Center ticket includes the viewpoint.', '阿瓜克拉拉游客中心门票包含旧船闸观景台。'),
   },
   'barro-colorado': {
     admission: localized('Visita con reserva previa a través del Smithsonian.', 'Advance reservation through the Smithsonian.', '须通过史密森尼热带研究所提前预约。'),
