@@ -7,6 +7,9 @@ import { groups, nearbyLabels, nearbyPlaces, nearbySource, nearbyTitle, placeMap
 import { SITE } from '@/lib/site';
 import photos from '@/lib/nearby-photos.json';
 import guides from '@/lib/nearby-guides.json';
+import background from '@/lib/nearby-guide-background.json';
+import observations from '@/lib/nearby-observations.json';
+import { planFor, planningLabels } from '@/lib/nearby-planning';
 
 type Photo = { file: string; source: string; width: number; height: number; historical?: boolean };
 type LocalizedText = Record<Locale, string>;
@@ -18,6 +21,10 @@ const enhancedGuides: Record<string, {
   faq: { question: LocalizedText; answer: LocalizedText };
   photo?: Photo;
 }> = guides;
+
+const observationNotes: Record<string, LocalizedText> = observations;
+
+const context: Record<string, { history: LocalizedText; photoSpot: LocalizedText; route: LocalizedText }> = background;
 
 const mapLabel = (locale: Locale, name: string) =>
   `${nearbyLabels.mapFor[locale]}${locale === 'zh' ? '' : ' '}${name}`;
@@ -70,25 +77,40 @@ export default async function NearbyDetail({ params }: Props) {
 
   const name = place.name[locale];
   const guide = enhancedGuides[slug];
+  const planning = planFor(slug);
+  const history = (guide ?? context[slug]).history[locale];
+  const photoSpot = (guide ?? context[slug]).photoSpot[locale];
+  const steps = guide ? guide.route.map((step) => step[locale]) : [place.access[locale], context[slug].route[locale]];
   const map = placeMap(place);
   const rating = placeRatings[slug];
   const source = nearbySource(place);
   const operator = source.operator?.[locale];
   const photo = images[slug];
   const details = visitDetails[slug];
-  const peers = nearbyPlaces.filter((entry) => entry.group === place.group && entry.slug !== slug).slice(0, 3);
+  const accessSource = details?.source ?? source.url;
+  const previousPeers = nearbyPlaces.filter((entry) => entry.group === place.group && entry.slug !== slug).slice(0, 3);
+  const peerSlugs = [...new Set([...planning.related.slice(0, 5), ...previousPeers.map((entry) => entry.slug)])];
+  const peers = peerSlugs.map((candidate) => nearbyPlaces.find((entry) => entry.slug === candidate)!);
   const group = groups[place.group as keyof typeof groups][locale];
   const labels = nearbyLabels;
+  const headings = planningLabels;
+  const hours = (details?.hours ?? planning.hours)[locale];
+  const admission = (details?.admission ?? planning.admission)[locale];
+  const score = rating && `${rating.rating.toLocaleString(locale, { minimumFractionDigits: 1 })} / 5`;
+  const count = rating && `${rating.count.toLocaleString(locale)} ${labels.reviewCount[locale]}`;
   const link = 'font-medium underline underline-offset-4 text-[var(--accent)]';
   const url = routeAlternates(detailPath(slug))[locale];
   const questions = [
-    [labels.questions.location[locale], place.address, guide ? mapLabel(locale, name) : labels.map[locale], map],
+    [labels.questions.location[locale], place.address, mapLabel(locale, name), map],
     [labels.questions.access[locale], place.access[locale]],
     [labels.questions.see[locale], place.description[locale]],
     [labels.questions.reviews[locale], '', labels.readReviews[locale], map],
     [labels.questions.combine[locale], peers.map((peer) => peer.name[locale]).join(' · '), nearbyTitle[locale], `/${locale}/nearby/`],
     ...(guide ? [[guide.faq.question[locale], guide.faq.answer[locale]]] : []),
-    ...(guide && operator ? [[labels.managementQuestion[locale], operator, labels.source[locale], source.url]] : []),
+    ...(operator ? [[labels.managementQuestion[locale], operator, labels.source[locale], source.url]] : []),
+    [headings.bestTime[locale], hours],
+    [headings.booking[locale], admission, labels.source[locale], accessSource],
+    [headings.equipment[locale], planning.essentials[locale]],
   ];
   const schema = {
     '@context': 'https://schema.org',
@@ -123,76 +145,91 @@ export default async function NearbyDetail({ params }: Props) {
       <header className="space-y-3">
         <p className="text-sm" style={{ color: 'var(--text-muted)' }}>{group}</p>
         <h1 className="font-display text-3xl sm:text-4xl font-semibold">{name}</h1>
-        <p className="text-lg" style={{ color: 'var(--text-secondary)' }}>{place.description[locale]}</p>
-        {guide && details?.hours && <p>{details.hours[locale]}</p>}
-        <a className={link} href={map}>{guide ? mapLabel(locale, name) : labels.map[locale]}</a>
+        <p className="text-lg" style={{ color: 'var(--text-secondary)' }}>{planning.type[locale]}</p>
+        {rating && <p><a className={link} href="#reviews">{score} · {count}</a></p>}
+        <p>{hours}</p>
+        <a className={link} href={map}>{mapLabel(locale, name)}</a>
       </header>
 
-      {guide && photo && <PlacePhoto photo={photo} name={name} credit={labels.photo[locale]} />}
+      {photo && <PlacePhoto photo={photo} name={name} credit={labels.photo[locale]} />}
 
-      {guide && (
-        <section className="space-y-3 rounded-xl border p-5 sm:p-6"
+      <GuideSection heading={headings.introduction[locale]}><p>{place.description[locale]}</p></GuideSection>
+      <GuideSection heading={headings.advice[locale]}><p>{planning.advice[locale]}</p></GuideSection>
+      <GuideSection heading={labels.highlight[locale]}><p>{place.highlight[locale]}</p></GuideSection>
+
+      <section className="space-y-3 rounded-xl border p-5 sm:p-6"
+        style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+        <h2 className="font-display text-xl font-semibold">
+          {labels.about[locale]}{locale === 'zh' ? '' : ' '}{name}
+        </h2>
+        {operator && (
+          <>
+            <h3 className="text-sm font-semibold">{labels.management[locale]}</h3>
+            <p>{labels.operator[locale]} · <a className={link} href={source.url}>{operator}</a></p>
+          </>
+        )}
+        <p>{history}</p>
+      </section>
+
+      <GuideSection heading={labels.information[locale]}>
+        <dl className="grid grid-cols-[max-content_minmax(0,1fr)] gap-x-4 gap-y-2 rounded-xl border p-4"
           style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
-          <h2 className="font-display text-xl font-semibold">
-            {labels.about[locale]}{locale === 'zh' ? '' : ' '}{name}
-          </h2>
-          <h3 className="text-sm font-semibold">{labels.management[locale]}</h3>
-          {operator && <p>{labels.operator[locale]} · <a className={link} href={source.url}>{operator}</a></p>}
-          <p>{guide.history[locale]}</p>
-        </section>
-      )}
-
-      <section className="space-y-3">
-        <h2 className="font-display text-xl font-semibold">{labels.information[locale]}</h2>
-        <dl className="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-2 rounded-xl border p-4" style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
-          <dt className="font-medium">{labels.address[locale]}</dt>
-          <dd>{place.address}</dd>
+          <dt className="font-medium">{headings.type[locale]}</dt><dd>{planning.type[locale]}</dd>
+          <dt className="font-medium">{labels.address[locale]}</dt><dd>{place.address}</dd>
           {operator && <><dt className="font-medium">{labels.operator[locale]}</dt><dd><a className={link} href={source.url}>{operator}</a></dd></>}
-          {details?.hours && <><dt className="font-medium">{labels.hours[locale]}</dt><dd>{details.hours[locale]}</dd></>}
-          {details?.admission && <><dt className="font-medium">{labels.admission[locale]}</dt><dd>{details.admission[locale]}</dd></>}
+          <dt className="font-medium">{labels.hours[locale]}</dt><dd>{hours}</dd>
+          <dt className="font-medium">{labels.admission[locale]}</dt><dd>{admission}</dd>
+          {rating && <><dt className="font-medium">{labels.reviews[locale]}</dt><dd><a className={link} href="#reviews">{score} · {count}</a></dd></>}
         </dl>
-      </section>
+      </GuideSection>
 
-      {!guide && photo && <PlacePhoto photo={photo} name={name} credit={labels.photo[locale]} />}
+      <GuideSection heading={labels.hours[locale]}><p>{hours}</p><a className={link} href={accessSource}>{labels.source[locale]}</a></GuideSection>
+      <GuideSection heading={labels.admission[locale]}>
+        <p>{admission}</p><a className={link} href={accessSource}>{labels.source[locale]}</a>
+      </GuideSection>
 
-      <section className="space-y-3">
-        <h2 className="font-display text-xl font-semibold">{labels.highlight[locale]}</h2>
-        <p>{place.highlight[locale]}</p>
-      </section>
-
-      <section className="space-y-3">
-        <h2 className="font-display text-xl font-semibold">{labels.visit[locale]}</h2>
+      <GuideSection heading={headings.transport[locale]}>
         <p>{place.access[locale]}</p>
         <a className={link} href={source.url}>{labels.source[locale]}</a>
-      </section>
+      </GuideSection>
 
-      {guide && (
-        <>
-          <section className="space-y-3">
-            <h2 className="font-display text-xl font-semibold">{labels.route[locale]}</h2>
-            <ol className="list-decimal space-y-2 pl-6">
-              {guide.route.map((step) => <li key={step[locale]}>{step[locale]}</li>)}
-            </ol>
-          </section>
-          <section className="space-y-3">
-            <h2 className="font-display text-xl font-semibold">{labels.viewpoints[locale]}</h2>
-            <p>{guide.photoSpot[locale]}</p>
-            {guide.photo && (
-              <>
-                <h3 className="font-semibold">{labels.gallery[locale]}</h3>
-                <PlacePhoto photo={guide.photo} name={name} credit={guide.photo.historical ? labels.archivePhoto[locale] : labels.photo[locale]} />
-              </>
-            )}
-          </section>
-        </>
-      )}
+      <GuideSection heading={headings.discovery[locale]}>
+        <p>{observationNotes[slug][locale]}</p>
+      </GuideSection>
 
-      <section className="space-y-3">
-        <h2 className="font-display text-xl font-semibold">{labels.reviews[locale]}</h2>
+      <GuideSection heading={labels.route[locale]}>
+        <ol className="list-decimal space-y-2 pl-6">
+          {steps.map((step) => <li key={step}>{step}</li>)}
+        </ol>
+      </GuideSection>
+
+      <GuideSection heading={headings.essentials[locale]}><p>{planning.essentials[locale]}</p></GuideSection>
+
+      <GuideSection heading={labels.viewpoints[locale]}>
+        <p>{photoSpot}</p>
+        {guide?.photo && (
+          <>
+            <h3 className="font-semibold">{labels.gallery[locale]}</h3>
+            <PlacePhoto photo={guide.photo} name={name} credit={guide.photo.historical ? labels.archivePhoto[locale] : labels.photo[locale]} />
+          </>
+        )}
+      </GuideSection>
+
+      <GuideSection heading={headings.stay[locale]}><p>{planning.stay[locale]}</p></GuideSection>
+
+      <GuideSection heading={labels.faq[locale]}>
+        {questions.map(([question, answer, label, href]) => (
+          <details key={question} className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
+            <summary className="cursor-pointer font-medium">{question}</summary>
+            <p className="mt-2">{answer}{href && <> <a className={link} href={href}>{label}</a></>}</p>
+          </details>
+        ))}
+      </GuideSection>
+
+      <GuideSection heading={labels.reviews[locale]} id="reviews">
         {rating && (
           <p>
-            <strong>{rating.rating.toLocaleString(locale, { minimumFractionDigits: 1 })} / 5</strong>
-            {' · '}{rating.count.toLocaleString(locale)} {labels.reviewCount[locale]}
+            <strong>{score}</strong>{' · '}{count}
             <span className="block text-sm" style={{ color: 'var(--text-muted)' }}>
               <a className={link} href={rating.url ?? map}>{labels.ratingSource[rating.source ?? 'google'][locale]}</a>
               {' · '}{labels.ratingChecked[locale]}
@@ -200,32 +237,28 @@ export default async function NearbyDetail({ params }: Props) {
           </p>
         )}
         <a className={link} href={map}>{labels.readReviews[locale]}</a>
-      </section>
+      </GuideSection>
 
-      <section className="space-y-3">
-        <h2 className="font-display text-xl font-semibold">{labels.faq[locale]}</h2>
-        {questions.map(([question, answer, text, href]) => (
-          <details key={question} className="rounded-xl border p-4" style={{ borderColor: 'var(--border-color)' }}>
-            <summary className="cursor-pointer font-medium">{question}</summary>
-            <p className="mt-2">{answer}{href && <> <a className={link} href={href}>{text}</a></>}</p>
-          </details>
-        ))}
-      </section>
+      <GuideSection heading={headings.works[locale]}>
+        <p>{place.address}</p>
+        <a className={link} href={map}>{mapLabel(locale, name)}</a>
+      </GuideSection>
 
-      {guide && (
-        <section className="space-y-3">
-          <h2 className="font-display text-xl font-semibold">{labels.mapFor[locale]}{locale === 'zh' ? '' : ' '}{name}</h2>
-          <p>{place.address}</p>
-          <a className={link} href={map}>{labels.map[locale]}</a>
-        </section>
-      )}
-
-      <section className="space-y-3">
-        <h2 className="font-display text-xl font-semibold">{nearbyTitle[locale]}</h2>
+      <GuideSection heading={headings.more[locale]}>
         <ul className="flex flex-wrap gap-4">
           {peers.map((peer) => <li key={peer.slug}><a className={link} href={`/${locale}${detailPath(peer.slug)}`}>{peer.name[locale]}</a></li>)}
         </ul>
-      </section>
+        <a className={link} href={`/${locale}/nearby/`}>{nearbyTitle[locale]}</a>
+      </GuideSection>
     </NearbyLayout>
+  );
+}
+
+function GuideSection({ heading, id, children }: { heading: string; id?: string; children: React.ReactNode }) {
+  return (
+    <section className="space-y-3" id={id}>
+      <h2 className="font-display text-xl font-semibold">{heading}</h2>
+      {children}
+    </section>
   );
 }

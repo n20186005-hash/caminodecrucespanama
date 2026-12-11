@@ -1,0 +1,512 @@
+{
+  "soberania": {
+    "history": {
+      "es": "El parque conserva la selva de la cuenca canalera entre Gamboa y Summit. Los caminos históricos y de servicio dan acceso a ambientes distintos, desde las quebradas de El Charco hasta el bosque alto del Oleoducto.",
+      "en": "The park protects canal watershed forest between Gamboa and Summit. Historic and former service roads lead into different habitats, from the streams at El Charco to the tall forest along Pipeline Road.",
+      "zh": "公园保护甘博阿与萨米特之间的运河流域雨林。历史古道和旧服务道路通往不同地貌，从埃尔查尔科的溪谷到输油管道步道的高林都可分开游览。"
+    },
+    "photoSpot": {
+      "es": "Desde el borde de un claro, encuadra el sendero con la vegetación de ambos lados.",
+      "en": "From the edge of a clearing, frame the trail with vegetation on both sides.",
+      "zh": "从林间空地边缘取景，把路面和两侧树木一起拍进去。"
+    },
+    "route": {
+      "es": "Desde el acceso elegido, sigue el tramo principal hasta el primer punto de observación; decide allí si continuar o regresar por la misma senda.",
+      "en": "From your chosen entrance, follow the main path to the first observation point and decide there whether to continue or turn back along the same trail.",
+      "zh": "从所选入口沿主步道走到第一个观察点，在那里决定继续前行还是原路折返。"
+    }
+  },
+  "summit": {
+    "history": {
+      "es": "El jardín botánico nació en la antigua Zona del Canal. Hoy las colecciones vegetales y las áreas de fauna permiten alternar una visita al aire libre con paradas de interpretación ambiental.",
+      "en": "The botanical garden began in the former Canal Zone. Its plant collections and wildlife areas now lend themselves to an outdoor visit with stops for environmental interpretation.",
+      "zh": "植物园起源于原运河区。如今可以穿插游览植物展区和动物保护展区，把户外散步与环境教育结合起来。"
+    },
+    "photoSpot": {
+      "es": "Fotografía el dosel y la entrada arbolada desde el camino peatonal.",
+      "en": "Photograph the canopy and tree-lined entrance from the footpath.",
+      "zh": "在人行步道上拍树冠和林荫入口。"
+    },
+    "route": {
+      "es": "Desde la entrada, recorre primero el jardín y deja el circuito de fauna como segunda parte antes de volver a la salida.",
+      "en": "From the entrance, tour the garden first and save the wildlife circuit for the second part before returning to the exit.",
+      "zh": "从入口先走植物园，后半程安排动物区环线，再返回出口。"
+    }
+  },
+  "metropolitano": {
+    "history": {
+      "es": "Su bosque se conserva dentro de la trama urbana. Las subidas a los miradores permiten comparar la altura del dosel con la ciudad construida al otro lado de la ladera.",
+      "en": "Its forest survives within the city itself. Viewpoint walks let you compare the height of the canopy with the built-up city beyond the hillside.",
+      "zh": "公园保留了城市范围内的一片森林。走上观景点，可以把近处树冠的高度与山坡外的城市建筑作对照。"
+    },
+    "photoSpot": {
+      "es": "En el mirador, enmarca el horizonte con una franja de dosel en primer plano.",
+      "en": "At the lookout, frame the skyline with a strip of canopy in the foreground.",
+      "zh": "在观景台留一条近处树冠作前景，上方纳入城市天际线。"
+    },
+    "route": {
+      "es": "Sube por el sendero señalizado hacia Cerro Cedro, usa el mirador como punto de pausa y regresa por la variante indicada en el centro.",
+      "en": "Follow the marked trail toward Cerro Cedro, pause at the lookout and return on the route indicated at the visitor center.",
+      "zh": "沿标示步道上塞德罗山，在观景台停留，再走游客中心所指的回程线路。"
+    }
+  },
+  "chagres": {
+    "history": {
+      "es": "El sistema de ríos y bosques de Chagres sostiene parte del abastecimiento de agua de la cuenca. Un recorrido por el río deja ver cómo la vegetación se cierra sobre la orilla y se abre junto a los embarcaderos.",
+      "en": "The Chagres river and forest system supplies part of the watershed’s water. From the river, see how vegetation closes around the banks and opens near landing points.",
+      "zh": "查格雷斯河与林地为运河流域提供部分水源。乘船可观察两岸植被怎样向水边合拢，又在码头附近留出开阔空间。"
+    },
+    "photoSpot": {
+      "es": "Desde la embarcación, usa una curva del río para mostrar la continuidad del bosque.",
+      "en": "From the boat, use a river bend to show the continuity of the forest.",
+      "zh": "从船上取河湾弯道，让连绵林地沿水边延伸。"
+    },
+    "route": {
+      "es": "Desde el embarcadero de tu excursión, recorre primero el tramo fluvial y deja la parada comunitaria para el punto y el horario acordados.",
+      "en": "From your tour dock, take the river section first and visit the host community at the agreed stop and time.",
+      "zh": "从所订行程的码头先走河段，在约定地点和时间到接待社区停留。"
+    }
+  },
+  "gamboa": {
+    "history": {
+      "es": "El poblado creció en el encuentro entre el Chagres y el canal. Las viviendas y calles de la antigua Zona del Canal muestran la relación entre el asentamiento, el puente y la actividad de la vía navegable.",
+      "en": "The settlement grew where the Chagres meets the canal. Its former Canal Zone houses and streets reflect the relationship between the town, bridge and navigation channel.",
+      "zh": "小镇发展于查格雷斯河与运河交汇处。原运河区留下的住宅与街道，说明聚落、桥梁和航道作业彼此如何联系。"
+    },
+    "photoSpot": {
+      "es": "Encuadra las fachadas desde la acera pública y usa el río como fondo solo desde un punto abierto.",
+      "en": "Photograph houses from public sidewalks and frame the river from an open public spot.",
+      "zh": "从公共人行道拍民居；拍河景时选开放的公共点位。"
+    },
+    "route": {
+      "es": "Cruza el puente hacia el pueblo, recorre el sector residencial por las aceras y continúa al embarcadero solo si tienes salida reservada.",
+      "en": "Cross the bridge into town, walk through the residential area on public sidewalks and continue to the dock if you have a departure booked.",
+      "zh": "过桥进镇后沿公共人行道走一段居民区；订了船再继续到指定码头。"
+    }
+  },
+  "gatun-lake": {
+    "history": {
+      "es": "El embalse convirtió antiguos relieves en islas y pasó a formar parte de la navegación interoceánica. Los buques usan un canal definido entre orillas de bosque y aguas abiertas.",
+      "en": "The reservoir turned former high ground into islands and became part of the interoceanic route. Ships follow a marked channel between forest banks and open water.",
+      "zh": "水库蓄水后，原来的高地成为湖心岛，湖面也纳入两洋航线。商船沿指定航道穿过林岸与开阔水域。"
+    },
+    "photoSpot": {
+      "es": "Desde la lancha, usa las islas como primer plano cuando un buque pase por el canal.",
+      "en": "From the boat, use forested islands as a foreground when a ship crosses the channel.",
+      "zh": "从船上用林岛作前景，等商船驶过航道时纳入画面。"
+    },
+    "route": {
+      "es": "Confirma el punto de embarque y pide al guía que separe el tramo de observación de orillas del paso por el canal de buques.",
+      "en": "Confirm your dock and ask the guide to separate the shore-watching stretch from the shipping-channel portion.",
+      "zh": "确认登船点，请向导把沿岸观察和经过商船航道的两段行程分开说明。"
+    }
+  },
+  "miraflores": {
+    "history": {
+      "es": "Las cámaras originales del lado pacífico permiten seguir el ascenso o descenso de un buque por etapas. Desde las terrazas, la altura de los muros sirve de referencia durante el cambio de nivel.",
+      "en": "The original Pacific-side chambers make it easy to follow a ship rising or descending in stages. From the terraces, compare the hull against the wall as the water changes level.",
+      "zh": "太平洋一侧的原船闸可以观察船只怎样分段升降。在露台上以闸墙为参照，能直接看出水位变化。"
+    },
+    "photoSpot": {
+      "es": "Busca una diagonal clara desde la terraza para incluir proa, compuerta y muro en una sola foto.",
+      "en": "Find a diagonal view from the terrace to frame the bow, gate and wall together.",
+      "zh": "从露台找斜向角度，把船头、闸门和闸墙拍在同一画面。"
+    },
+    "route": {
+      "es": "Del acceso ve a las terrazas a observar una maniobra; reserva el tramo interior y el regreso para después del tránsito principal.",
+      "en": "Go from the entrance to the terraces for a lock maneuver, then leave the indoor portion and return for after the main transit.",
+      "zh": "进场后先到露台看一次过闸操作，再安排室内参观和返程。"
+    }
+  },
+  "agua-clara": {
+    "history": {
+      "es": "El conjunto ampliado del lado atlántico permite comparar la anchura de las cámaras modernas con el paisaje del lago Gatún. La vista elevada ayuda a ver la maniobra completa de aproximación al canal.",
+      "en": "The expanded Atlantic-side locks let you compare the width of modern chambers with the landscape of Gatún Lake. The high viewpoint shows how ships approach the modern channel.",
+      "zh": "大西洋侧扩建船闸把现代闸室和加通湖景观放在同一视野里。站在高处，可以看到船舶怎样对准航道进闸。"
+    },
+    "photoSpot": {
+      "es": "Desde la baranda del mirador, encuadra en diagonal las cámaras y deja el lago al fondo.",
+      "en": "At the lookout rail, frame the chambers diagonally with the lake behind them.",
+      "zh": "在观景台栏杆内沿对角线取景，以湖面为背景。"
+    },
+    "route": {
+      "es": "Ubica el mirador alto al llegar, sigue hacia la sala de proyecciones y termina por el tramo de sendero que esté abierto.",
+      "en": "Find the high lookout on arrival, continue to the screening room and finish on the open part of the trail.",
+      "zh": "抵达后认好上方观景台，再去放映室，最后走开放的生态步道。"
+    }
+  },
+  "centenario": {
+    "history": {
+      "es": "El puente cruza el Corte Culebra con un tablero sostenido por tirantes. Sus torres señalan un cambio de escala sobre el excavado paso de navegación.",
+      "en": "The bridge spans Culebra Cut on a cable-supported deck. Its towers mark a striking change in scale above the excavated navigation channel.",
+      "zh": "大桥用斜拉索支撑跨越库莱布拉水道的桥面。两座桥塔的尺度，与下方人工开挖的航道形成鲜明对照。"
+    },
+    "photoSpot": {
+      "es": "Desde un barco autorizado, encuadra los dos abanicos de tirantes y deja una franja de agua como referencia.",
+      "en": "From an authorized boat, frame both fans of cables with a strip of water for scale.",
+      "zh": "从获准游船拍摄时，把两组扇形拉索和一段水面放入画面。"
+    },
+    "route": {
+      "es": "Elige la vista desde el canal o el cruce en vehículo antes de salir y deja la parada fotográfica para un punto autorizado separado de la vía.",
+      "en": "Choose a canal view or road crossing before departure and reserve photos for an authorized stop separate from traffic.",
+      "zh": "先选从航道看桥还是乘车过桥，把停留拍照安排在远离车道的许可地点。"
+    }
+  },
+  "americas": {
+    "history": {
+      "es": "El arco metálico marca el ingreso del Pacífico al canal y comunica la ciudad con Panamá Oeste. El paso de los buques bajo la estructura permite apreciar su altura.",
+      "en": "The steel arch marks the Pacific canal entrance and connects the city to Panamá Oeste. Ships under the span show the bridge’s height.",
+      "zh": "钢拱桥标记了运河太平洋入口，也连接巴拿马城与西巴拿马省。船只从桥下经过时，最容易看出桥跨的高度。"
+    },
+    "photoSpot": {
+      "es": "En Amador, espera a que un barco se alinee bajo el arco; el teleobjetivo acerca ambos elementos.",
+      "en": "From Amador, wait for a ship to line up with the arch and use a telephoto lens to bring them together.",
+      "zh": "在阿马多尔等船驶至桥拱下方，用长焦把船身和钢拱拉近。"
+    },
+    "route": {
+      "es": "Camina desde un acceso público de Amador hasta un punto abierto hacia el arco y vuelve por el mismo paseo.",
+      "en": "Walk from a public Amador entrance to an open view of the arch and return along the promenade.",
+      "zh": "从阿马多尔公共入口走到能看见钢拱的开阔处，再沿步道返回。"
+    }
+  },
+  "barro-colorado": {
+    "history": {
+      "es": "Tras llenarse el lago de Gatún, la antigua elevación quedó aislada como isla. El Smithsonian mantiene allí una estación de investigación tropical y organiza el acceso como parte de una visita guiada.",
+      "en": "After Gatún Lake filled, the former hill became an island. The Smithsonian runs a tropical research station there and arranges access through guided visits.",
+      "zh": "加通湖蓄水后，原先的山地成为岛屿。史密森尼研究所在岛上运营热带研究站，参观按其导览安排进行。"
+    },
+    "photoSpot": {
+      "es": "Desde el sendero autorizado, apunta hacia el dosel desde un claro indicado por el guía.",
+      "en": "Photograph the canopy from a clearing on the authorized trail when your guide stops there.",
+      "zh": "在向导指定停步的开放林隙，从许可步道朝树冠取景。"
+    },
+    "route": {
+      "es": "Sigue la convocatoria del Smithsonian en el muelle y toma el circuito de la isla que indique el guía para el grupo.",
+      "en": "Meet the Smithsonian group at its designated dock and follow the island circuit assigned by the guide.",
+      "zh": "按研究所通知到码头集合，登岛后走向导为团队安排的环线。"
+    }
+  },
+  "amador": {
+    "history": {
+      "es": "La calzada enlaza antiguas islas al sur de la ciudad y se construyó con material de la excavación del canal. A un lado queda la entrada navegable y al otro la bahía urbana.",
+      "en": "The causeway links former islands south of the city and was built with material from the canal excavation. The canal entrance lies on one side and the urban bay on the other.",
+      "zh": "堤道用开挖运河产生的石土连接了城南几座岛屿。一侧面向通航入口，另一侧面向城市海湾。"
+    },
+    "photoSpot": {
+      "es": "Busca un tramo peatonal abierto hacia el puente o gira hacia la ciudad para un encuadre de la bahía.",
+      "en": "Use an open pedestrian stretch facing the bridge, or turn toward the skyline for a bay view.",
+      "zh": "从开放的人行路段朝桥梁取景，或转向城市一侧拍海湾与天际线。"
+    },
+    "route": {
+      "es": "Empieza junto al Biomuseo, continúa por el paseo hacia Naos y vuelve desde la isla que te deje tiempo suficiente para regresar.",
+      "en": "Begin by the Biomuseo, follow the causeway toward Naos and turn back at the island that leaves you enough time for the return.",
+      "zh": "从生物博物馆旁起步，沿堤道走向瑙斯岛，按剩余时间选岛屿或路段折返。"
+    }
+  },
+  "biomuseo": {
+    "history": {
+      "es": "Frank Gehry diseñó una silueta de cubiertas de colores frente a la entrada del Pacífico. Dentro, el recorrido explica la formación del istmo y los intercambios biológicos que hizo posibles.",
+      "en": "Frank Gehry designed the colorful roofline overlooking the Pacific entrance. Inside, the galleries explain the formation of the isthmus and the biological exchange it enabled.",
+      "zh": "弗兰克·盖里设计的彩色屋面面向运河太平洋入口。馆内展线讲述地峡的形成，以及地峡出现后南北美洲之间的生物交流。"
+    },
+    "photoSpot": {
+      "es": "Desde el paseo de Amador usa un ángulo oblicuo para separar las cubiertas de colores.",
+      "en": "Shoot from an oblique angle on the Amador promenade to separate the colorful roofs.",
+      "zh": "从阿马多尔滨海道斜向拍摄，让多层彩色屋面彼此分开。"
+    },
+    "route": {
+      "es": "Recorre la exposición sobre el istmo antes de las galerías de biodiversidad y termina con la vista exterior de las cubiertas.",
+      "en": "See the isthmus exhibition before the biodiversity galleries and finish outside with the roofline.",
+      "zh": "先看地峡展览，再看生物多样性展厅，最后从室外看彩色屋顶。"
+    }
+  },
+  "punta-culebra": {
+    "history": {
+      "es": "El centro del Smithsonian ocupa un extremo rocoso de Naos. Las exhibiciones marinas y el sendero de bosque seco dan dos lecturas del mismo litoral del Pacífico.",
+      "en": "The Smithsonian center occupies a rocky point on Naos. Marine exhibits and a dry-forest trail show two sides of the same Pacific shoreline.",
+      "zh": "史密森尼自然中心位于瑙斯岛的岩石岬角。海洋展区与干燥森林步道展示了同一条太平洋海岸的两个生态侧面。"
+    },
+    "photoSpot": {
+      "es": "Fotografía la costa desde el sendero indicado y evita el flash en las exhibiciones de fauna.",
+      "en": "Photograph the shore from the marked trail and avoid flash in wildlife exhibits.",
+      "zh": "从标示步道拍岸线，拍动物展区时避免使用闪光灯。"
+    },
+    "route": {
+      "es": "Desde la entrada de Naos ve a las exhibiciones marinas, sigue por el bosque seco y termina junto a la costa.",
+      "en": "From the Naos entrance, visit the marine exhibits, continue through the dry forest and finish by the shore.",
+      "zh": "从瑙斯岛入口走到海洋展区，接上干燥森林步道，最后到海岸一侧停留。"
+    }
+  },
+  "ancon": {
+    "history": {
+      "es": "La loma se levanta entre la antigua Zona del Canal y el centro histórico. Su posición explica por qué desde la subida aparecen tanto los muelles como las calles compactas del casco colonial.",
+      "en": "The hill rises between the former Canal Zone and the old city. Its position explains why the climb opens views of both docks and the compact streets of the colonial quarter.",
+      "zh": "山丘位于原运河区和历史城区之间。上坡时既能看到码头与航运设施，也能辨认出旧城紧凑的街巷。"
+    },
+    "photoSpot": {
+      "es": "Busca un claro autorizado para separar el casco histórico y el canal en dos encuadres.",
+      "en": "Use an open authorized spot for separate frames of the old city and the canal.",
+      "zh": "在许可的开阔处分别拍老城和运河，不必勉强把两个方向装进同一张照片。"
+    },
+    "route": {
+      "es": "Toma la subida pavimentada desde el portón abierto, detente en el mirador y baja por la misma vía peatonal habilitada.",
+      "en": "Follow the paved climb from the open gate, pause at the viewpoint and descend along the same authorized route.",
+      "zh": "从开放闸门沿铺装路上山，在观景点停留后沿同一条许可步行路线下山。"
+    }
+  },
+  "panama-viejo": {
+    "history": {
+      "es": "La primera ciudad española de la costa pacífica continental quedó en ruinas tras el ataque de 1671. La torre y las trazas de los edificios permiten reconocer la escala del asentamiento anterior al traslado al Casco Antiguo.",
+      "en": "The first Spanish city on the mainland Pacific coast lay in ruins after the 1671 attack. The tower and building outlines preserve the scale of the settlement that preceded Casco Antiguo.",
+      "zh": "1671年的袭击使这座美洲大陆太平洋岸早期西班牙城市成为废墟。塔楼与建筑遗迹仍能显示迁都历史城区前的城市规模。"
+    },
+    "photoSpot": {
+      "es": "A ras de suelo, encuadra la torre con un muro bajo para mostrar la relación entre altura y planta.",
+      "en": "From ground level, frame the tower with a low wall to show the relationship between height and ground plan.",
+      "zh": "从地面以低矮残墙为前景拍塔楼，表现建筑高度和遗址平面的关系。"
+    },
+    "route": {
+      "es": "Empieza en el museo del sitio, continúa entre los muros bajos hasta la torre y vuelve al acceso por el circuito indicado.",
+      "en": "Start in the site museum, continue past the low walls to the tower and return to the entrance along the marked circuit.",
+      "zh": "先看遗址博物馆，再经低矮残墙到塔楼所在区，沿标示线路返回入口。"
+    }
+  },
+  "casco-antiguo": {
+    "history": {
+      "es": "El nuevo núcleo urbano se levantó en San Felipe después del abandono de Panamá Viejo. Las plazas, iglesias y murallas forman una secuencia compacta que se entiende mejor a pie.",
+      "en": "The city was rebuilt in San Felipe after Panamá Viejo was abandoned. Squares, churches and seawalls form a compact sequence best understood on foot.",
+      "zh": "巴拿马旧城废弃后，新城区在圣费利佩兴建。广场、教堂和海防城墙相距不远，步行串联最容易读懂其布局。"
+    },
+    "photoSpot": {
+      "es": "Desde el paseo de Esteban Huertas, combina el parapeto con la bahía y el perfil de la ciudad.",
+      "en": "From the Esteban Huertas promenade, frame the parapet with the bay and city skyline.",
+      "zh": "从埃斯特万·韦尔塔斯步道把矮墙、海湾和城市轮廓拍在一起。"
+    },
+    "route": {
+      "es": "Enlaza Independencia, Bolívar y Plaza de Francia, y termina junto al agua en el Paseo de Esteban Huertas.",
+      "en": "Link Independence, Bolívar and France squares, then finish by the water on the Esteban Huertas promenade.",
+      "zh": "串联独立广场、玻利瓦尔广场和法国广场，最后到埃斯特万·韦尔塔斯滨海步道。"
+    }
+  },
+  "museo-del-canal": {
+    "history": {
+      "es": "El museo ocupa un edificio histórico de la Plaza de la Independencia. Sus documentos, fotografías y objetos explican las etapas del proyecto y permiten conectar el trabajo de construcción con el funcionamiento actual.",
+      "en": "The museum occupies a historic building on Independence Square. Documents, photographs and objects connect the canal’s construction phases to its operation today.",
+      "zh": "博物馆位于独立广场的历史建筑内。档案、照片和实物把几个建设阶段与今日运河的运营联系起来。"
+    },
+    "photoSpot": {
+      "es": "En la plaza encuadra el frente del museo desde el lado opuesto para conservar su escala urbana.",
+      "en": "Photograph the museum from across the square to show how it fits into the urban setting.",
+      "zh": "在广场对面拍馆舍正面，让周围空间帮助表现建筑尺度。"
+    },
+    "route": {
+      "es": "Desde la plaza entra al museo, sigue las etapas del proyecto en orden y deja tiempo al final para la sala que más te interese.",
+      "en": "Enter from the square, follow the construction phases in sequence and return to your most interesting gallery at the end.",
+      "zh": "由广场入馆，按建设阶段的顺序看展，结束前再回到最感兴趣的一间展厅。"
+    }
+  },
+  "teatro-nacional": {
+    "history": {
+      "es": "El teatro pertenece al conjunto cívico de San Felipe. La fachada y, durante una función o visita habilitada, la sala y su techo pintado muestran el carácter ceremonial del edificio.",
+      "en": "The theater belongs to San Felipe’s civic ensemble. Its façade and, during an event or authorized visit, its hall and painted ceiling show the building’s ceremonial character.",
+      "zh": "国家剧院是圣费利佩公共建筑群的一部分。正立面、演出或开放参观时可见的观众厅和顶画，体现了建筑的仪典性。"
+    },
+    "photoSpot": {
+      "es": "Desde Plaza Bolívar, desplázate lateralmente para incluir el volumen del teatro sin bloquear el paso.",
+      "en": "From Plaza Bolívar, move to the side to frame more of the theater without blocking the walkway.",
+      "zh": "在玻利瓦尔广场沿侧边移动取景，把剧院更多的体量拍进去，同时保持通道畅通。"
+    },
+    "route": {
+      "es": "Mira la fachada desde Plaza Bolívar y pasa a la sala por la entrada indicada cuando la función o visita lo permita.",
+      "en": "View the façade from Plaza Bolívar, then enter the hall through the marked entrance for a performance or authorized visit.",
+      "zh": "先从玻利瓦尔广场看立面，有演出或开放参观时再从标示入口进厅。"
+    }
+  },
+  "plaza-francia": {
+    "history": {
+      "es": "La plaza recuerda la etapa francesa de la construcción del canal. El obelisco ocupa el centro, mientras las antiguas bóvedas vinculan este extremo de San Felipe con la defensa costera.",
+      "en": "The square commemorates the French stage of canal construction. The obelisk stands at the center, while the old vaults connect this end of San Felipe to coastal defense.",
+      "zh": "广场纪念法国参与开凿运河的阶段。中央矗立方尖碑，旧拱室则保留了圣费利佩半岛末端的海防痕迹。"
+    },
+    "photoSpot": {
+      "es": "En el nivel de la plaza, encuadra el obelisco con las bóvedas para mostrar su relación.",
+      "en": "From square level, frame the obelisk with the old vaults to show how they relate.",
+      "zh": "在广场地面把方尖碑和旧拱室一同拍入，交代两个地标的位置关系。"
+    },
+    "route": {
+      "es": "Empieza al nivel del obelisco, sube al paseo y vuelve hacia San Felipe por las calles peatonales del casco.",
+      "en": "Start at obelisk level, ascend to the promenade and walk back toward San Felipe through the historic streets.",
+      "zh": "先在方尖碑所在的广场层观赏，再上步道，之后沿历史街巷走回圣费利佩。"
+    }
+  },
+  "catedral-metropolitana": {
+    "history": {
+      "es": "La catedral domina la Plaza de la Independencia. Mirar desde el centro de la plaza deja ver el contraste entre el cuerpo de piedra y las dos torres claras que enmarcan la fachada.",
+      "en": "The cathedral anchors Independence Square. From the middle of the square, the stone central body contrasts with the two light towers framing the façade.",
+      "zh": "主教座堂是独立广场上的主要建筑。从广场中央望去，中央石砌部分和两侧浅色钟塔形成对比。"
+    },
+    "photoSpot": {
+      "es": "Retrocede en la plaza para incluir las dos torres y deja aire por encima del remate.",
+      "en": "Step back in the square to fit both towers and leave space above their tops.",
+      "zh": "在广场向后退些，把两座钟塔都纳入画面，并在塔尖上方留出空间。"
+    },
+    "route": {
+      "es": "Mira la fachada completa desde el centro de la plaza, acércate después al portal y entra únicamente en el horario indicado.",
+      "en": "View the full façade from the middle of the square, then approach the portal and enter during the posted visitor period.",
+      "zh": "先从广场中央看完整立面，再靠近门廊，在标明可参观的时段入内。"
+    }
+  },
+  "mercado-mariscos": {
+    "history": {
+      "es": "El mercado conecta la pesca local con la compra diaria y los puestos de comida. El recorrido cambia de ambiente entre los mostradores de venta y el paseo exterior de la bahía.",
+      "en": "The market connects local fishing with everyday shopping and food stalls. The atmosphere changes between the sales counters and the outdoor bay promenade.",
+      "zh": "海鲜市场把本地渔获、日常采购和即食餐饮连起来。从售卖区走到室外滨海步道，能体验两种空间。"
+    },
+    "photoSpot": {
+      "es": "Desde fuera, combina la fachada del mercado con las siluetas del litoral; para fotografiar un puesto, pide permiso.",
+      "en": "Outside, frame the market façade with the waterfront skyline. Ask before photographing a stall.",
+      "zh": "在外面把市场门面和岸线轮廓拍在一起；想拍具体摊位时先询问。"
+    },
+    "route": {
+      "es": "Recorre los puestos de venta, compara el menú de los comedores y vuelve al exterior por el paseo costero.",
+      "en": "Walk the sales area, compare menus at the food stands and return outside along the waterfront.",
+      "zh": "先逛水产售卖区，按菜单挑选餐饮摊位，最后回到室外滨海步道。"
+    }
+  },
+  "cinta-costera": {
+    "history": {
+      "es": "El paseo se extiende entre el litoral de la bahía y la avenida Balboa. Su recorrido alterna vistas hacia el casco histórico con una perspectiva abierta de los edificios contemporáneos.",
+      "en": "The promenade runs between the bay and Avenida Balboa. It alternates views toward the historic district with open perspectives on modern towers.",
+      "zh": "滨海步道位于海湾与巴尔博亚大道之间。沿线一侧可以看历史城区，另一侧则能拍到现代高楼的开阔景观。"
+    },
+    "photoSpot": {
+      "es": "Desde un ensanche del paseo, deja que la curva de la costa sirva de línea hacia el casco histórico.",
+      "en": "From a wider part of the promenade, use the curve of the coast as a leading line toward the old quarter.",
+      "zh": "在步道较宽处取景，以弯曲的海岸线引向老城。"
+    },
+    "route": {
+      "es": "Elige una entrada por avenida Balboa, sigue la orilla hacia el Casco y usa un cruce señalado para continuar a San Felipe.",
+      "en": "Enter from Avenida Balboa, follow the waterfront toward Casco and take a marked crossing onward to San Felipe.",
+      "zh": "从巴尔博亚大道选一处入口，沿岸向老城走，经人行横道继续到圣费利佩。"
+    }
+  },
+  "museo-mola": {
+    "history": {
+      "es": "La colección presenta la mola como una forma de arte de las mujeres guna. El visitante puede ver cómo el corte superpuesto de telas crea líneas, colores y profundidad en cada pieza.",
+      "en": "The collection presents mola as an art form of Guna women. Layered cut fabric creates line, color and depth across individual pieces.",
+      "zh": "博物馆以古纳女性创作的莫拉织物为主体，可以观察多层彩布怎样经过剪裁形成线条、颜色和纵深。"
+    },
+    "photoSpot": {
+      "es": "Si la sala permite fotos, encuadra una pequeña parte del diseño para distinguir capas y puntadas.",
+      "en": "Where photography is permitted, frame a small section to show the layers and stitching.",
+      "zh": "展厅允许拍摄时，选一小段图案近拍，让布层和缝线清楚呈现。"
+    },
+    "route": {
+      "es": "Empieza por la explicación de la técnica, sigue hacia las molas narrativas y vuelve a mirar los cortes en las piezas más detalladas.",
+      "en": "Start with the technique display, continue to the narrative molas and revisit the cutwork in the most detailed pieces.",
+      "zh": "先看技法介绍，再看叙事主题的莫拉，最后回看细节最多的作品，辨认剪裁层次。"
+    }
+  },
+  "museo-libertad": {
+    "history": {
+      "es": "Las exhibiciones conectan la historia panameña con la defensa de los derechos humanos a través de documentos y testimonios. La visita se presta a leer por temas y hacer pausas entre salas.",
+      "en": "Documents and testimonies connect Panamanian history with the defense of human rights. Read by theme and leave time for pauses between rooms.",
+      "zh": "展览用文献和见证材料把巴拿马近现代史与人权议题联系起来。适合按主题阅读，每个展厅之间留一些停顿时间。"
+    },
+    "photoSpot": {
+      "es": "Desde el exterior de Amador, busca un ángulo que muestre la geometría del edificio sin recortar la entrada.",
+      "en": "From outside on Amador, frame the geometry of the building while retaining its entrance in the shot.",
+      "zh": "在阿马多尔一侧的室外找角度，把建筑几何轮廓与入口一起拍入。"
+    },
+    "route": {
+      "es": "Recorre primero la exposición que da el contexto panameño y dedica después una pausa a escuchar o leer un testimonio completo.",
+      "en": "Begin with the exhibition that sets the Panamanian context, then give yourself time to hear or read one full testimony.",
+      "zh": "先看介绍巴拿马历史背景的展区，再留出时间完整读完或听完一段见证材料。"
+    }
+  },
+  "portobelo": {
+    "history": {
+      "es": "Las defensas formaban parte del puerto colonial de comercio transatlántico. Los emplazamientos bajos de las baterías explican cómo los cañones cubrían las entradas y fondeaderos de la bahía.",
+      "en": "The defenses protected a colonial port of transatlantic trade. The low batteries show how guns covered the bay’s entrances and anchorages.",
+      "zh": "波托韦洛防御工事保护殖民时期的跨大西洋贸易港。低处炮台的布置说明火炮如何瞄向港湾入口和锚地。"
+    },
+    "photoSpot": {
+      "es": "Desde la zona pública, incluye el frente de una batería y el agua para mostrar hacia dónde apuntaba.",
+      "en": "From a public area, frame the front of a battery with the water to show which way it faced.",
+      "zh": "从公共区域把炮台前沿与海水同框，看清工事的朝向。"
+    },
+    "route": {
+      "es": "Desde el pueblo entra por el acceso abierto de San Jerónimo y continúa por el borde público de la bahía hacia la Real Aduana.",
+      "en": "From town, start at the open entrance to San Jerónimo and follow the public bay edge toward the Royal Customs House.",
+      "zh": "从镇上进入圣赫罗尼莫开放入口，然后沿海湾公共边缘走向皇家海关。"
+    }
+  },
+  "san-lorenzo": {
+    "history": {
+      "es": "La fortificación domina la desembocadura del Chagres. Desde el promontorio se comprende su papel en la defensa de la salida caribeña de la ruta histórica por el río.",
+      "en": "The fort commands the mouth of the Chagres. The headland makes its defensive role at the Caribbean exit of the historic river route clear.",
+      "zh": "堡垒扼守查格雷斯河口。站在岬角开放区域，能理解它如何保护历史河道通往加勒比海的出口。"
+    },
+    "photoSpot": {
+      "es": "En una zona habilitada, deja el muro como primer plano y la boca del río al fondo.",
+      "en": "From an authorized area, put a wall in the foreground with the river mouth beyond.",
+      "zh": "在获准开放处用堡墙作前景，把河口放在远处。"
+    },
+    "route": {
+      "es": "Después del acceso, localiza primero la vista del río y termina en el lado abierto hacia el Caribe, siguiendo la circulación indicada.",
+      "en": "After entering, first find the river view and finish on the open Caribbean-facing side, following the posted route.",
+      "zh": "过入口后先找俯瞰河口的点位，再按标示线路走到面向加勒比海的开放一侧。"
+    }
+  },
+  "iglesia-san-felipe": {
+    "history": {
+      "es": "El templo está ligado a la devoción del Cristo Negro en Portobelo. Su posición junto al centro del poblado hace visible cómo las celebraciones conectan iglesia, calles y espacios públicos.",
+      "en": "The church is associated with the Black Christ devotion in Portobelo. Its central position shows how observances connect the church, streets and public spaces.",
+      "zh": "教堂与波托韦洛的黑基督信仰传统相连。它位于镇中心，礼拜与节庆会把教堂、街道和公共空间串在一起。"
+    },
+    "photoSpot": {
+      "es": "Desde el frente público, centra la portada y evita fotografiar de cerca a los fieles durante el culto.",
+      "en": "From the public frontage, center the entrance and avoid close photos of worshippers during services.",
+      "zh": "从公共前场正对教堂入口取景；礼拜期间避免近距离拍摄信众。"
+    },
+    "route": {
+      "es": "Desde el centro del pueblo, recorre primero el frente del templo y pasa luego al interior solo cuando el culto permita la visita.",
+      "en": "From the town center, walk to the front of the church and visit the interior when worship arrangements allow.",
+      "zh": "从镇中心走到教堂正面，按礼拜安排在允许参观时入内。"
+    }
+  },
+  "gatun-dam": {
+    "history": {
+      "es": "La presa formó el lago que el canal utiliza como tramo navegable. Sus diques y el vertedero cumplen funciones de represa y regulación diferentes del ascenso de barcos en las esclusas vecinas.",
+      "en": "The dam formed the lake used as a navigable canal reach. Its embankments and spillway hold back and regulate water, separate from the vessel-lifting function of the nearby locks.",
+      "zh": "大坝蓄水形成运河通航所用的湖面。堤坝和溢洪道负责蓄水及调节流量，附近船闸则负责升降船舶。"
+    },
+    "photoSpot": {
+      "es": "En un punto autorizado, encuadra el agua retenida o el vertedero sin cruzar el perímetro operativo.",
+      "en": "At an authorized spot, photograph the reservoir or spillway from outside the operational boundary.",
+      "zh": "在允许停留的地点拍水库或溢洪道，保持在作业区边界以外。"
+    },
+    "route": {
+      "es": "Consulta un punto de observación habilitado, distingue presa y vertedero desde el perímetro público y continúa a las esclusas para comparar funciones.",
+      "en": "Choose an authorized viewing point, distinguish the dam and spillway from public space and continue to the locks to compare functions.",
+      "zh": "选一个允许停留的观察点，在公共范围辨认坝体与溢洪道，再去船闸对比两者功能。"
+    }
+  },
+  "monumento-goethals": {
+    "history": {
+      "es": "El monumento recuerda a George W. Goethals y su papel en la construcción del canal. Su eje enlaza el espacio bajo de Balboa con la ladera y el edificio administrativo.",
+      "en": "The monument commemorates George W. Goethals and his role in building the canal. Its axis links lower Balboa to the hillside and the administrative building.",
+      "zh": "纪念碑纪念乔治·戈瑟尔斯在运河建设中的作用。纪念碑的中轴把巴尔博亚山脚与坡上的运河管理大楼连成一线。"
+    },
+    "photoSpot": {
+      "es": "Sitúate al nivel bajo de las escaleras y encuadra el monumento con la ladera atrás.",
+      "en": "Stand at the lower level of the stairs and frame the monument against the hillside.",
+      "zh": "站在较低一层台阶附近，用后方山坡衬托纪念碑。"
+    },
+    "route": {
+      "es": "Sube por el eje peatonal del monumento, vuelve al nivel bajo y continúa hacia el edificio administrativo si está dentro de tu itinerario.",
+      "en": "Walk up the monument’s pedestrian axis, return to the lower level and continue toward the administration building if it is on your itinerary.",
+      "zh": "沿纪念碑的人行轴线上行，再退回较低位置。行程允许时接着走向运河管理大楼。"
+    }
+  }
+}

@@ -34,12 +34,12 @@ export const sources: Record<string, { url: string; operator?: Record<Locale, st
   stri: { url: 'https://stri.si.edu/visit/barro-colorado/plan-your-visit', operator: smithsonian },
   culebra: { url: 'https://stri.si.edu/visit/punta-culebra', operator: smithsonian },
   bio: { url: 'https://biomuseo.org/', operator: localized('Biomuseo', 'Biomuseo', '巴拿马生物博物馆') },
-  viejo: { url: 'https://www.panamaviejo.org/', operator: localized('Patronato Panamá Viejo', 'Patronato Panamá Viejo', '巴拿马古城遗址管理委员会') },
+  viejo: { url: 'https://www.patronatopanamaviejo.org/visitanos/', operator: localized('Patronato Panamá Viejo', 'Patronato Panamá Viejo', '巴拿马古城遗址管理委员会') },
   casco: { url: casco },
-  museocanal: { url: 'https://www.museodelcanal.com/', operator: localized('Patronato del Museo del Canal Interoceánico de Panamá', 'Panama Interoceanic Canal Museum board', '巴拿马跨洋运河博物馆理事会') },
+  museocanal: { url: 'https://museodelcanal.com/compra-boletos/', operator: localized('Patronato del Museo del Canal Interoceánico de Panamá', 'Panama Interoceanic Canal Museum board', '巴拿马跨洋运河博物馆理事会') },
   cultura: { url: 'https://micultura.gob.pa/', operator: localized('Ministerio de Cultura', 'Ministry of Culture', '巴拿马文化部') },
-  mumo: { url: 'https://museodelamola.org/' },
-  libertad: { url: 'https://museodelalibertad.org/' },
+  mumo: { url: 'https://museodelamola.org/', operator: localized('Fundación Alberto Motta', 'Alberto Motta Foundation', '阿尔韦托·莫塔基金会') },
+  libertad: { url: 'https://museodelalibertad.org/visita/', operator: localized('Fundación Democracia y Libertad', 'Democracy and Freedom Foundation', '民主与自由基金会') },
   unesco: { url: 'https://whc.unesco.org/en/list/135', operator: localized('Patronato de Portobelo y San Lorenzo', 'Portobelo and San Lorenzo governing board', '波托韦洛与圣洛伦索管理委员会') },
   porto: { url: 'https://sicultura.gob.pa/espacios-culturales/monumentos-sitios-declarados-patrimonio/conjunto-monumental-historico-de-portobelo' },
   soberania: { url: 'https://www.tourismpanama.com/outdoors-and-nature/nature-parks/national-parks/soberania-national-park/', operator: localized('Ministerio de Ambiente', 'Ministry of Environment', '巴拿马环境部') },
@@ -52,6 +52,7 @@ export const sources: Record<string, { url: string; operator?: Record<Locale, st
   avifauna: { url: 'https://www.pipelineroad.org/en/avifauna', operator: localized('Fundación Avifauna Eugene Eisenmann', 'Eugene Eisenmann Avifauna Foundation', '尤金·艾森曼鸟类基金会') },
   interactive: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/centro-de-interactivo-del-canal-de-panama/', operator: acp },
   admin: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/edificio-de-la-administracion-del-canal-de-panama/', operator: acp },
+  charco: { url: 'https://www.miambiente.gob.pa/el-sendero-el-charco-espera-por-los-visitantes/', operator: localized('Ministerio de Ambiente y ECOCROCS PANAMÁ', 'Ministry of Environment and ECOCROCS PANAMÁ', '巴拿马环境部与 ECOCROCS PANAMÁ 社区组织') },
   trails: { url: 'https://www.tourismpanama.com/outdoors-and-nature/nature-parks/national-parks/soberania-national-park/', operator: environment },
   achiote: { url: 'https://miambiente.gob.pa/mejoras-al-parque-nacional-san-lorenzo-impulsaran-el-turismo-ecologico-y-brindaran-mejores-experiencias-al-visitante/', operator: localized('Ministerio de Ambiente (tramo del área protegida)', 'Ministry of Environment (protected-area section)', '巴拿马环境部（保护区路段）') },
   galeta: { url: 'https://stri.si.edu/es/visitenos/punta-galeta/planifique-su-visita', operator: smithsonian },
@@ -152,7 +153,26 @@ export const nearbyLabels = {
   },
 };
 
-export const visitDetails: Record<string, { hours?: Record<Locale, string>; admission?: Record<Locale, string> }> = {
+export const visitDetails: Record<string, { hours?: Record<Locale, string>; admission?: Record<Locale, string>; source?: string }> = {
+  soberania: {
+    hours: localized('Horario general 08:00–16:00 todos los días; los senderos tienen sus propios accesos.', 'General park hours are 08:00–16:00 daily; individual trails have their own access arrangements.', '公园常规时段为每日 08:00–16:00，各步道按本身入口安排通行。'),
+    source: 'https://miambiente.gob.pa/miambiente-invita-a-conocer-sus-parques-nacionales-y-reservas-de-vida-silvestre/',
+  },
+  'altos-campana': {
+    hours: localized('Parque 08:00–16:00 todos los días; mirador Caja de Agua 06:00–18:00.', 'Park 08:00–16:00 daily; Caja de Agua lookout 06:00–18:00.', '公园每日 08:00–16:00，卡哈德阿瓜观景台 06:00–18:00。'),
+    source: 'https://miambiente.gob.pa/miambiente-invita-a-conocer-sus-parques-nacionales-y-reservas-de-vida-silvestre/',
+  },
+  ancon: {
+    hours: localized('Todos los días 06:00–18:00.', 'Daily 06:00–18:00.', '每日 06:00–18:00。'),
+    source: 'https://miambiente.gob.pa/miambiente-informa-nuevo-horario-de-la-reserva-natural-cerro-ancon/',
+  },
+  'museo-libertad': {
+    hours: localized('Martes a viernes 09:30–16:00, taquilla hasta las 15:30; sábado y domingo 10:00–18:00, taquilla hasta las 17:15. Lunes cerrado.', 'Tuesday to Friday 09:30–16:00, ticket desk until 15:30; Saturday and Sunday 10:00–18:00, ticket desk until 17:15. Closed Monday.', '周二至周五 09:30–16:00，售票至 15:30；周六、周日 10:00–18:00，售票至 17:15。周一闭馆。'),
+    admission: localized('Turistas y no residentes: adultos B/.12, menores de 6 a 17 años B/.9.', 'Tourists and nonresidents: adults B/.12, ages 6–17 B/.9.', '游客与非居民成人 12 巴波亚，6–17 岁 9 巴波亚。'),
+  },
+  'museo-afroantillano': {
+    admission: localized('Entrada gratuita según la ficha de MiCultura.', 'Free admission according to the Ministry of Culture visitor sheet.', '按巴拿马文化部参观资料免费入馆。'),
+  },
   summit: {
     hours: localized('Martes a domingo, 08:00–16:00. Último ingreso a las 15:30. Lunes cerrado.', 'Tuesday to Sunday, 08:00–16:00. Last entry at 15:30. Closed Monday.', '周二至周日 08:00–16:00，15:30 停止入场。周一闭园。'),
   },
@@ -161,6 +181,7 @@ export const visitDetails: Record<string, { hours?: Record<Locale, string>; admi
     admission: localized('Registro en la sede administrativa y pago en el portal de MiAmbiente.', 'Register at the administrative office and pay on the Ministry of Environment portal.', '在管理办公室登记，并通过巴拿马环境部平台缴费。'),
   },
   miraflores: {
+    hours: localized('Todos los días 08:00–18:00. La taquilla cierra a las 17:00.', 'Daily 08:00–18:00. The ticket desk closes at 17:00.', '每日 08:00–18:00，售票处 17:00 关闭。'),
     admission: localized('No residentes: B/.17,22 adultos, B/.7,22 de 6 a 12 años. Menores de 6 años gratis.', 'Nonresidents: B/.17.22 for adults and B/.7.22 for ages 6–12. Children under 6 enter free.', '非居民成人 17.22 巴波亚，6–12 岁儿童 7.22 巴波亚，未满 6 岁免费。'),
   },
   'agua-clara': {
@@ -182,6 +203,35 @@ export const visitDetails: Record<string, { hours?: Record<Locale, string>; admi
   'gatun-locks': {
     hours: localized('Mirador: todos los días, 08:30–16:30.', 'Viewpoint: daily, 08:30–16:30.', '观景台每日 08:30–16:30 开放。'),
     admission: localized('El boleto del Centro de Visitantes de Agua Clara incluye el mirador.', 'The Agua Clara Visitor Center ticket includes the viewpoint.', '阿瓜克拉拉游客中心门票包含旧船闸观景台。'),
+  },
+  metropolitano: {
+    source: 'https://cdn.parquemetropolitano.org/wp-content/uploads/PNM-PRO-AC-001_Procedimiento_de_Entrada.pdf',
+    hours: localized('Entrada diaria 07:00–16:30; salida hasta las 17:00.', 'Daily entry 07:00–16:30; exit by 17:00.', '每日 07:00–16:30 入园，17:00 前离园。'),
+    admission: localized('Los visitantes mayores de 3 años pagan la entrada en el centro de visitantes.', 'Visitors over 3 pay admission at the visitor center.', '超过 3 岁的游客在游客中心缴费入园。'),
+  },
+  biomuseo: {
+    hours: localized('Martes a domingo. Consulta el horario de la fecha de tu visita en el sitio del museo.', 'Tuesday to Sunday. See the museum site for hours on your chosen date.', '周二至周日开放，具体日期的起止时间见博物馆官网。'),
+    admission: localized('Tarifa internacional: adultos B/.20; menores de 5 a 17 años B/.12.', 'International admission: adults B/.20; ages 5–17 B/.12.', '国际游客成人 20 巴波亚，5–17 岁 12 巴波亚。'),
+  },
+  'panama-viejo': {
+    hours: localized('Martes a domingo 08:30–17:30; última compra a las 16:30.', 'Tuesday to Sunday, 08:30–17:30; ticket desk closes at 16:30.', '周二至周日 08:30–17:30，售票处 16:30 关闭。'),
+    admission: localized('Entradas en taquilla. Los menores de 6 años entran gratis en visitas familiares.', 'Buy tickets at the desk. Children under six enter free on family visits.', '可在售票处购票；家庭参观时，未满 6 岁的儿童免费。'),
+  },
+  'museo-del-canal': {
+    hours: localized('Martes a domingo 09:00–18:00; última admisión a las 17:30.', 'Tuesday to Sunday, 09:00–18:00; last admission at 17:30.', '周二至周日 09:00–18:00，17:30 停止入场。'),
+    admission: localized('La visita guiada requiere entrada al museo. Consulta los precios por categoría en la boletería oficial.', 'Guided tours require museum admission. See the official ticket page for prices by category.', '参加馆内导览须持博物馆门票，各票种价格见官方售票页。'),
+  },
+  'museo-mola': {
+    hours: localized('Martes a viernes 10:00–16:30; sábados y domingos 10:00–17:00. Lunes cerrado.', 'Tuesday to Friday 10:00–16:30; Saturday and Sunday 10:00–17:00. Closed Monday.', '周二至周五 10:00–16:30，周六、周日 10:00–17:00，周一闭馆。'),
+    admission: localized('Entrada gratuita.', 'Free admission.', '免费入馆。'),
+  },
+  'sendero-el-charco': {
+    hours: localized('Martes a domingo 08:00–16:00. Lunes cerrado por mantenimiento.', 'Tuesday to Sunday, 08:00–16:00. Closed Monday for maintenance.', '周二至周日 08:00–16:00，周一关闭维护。'),
+    admission: localized('El sendero es gratuito. Los baños secos y merenderos tienen tarifa propia.', 'The trail is free. Dry toilets and picnic facilities charge separately.', '步道免费，干式厕所与野餐设施另有使用费用。'),
+  },
+  'punta-galeta': {
+    hours: localized('El laboratorio está cerrado al público general. Participa solo en una actividad confirmada por el Smithsonian.', 'The laboratory is closed to the general public. Visit only for an activity confirmed by the Smithsonian.', '实验室暂不对一般公众开放，仅参加史密森尼研究所已确认的活动。'),
+    admission: localized('La participación se organiza con el Smithsonian.', 'Participation is arranged through the Smithsonian.', '活动通过史密森尼研究所安排。'),
   },
   'barro-colorado': {
     admission: localized('Visita con reserva previa a través del Smithsonian.', 'Advance reservation through the Smithsonian.', '须通过史密森尼热带研究所提前预约。'),

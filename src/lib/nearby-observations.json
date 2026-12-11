@@ -1,0 +1,302 @@
+{
+  "soberania": {
+    "es": "En el Oleoducto cambia de foco entre las ramas altas, los claros y el borde bajo del camino; cada altura ofrece un campo de visión distinto.",
+    "en": "Along Pipeline Road, shift your focus between upper branches, clearings and the low road verge. Each height offers a different view.",
+    "zh": "在输油管道步道上交替观察高枝、林间空地和贴地路缘，不同高度各有不同视野。"
+  },
+  "summit": {
+    "es": "Compara los sectores de plantas con los recintos de animales para entender cómo el jardín combina educación y conservación.",
+    "en": "Compare the plant collections with the animal areas to see how the garden combines education and conservation.",
+    "zh": "对照看植物展区和动物保育区域，理解园内怎样把环境教育和保护结合起来。"
+  },
+  "metropolitano": {
+    "es": "En la subida mira el bosque cercano; en el mirador compara ese mismo dosel con el horizonte urbano.",
+    "en": "Look at the close forest on the climb, then compare that canopy with the city horizon at the lookout.",
+    "zh": "上坡时留意近处森林，到观景台再把那片树冠与城市天际线作对照。"
+  },
+  "chagres": {
+    "es": "En los meandros del río, alterna la mirada entre la orilla a la sombra y la parte abierta al sol.",
+    "en": "At the river bends, alternate between looking at the shaded shore and the open sunny bank.",
+    "zh": "经过河湾时，交替观察树荫下的岸边和受光的开阔河岸。"
+  },
+  "gamboa": {
+    "es": "Desde el lado público de las calles, busca los porches y las casas elevadas de la antigua Zona del Canal.",
+    "en": "From public streets, look for porches and raised houses from the former Canal Zone.",
+    "zh": "在公共街道上留意原运河区住宅的门廊和架高的房屋。"
+  },
+  "gatun-lake": {
+    "es": "Comparar una isla boscosa con un carguero en tránsito ayuda a ver cuánto espacio comparte la naturaleza con la navegación.",
+    "en": "Compare a forested island with a passing cargo ship to see how much space nature shares with navigation.",
+    "zh": "把林岛和经过的货轮放在相同视野里，可以看出生态水域和航运共用的空间。"
+  },
+  "miraflores": {
+    "es": "Al pasar un buque, fija la vista en la altura del casco frente al muro. La separación cambia cuando la cámara sube o baja de nivel.",
+    "en": "As a ship passes, watch its hull relative to the wall. The gap changes as the chamber level rises or falls.",
+    "zh": "船舶过闸时，以闸墙为参照看船体；闸室水位改变时，两者的相对高度也会变化。"
+  },
+  "agua-clara": {
+    "es": "Desde el mirador, sigue el eje recto de las cámaras nuevas hacia el lago y observa dónde el buque reduce la velocidad.",
+    "en": "From the lookout, follow the straight axis of the new chambers toward the lake and watch where a ship slows.",
+    "zh": "在观景台顺着新闸室的直线看向湖面，留意船舶在哪里开始减速。"
+  },
+  "centenario": {
+    "es": "Mira cómo los cables se abren desde cada torre y redistribuyen la longitud visual del tablero sobre el agua.",
+    "en": "Watch the cables fan out from each tower and break up the apparent length of the deck over the water.",
+    "zh": "看拉索怎样从每座桥塔向外散开，把跨越水面的长桥面划出不同节奏。"
+  },
+  "americas": {
+    "es": "Desde Amador, separa con la mirada el arco de acero de los apoyos en ambas orillas antes de seguir un barco bajo el vano.",
+    "en": "From Amador, distinguish the steel arch from its supports on either bank before following a ship beneath the span.",
+    "zh": "从阿马多尔先区分钢拱与两岸支座，再看船舶如何从主跨下方通过。"
+  },
+  "barro-colorado": {
+    "es": "En el recorrido guiado, compara el ambiente bajo las copas con la luz que entra en un claro.",
+    "en": "On the guided walk, compare the environment beneath the canopy with the light entering a clearing.",
+    "zh": "随向导步行时，对照观察树冠下的环境与林间空地的光线。"
+  },
+  "amador": {
+    "es": "En un solo paseo puedes alternar la vista urbana del lado de la bahía y la navegación del lado del canal.",
+    "en": "On one walk, you can alternate between the city on the bay side and passing ships on the canal side.",
+    "zh": "同一趟步行中，可以一边看海湾侧的城市，一边看运河侧的航运。"
+  },
+  "biomuseo": {
+    "es": "Después de ver el mapa del istmo, vuelve a los paneles sobre las especies para relacionar la geología con sus desplazamientos.",
+    "en": "After seeing the isthmus map, return to the species displays to connect geology with the movement of wildlife.",
+    "zh": "看过地峡地图后回看物种迁移展陈，把地质变化和动植物迁徙联系起来。"
+  },
+  "punta-culebra": {
+    "es": "Alterna observaciones de costa rocosa y bosque seco para ver cómo cambia el hábitat a pocos pasos del mar.",
+    "en": "Alternate between the rocky shore and dry forest to see how the habitat changes just steps from the sea.",
+    "zh": "对照看岩岸与干燥森林，观察距海不远的几步路之间栖息地有什么变化。"
+  },
+  "ancon": {
+    "es": "En la cima compara el trazado compacto del casco antiguo con los amplios espacios portuarios del lado del canal.",
+    "en": "At the top, compare the compact street grid of the old quarter with the broad port areas on the canal side.",
+    "zh": "从山顶对照老城紧凑的街巷和运河一侧开阔的港区设施。"
+  },
+  "panama-viejo": {
+    "es": "A ras del suelo, sigue el contorno de los muros bajos para reconstruir mentalmente la trama junto a la torre.",
+    "en": "At ground level, follow the outline of the low walls to picture the former layout around the tower.",
+    "zh": "沿地面残墙的轮廓观察，在脑中还原塔楼周围的旧城区布局。"
+  },
+  "casco-antiguo": {
+    "es": "Compara las plazas interiores con el extremo marítimo de San Felipe para leer la transición de centro cívico a defensa costera.",
+    "en": "Compare the inner squares with the seaward end of San Felipe to see the transition from civic center to coastal defense.",
+    "zh": "对照内部广场与圣费利佩的临海末端，观察公共中心怎样过渡到海防边缘。"
+  },
+  "museo-del-canal": {
+    "es": "Escoge una fotografía o un plano de época y relaciónalo con una obra que puedas ver en tu visita al canal.",
+    "en": "Pick one historic photograph or plan and connect it with a structure you can see on a canal visit.",
+    "zh": "挑一幅老照片或工程图，把它与运河游览时能见到的实际设施对应起来。"
+  },
+  "teatro-nacional": {
+    "es": "Antes de entrar, observa cómo se abre la fachada hacia la plaza; en el interior, deja tiempo para mirar hacia el techo.",
+    "en": "Before entering, notice how the façade opens onto the square. Inside, take time to look up at the ceiling.",
+    "zh": "进场前看立面怎样朝向广场，入厅后留些时间抬头看顶画。"
+  },
+  "plaza-francia": {
+    "es": "Mira primero el monumento conmemorativo y luego el borde fortificado para distinguir las dos historias que se cruzan en la plaza.",
+    "en": "Look first at the memorial, then at the fortified edge to distinguish the two histories that meet in the square.",
+    "zh": "先看纪念碑，再看广场临海一侧的防御边缘，区分在此交会的两段历史。"
+  },
+  "catedral-metropolitana": {
+    "es": "Desde el centro de la plaza, fíjate en el cambio de material entre el cuerpo central y las torres.",
+    "en": "From the center of the square, look for the contrast in materials between the main body and the towers.",
+    "zh": "从广场中央看教堂，留意中央部分与两侧钟塔的材料差别。"
+  },
+  "mercado-mariscos": {
+    "es": "Visita los mostradores de venta antes de elegir comida: así se entiende qué parte del espacio funciona como mercado y qué parte como comedor.",
+    "en": "Walk past the fish counters before choosing food so you can distinguish the working market from the dining area.",
+    "zh": "先看水产售卖区再挑餐饮摊位，容易分清日常市场和即食餐饮区。"
+  },
+  "cinta-costera": {
+    "es": "Elige dos paradas: una hacia San Felipe para la ciudad histórica y otra hacia los edificios de la avenida Balboa.",
+    "en": "Pick two stops: one facing San Felipe for the old city and another facing the buildings along Avenida Balboa.",
+    "zh": "选两处停留点，一处面向圣费利佩老城，另一处朝巴尔博亚大道的高楼。"
+  },
+  "museo-mola": {
+    "es": "En una misma pieza, sigue el contorno de un motivo desde el color exterior hasta las capas que aparecen por debajo.",
+    "en": "In a single piece, follow a motif from its outer color to the layers exposed underneath.",
+    "zh": "在同一件莫拉上，沿一条纹样从外层颜色看到下方露出的多层布料。"
+  },
+  "museo-libertad": {
+    "es": "Dedica una pausa a un testimonio completo y luego ubícalo dentro de la cronología de la sala.",
+    "en": "Give one full testimony time, then place it within the gallery’s timeline.",
+    "zh": "留时间完整看一段见证材料，再把它放回展厅的时间线中理解。"
+  },
+  "portobelo": {
+    "es": "En San Jerónimo mira la orientación de las troneras; su eje hacia el agua explica más que una vista frontal del muro.",
+    "en": "At San Jerónimo, notice which way the gun openings face. Their angle toward the water tells you more than a front-on view of the wall.",
+    "zh": "在圣赫罗尼莫炮台留意炮眼方向。看它们怎样指向水面，比只看墙的正面更能理解防御用途。"
+  },
+  "san-lorenzo": {
+    "es": "Desde el promontorio alterna la vista aguas arriba y hacia el mar; son los dos frentes que explican el emplazamiento.",
+    "en": "From the headland, alternate upstream and seaward views. The two fronts explain the site’s position.",
+    "zh": "在岬角分别望向上游和大海，观察两个方向如何解释堡垒的选址。"
+  },
+  "iglesia-san-felipe": {
+    "es": "Mira la iglesia desde el espacio público del centro del pueblo para ver su relación con las calles por las que llegan los visitantes.",
+    "en": "View the church from the public space at the heart of town to see how it relates to the streets visitors use to approach.",
+    "zh": "从镇中心公共空间看教堂，理解它和人们到达时所走街道的关系。"
+  },
+  "gatun-dam": {
+    "es": "Sigue con la vista el agua embalsada y la salida del vertedero; en las esclusas vecinas busca en cambio el recorrido de los buques.",
+    "en": "Trace the reservoir and spillway with your eyes. At the nearby locks, look instead at the route taken by ships.",
+    "zh": "在大坝看蓄水和泄水方向；到旁边船闸，再看船只沿什么路径升降。"
+  },
+  "monumento-goethals": {
+    "es": "Desde el eje inferior, relaciona el frente del monumento con la escalinata y la sede que domina la ladera.",
+    "en": "From the lower axis, connect the monument frontage with the stairs and the headquarters on the slope.",
+    "zh": "沿山脚中轴把纪念碑正面、台阶和山坡上的管理大楼联系起来。"
+  },
+  "rainforest-discovery": {
+    "es": "Pasa del observatorio de colibríes a la torre para comparar las aves a distintas alturas del bosque.",
+    "en": "Move from the hummingbird deck to the tower to compare bird activity at different forest heights.",
+    "zh": "从蜂鸟观察平台走到观鸟塔，比较不同森林高度的鸟类活动。"
+  },
+  "canal-interactivo": {
+    "es": "Relaciona el modelo de la cuenca con el simulador: el primero muestra de dónde llega el agua, el segundo cómo se usa en un tránsito.",
+    "en": "Connect the watershed model with the simulator: one shows where the water comes from, the other how it is used in transit.",
+    "zh": "把流域模型和过闸模拟联系一起看，一个说明水从哪里来，一个说明通航如何用水。"
+  },
+  "edificio-administracion": {
+    "es": "Compara la simetría exterior con la rotonda interior y busca qué escena de construcción aparece en cada mural.",
+    "en": "Compare the exterior symmetry with the rotunda and look for the construction scene in each mural.",
+    "zh": "对照正立面的对称和内部圆厅，在每幅壁画中辨认不同的工程场景。"
+  },
+  "pipeline-road": {
+    "es": "Cuando el camino pasa de bosque cerrado a un claro, detente a escuchar antes de usar prismáticos.",
+    "en": "When the path opens out from close forest into a clearing, stop to listen before raising your binoculars.",
+    "zh": "步道从密林通向空地时，先停步听鸟鸣，再用望远镜找位置。"
+  },
+  "sendero-plantacion": {
+    "es": "Fíjate en el ancho de la antigua vía y en las plantas cultivadas que hoy aparecen entre vegetación de bosque.",
+    "en": "Look at the width of the old road and the cultivated plants now growing among forest vegetation.",
+    "zh": "留意旧路的宽度，看从前种植的植物怎样夹杂在林地植被之间。"
+  },
+  "sendero-el-charco": {
+    "es": "Sigue el sonido de la quebrada desde el puente hasta el sendero bajo; el agua se aprecia mejor desde tierra firme.",
+    "en": "Follow the sound of the creek from the bridge to the lower trail; watch the water from firm ground.",
+    "zh": "从小桥走到低处步道，顺着水声观察溪流，只在稳固地面停留。"
+  },
+  "achiote": {
+    "es": "Compara los árboles bajos junto a las casas con el borde de bosque más alto desde paradas permitidas.",
+    "en": "Compare the low trees near homes with the taller forest edge from permitted roadside stops.",
+    "zh": "在许可停车点对照居民点旁矮树和更高的森林边缘，比较不同观察视野。"
+  },
+  "punta-galeta": {
+    "es": "En actividades autorizadas, compara las raíces expuestas con los bordes inundados para entender el papel de la marea.",
+    "en": "On an authorized program, compare exposed roots with inundated edges to understand the role of the tide.",
+    "zh": "在获准活动中对照裸露根系与被海水覆盖的边缘，理解潮汐在红树林中的作用。"
+  },
+  "altos-campana": {
+    "es": "En el mirador distingue primero la cresta cercana y luego busca cómo baja el relieve hacia el llano del Pacífico.",
+    "en": "At the lookout, pick out the nearest ridge, then trace the landscape down toward the Pacific plain.",
+    "zh": "在观景台先辨认近处山脊，再看地形怎样降向太平洋平原。"
+  },
+  "pedro-miguel": {
+    "es": "Usa el borde de la cámara como regla visual mientras el barco se acerca a cada nivel del canal.",
+    "en": "Use the chamber edge as a visual rule while the ship adjusts to the canal level.",
+    "zh": "船只升到不同航道水位时，可以用闸室边缘作视觉标尺。"
+  },
+  "gatun-locks": {
+    "es": "Observa el intervalo entre dos cámaras y cómo cambia la posición del mismo barco en cada nivel.",
+    "en": "Watch the interval between two chambers and how the same ship changes position at each level.",
+    "zh": "看相邻闸室之间的间隔，跟着同一艘船观察它在不同水位的位置。"
+  },
+  "puente-atlantico": {
+    "es": "Al pasar como pasajero, observa la distancia entre las torres y el agua que deja libre el vano principal.",
+    "en": "As a passenger crossing the bridge, look at the space between the towers and the water left clear by the main span.",
+    "zh": "乘车过桥时观察两座桥塔的距离，以及主跨下方留出的通航水面。"
+  },
+  "corte-culebra": {
+    "es": "Las terrazas de roca en las laderas muestran el ancho excavado. Un barco cercano ayuda a dimensionar el corte.",
+    "en": "Rock benches on the slopes show the excavated width. A nearby ship gives the cut scale.",
+    "zh": "岩坡上的台阶能看出开挖宽度，附近过船则能帮助判断水道的尺度。"
+  },
+  "lago-alajuela": {
+    "es": "Desde el agua busca dónde una ladera se prolonga dentro del embalse y forma una punta o pequeña bahía.",
+    "en": "From the water, look for hillsides extending into the reservoir to form points and small bays.",
+    "zh": "从水面看山坡在哪里伸入水库，形成岬角或小湖湾。"
+  },
+  "represa-madden": {
+    "es": "Observa el contraste entre el agua quieta aguas arriba y la zona de descarga si es visible desde el acceso permitido.",
+    "en": "Look for the contrast between still upstream water and the discharge zone if visible from an authorized location.",
+    "zh": "若从许可地点可见，可对照上游静水面和下游排水区域。"
+  },
+  "fuerte-sherman": {
+    "es": "Las posiciones defensivas se entienden al mirar hacia la boca atlántica, no solo al mirar el concreto y los muros.",
+    "en": "The defenses make sense when you look toward the Atlantic entrance as well as at the concrete and walls.",
+    "zh": "观察旧防御工事时，兼看它面向的大西洋入口，才能理解混凝土墙的布置。"
+  },
+  "fort-davis": {
+    "es": "Desde la vía pública observa el contraste entre los volúmenes del antiguo puesto y los comercios o viviendas actuales.",
+    "en": "From public streets, compare the massing of the old military buildings with the businesses and homes now around them.",
+    "zh": "在公共街道对照旧营房建筑的体量和当下商铺、住宅的使用方式。"
+  },
+  "ferrocarril-panama": {
+    "es": "El punto clave en Corozal es la continuidad entre la estación reutilizada, el andén y la línea que cruza el istmo.",
+    "en": "At Corozal, notice the continuity between the adapted station, platform and the railway across the isthmus.",
+    "zh": "在科罗萨尔站观察改建来历、站台与横贯地峡的铁路如何衔接。"
+  },
+  "taboga": {
+    "es": "Desde el malecón, ve cómo el pueblo asciende detrás del muelle y deja la bahía de embarque al pie de la ladera.",
+    "en": "From the waterfront, see how the town climbs behind the pier, with the landing bay at the foot of the hill.",
+    "zh": "从海滨步道看村镇如何由码头向山坡上延伸，渡轮停靠的海湾正好在坡脚。"
+  },
+  "veracruz": {
+    "es": "Compara la orilla a bajamar con el fondo del golfo. Las aves se ven mejor desde un punto que no corte su recorrido por la arena.",
+    "en": "Compare the low-tide shoreline with the gulf beyond. Watch birds from a position that leaves them a clear route along the sand.",
+    "zh": "退潮时对照近处岸滩和远处海湾。观鸟时选不会挡住鸟群沿沙滩活动的位置。"
+  },
+  "humedales-costa-del-este": {
+    "es": "Fíjate en cómo se desplazan las bandadas cuando cambia la franja de lodo que deja la marea.",
+    "en": "Watch flocks shift as the strip of exposed mud changes with the tide.",
+    "zh": "留意潮水改变裸露泥滩的宽度时，鸟群怎样随觅食水线移动。"
+  },
+  "parque-omar": {
+    "es": "Desde el borde de una pradera, compara el espacio abierto para deporte con los caminos que pasan bajo los árboles.",
+    "en": "From a lawn edge, compare open sports space with the paths that run below the trees.",
+    "zh": "从草地边缘看开阔运动场地，再对照从树荫底下穿过的园路。"
+  },
+  "parque-andres-bello": {
+    "es": "La fuente y el borde de la avenida permiten comparar el centro del parque con el ritmo del barrio que lo rodea.",
+    "en": "The fountain and avenue edge let you compare the calm center of the park with the rhythm of the surrounding neighborhood.",
+    "zh": "在喷泉旁和临大道一侧各停一会儿，对照公园中央与周围街区的节奏。"
+  },
+  "plaza-5-mayo": {
+    "es": "Usa el monumento como referencia para ver cómo llegan la avenida y los pasos peatonales desde distintos lados.",
+    "en": "Use the monument as a reference for how the avenue and pedestrian approaches meet from different sides.",
+    "zh": "以纪念碑作参照，看大道和人行通道怎样从不同方向进入广场。"
+  },
+  "museo-afroantillano": {
+    "es": "Fíjate en la construcción de madera del templo y luego en las fotografías que muestran la vida de la comunidad que lo levantó.",
+    "en": "Look at the church’s timber construction, then at photographs of the community that built it.",
+    "zh": "先观察教堂的木构，再看照片中修建这座教堂的社群怎样生活。"
+  },
+  "antigua-estacion-ferrocarril": {
+    "es": "Desde la plaza compara el pórtico central con el ritmo de vanos de las dos alas, visible aun desde fuera.",
+    "en": "From the square, compare the central portico with the rhythm of openings along the two wings, visible from outside.",
+    "zh": "从广场比较中央门廊和两侧翼楼的开窗节奏，站在室外也能看清。"
+  },
+  "monumento-martires": {
+    "es": "Relaciona la postura de las figuras con el motivo de izar la bandera y con la antigua escuela detrás.",
+    "en": "Connect the figures’ movement with the raising of the flag and the old school behind them.",
+    "zh": "把雕塑人物的姿态、升旗主题和后方旧校舍联系起来看。"
+  },
+  "aduana-portobelo": {
+    "es": "En el frente de la Aduana sigue la galería de arcos antes de comparar el edificio mercantil con los fuertes cercanos.",
+    "en": "On the customs house frontage, follow the arcade before comparing the trading building with nearby forts.",
+    "zh": "沿皇家海关正面的拱廊观察，再把这座贸易建筑与附近炮台作对照。"
+  },
+  "punta-chame": {
+    "es": "En un mismo día, compara el agua más resguardada de la bahía con la línea de rompiente del Pacífico.",
+    "en": "On the same day, compare the sheltered bay with the line of waves on the exposed Pacific shore.",
+    "zh": "同一天对照看较遮蔽的海湾水面和太平洋外侧的破浪线。"
+  },
+  "parque-nacional-portobelo": {
+    "es": "Al caminar desde el bosque hacia una quebrada abierta, observa cómo cambian la luz y el follaje.",
+    "en": "As you walk from the forest toward an open stream, notice how light and foliage change.",
+    "zh": "从密林走向开阔溪谷时，观察光照和叶层的变化。"
+  }
+}
