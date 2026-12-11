@@ -1,0 +1,1259 @@
+{
+  "rainforest-discovery": {
+    "history": {
+      "es": "El centro nació como un proyecto de educación ambiental de la Fundación Avifauna en la zona de amortiguamiento de Soberanía. La estructura abierta de la torre permite observar cómo cambia el bosque desde el suelo hasta las copas.",
+      "en": "The Avifauna Foundation established the center for environmental education in Soberanía’s buffer zone. The tower’s open structure lets you see how the forest changes from the ground to the canopy.",
+      "zh": "鸟类基金会在索韦拉尼亚国家公园缓冲区设立这处环境教育中心。开放式观鸟塔让游客逐层观察林地、林中层和树冠的差异。"
+    },
+    "route": [
+      {
+        "es": "Recoge la guía de aves en el acceso y camina al centro de visitantes para observar los colibríes desde la plataforma.",
+        "en": "Pick up the bird guide at the entrance and walk to the visitor deck to watch the hummingbirds.",
+        "zh": "在入口取观鸟指南，先走到游客平台看蜂鸟。"
+      },
+      {
+        "es": "Sigue las señales a la torre y al mirador de Calamito. Haz primero el tramo que más te interesa si dispones de poco tiempo.",
+        "en": "Follow signs to the tower and the Calamito lookout. Do the section you most want to see first if time is short.",
+        "zh": "循路标前往观鸟塔和卡拉米托湖观景点；时间有限时先走最感兴趣的一段。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Necesito subir a la torre para observar aves?",
+        "en": "Do I need to climb the tower to see birds?",
+        "zh": "观鸟一定要登塔吗？"
+      },
+      "answer": {
+        "es": "En la plataforma del centro se pueden observar colibríes y en el sendero se escucha actividad del sotobosque.",
+        "en": "Watch hummingbirds from the visitor deck and listen for understory birds along the path.",
+        "zh": "游客平台就能看蜂鸟，低处步道也适合听林下鸟鸣。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde la plataforma del lago, encuadra la orilla y su reflejo. En la torre usa el teleobjetivo para aislar las copas.",
+      "en": "Frame the shore and its reflection from the lake lookout. From the tower, use a telephoto lens to isolate the canopy.",
+      "zh": "在湖边观景平台取岸线与倒影；登塔后可用长焦单独拍树冠层。"
+    },
+    "photo": {
+      "file": "/nearby/rainforest-discovery-view.webp",
+      "source": "https://pipelineroad.org/en/stop-over-confirmation?id=8&view=category",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "canal-interactivo": {
+    "history": {
+      "es": "El centro ocupa un edificio de 1936 que sirvió como sede de gobierno y unidad sanitaria. Las salas recorren la formación del istmo, el papel de la cuenca y la operación cotidiana del canal mediante maquetas y simulaciones.",
+      "en": "The center occupies a 1936 building that housed government and health offices. Models and simulations connect the formation of the isthmus, the watershed and day-to-day canal operations.",
+      "zh": "中心设在1936年建成的建筑内，馆舍曾作政府和卫生部门办公楼。展览用模型和模拟体验串起地峡形成、流域供水和运河日常调度。"
+    },
+    "route": [
+      {
+        "es": "Entra por Avenida Central y comienza con la maqueta que explica la formación del istmo.",
+        "en": "Enter from Avenida Central and start with the model explaining how the isthmus formed.",
+        "zh": "从中央大道一侧进入，先看解释地峡形成的模型。"
+      },
+      {
+        "es": "Continúa hacia la sala de agua y biodiversidad. Deja el simulador de navegación para el final, cuando ya hayas visto el trayecto completo.",
+        "en": "Continue to the water and biodiversity gallery. Save the transit simulator for last, once you have seen the full route.",
+        "zh": "接着逛水资源与生物多样性展厅；理解全线航程后，再体验通航模拟器。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Se visita durante la excursión a Miraflores?",
+        "en": "Can I visit on a trip to Miraflores?",
+        "zh": "能和米拉弗洛雷斯游客中心一起逛吗？"
+      },
+      "answer": {
+        "es": "El museo se encuentra en Santiago de Veraguas. Organiza el traslado y el horario como una salida propia por la Interamericana.",
+        "en": "The museum is in Santiago de Veraguas. Plan transport and timing as a separate outing along the Inter-American Highway.",
+        "zh": "馆址在贝拉瓜斯省圣地亚哥，适合走泛美公路单独安排交通和游览时间。"
+      }
+    },
+    "photoSpot": {
+      "es": "En la esquina de Avenida Central y Calle Segunda, aléjate lo suficiente para encuadrar ambas caras de la antigua sede.",
+      "en": "At Avenida Central and Calle Segunda, step back far enough to frame both faces of the former government building.",
+      "zh": "在中央大道与第二街的街角退开一些，可同时拍到旧办公楼的两面立面。"
+    },
+    "photo": {
+      "file": "/nearby/canal-interactivo-view.webp",
+      "source": "https://www.behance.net/gallery/97916479/CENTRO-INTERACTIVO-DEL-CANAL-DE-PANAMA",
+      "width": 1152,
+      "height": 864
+    }
+  },
+  "edificio-administracion": {
+    "history": {
+      "es": "Inaugurado en 1914, el edificio concentró en Balboa la administración de la vía interoceánica. La escalera de mármol rosado, la barandilla de caoba y los murales de la rotonda muestran dos caras de la obra: su sede y la construcción del canal.",
+      "en": "Opened in 1914, the building centralized canal administration in Balboa. Its pink marble staircase, mahogany handrail and rotunda murals bring together the headquarters and the story of canal construction.",
+      "zh": "大楼于1914年启用，把运河行政事务集中到巴尔博亚。粉色大理石楼梯、红木扶手及圆厅壁画，把管理总部的建筑与运河施工史联系起来。"
+    },
+    "route": [
+      {
+        "es": "Comienza al pie de la escalinata para ver la relación entre el edificio, la ladera y el eje de la avenida.",
+        "en": "Start at the foot of the steps to see how the building, hillside and avenue share an axis.",
+        "zh": "从台阶下起步，观察建筑、山坡与道路的中轴关系。"
+      },
+      {
+        "es": "Sube por el acceso habilitado y localiza los murales de excavación y de esclusas en la rotonda.",
+        "en": "Use the authorized entrance and look for the excavation and lock murals in the rotunda.",
+        "zh": "沿开放入口上楼，在圆厅找描绘开挖和建造船闸的壁画。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Qué detalle se aprecia mejor desde la calle?",
+        "en": "What is best seen from street level?",
+        "zh": "站在街道上适合看什么？"
+      },
+      "answer": {
+        "es": "Desde abajo se entiende cómo la escalinata y el frente del edificio organizan la vista de la colina.",
+        "en": "From below, the long staircase and frontage frame the view of the hill.",
+        "zh": "从坡下能看清长台阶和正立面怎样共同构成整面山坡的视线。"
+      }
+    },
+    "photoSpot": {
+      "es": "Al pie de la escalinata, sitúate en su eje para incluir el césped, los escalones y la línea de la fachada.",
+      "en": "At the foot of the stairs, line up with their axis to include the lawn, steps and façade.",
+      "zh": "在坡底对准台阶中轴，把草坡、台阶和正立面同时纳入画面。"
+    },
+    "photo": {
+      "file": "/nearby/edificio-administracion-view.webp",
+      "source": "https://www.tvn-2.com/entretenimiento/cultura/coronavirus-en-panama-tour-virtual-edificio-administracion-canal-quedate-casa_1_1192425.html",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "pipeline-road": {
+    "history": {
+      "es": "El antiguo camino de servicio de la Zona del Canal se convirtió en un corredor de observación de aves. Los claros, las quebradas y los tramos de bosque alto ofrecen lugares distintos donde detenerse a escuchar.",
+      "en": "A former Canal Zone service road became a birding corridor. Clearings, creeks and tall forest offer different places to stop and listen.",
+      "zh": "原运河区服务道路如今是一条观鸟线路。林间空地、溪谷和高林路段各有不同的观鸟与听鸣位置。"
+    },
+    "route": [
+      {
+        "es": "Parte del letrero de entrada y recorre el primer tramo despacio, con pausas en los cambios de vegetación.",
+        "en": "Start at the trail sign and walk the first stretch slowly, pausing where the vegetation changes.",
+        "zh": "从步道入口标牌起步，慢走首段，在植被变化的位置停下来听鸟。"
+      },
+      {
+        "es": "Marca un punto de retorno y vuelve por el mismo camino, dejando tiempo para observar junto a las quebradas.",
+        "en": "Pick a turnaround and retrace your route, leaving time to scan the creeks on the way back.",
+        "zh": "预设折返点，回程沿原路走，在溪谷边留出观察时间。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Dónde conviene esperar a que aparezcan aves?",
+        "en": "Where should I pause to look for birds?",
+        "zh": "在哪些位置适合停下来等鸟？"
+      },
+      "answer": {
+        "es": "Empieza por un borde de claro. La visibilidad mejora cuando puedes mirar de lado hacia las ramas sin adentrarte en la vegetación.",
+        "en": "Start at a clearing edge, where you can scan branches from the side without entering the vegetation.",
+        "zh": "先选空地边缘，能侧向扫看枝叶，也不用踩进植被。"
+      }
+    },
+    "photoSpot": {
+      "es": "En un claro, apunta desde el borde hacia las ramas iluminadas. Para mostrar la profundidad, encuadra el camino con el bosque a ambos lados.",
+      "en": "From a clearing edge, aim toward lit branches. For depth, frame the road with forest on both sides.",
+      "zh": "在空地边缘朝受光树枝取景；想表现纵深，可以把步道和两侧森林同时拍进去。"
+    },
+    "photo": {
+      "file": "/nearby/pipeline-road-view.webp",
+      "source": "https://tours.gamboaresort.com/senderismo/p/caminata-oleoducto",
+      "width": 567,
+      "height": 850
+    }
+  },
+  "sendero-plantacion": {
+    "history": {
+      "es": "El trazado amplio recuerda el uso agrícola anterior del terreno. Busca cacao, caucho y café descritos para el recorrido y fíjate cómo se integran hoy en el bosque de la cuenca.",
+      "en": "The broad track recalls the site’s agricultural past. Look for cacao, rubber and coffee noted along the route and see how they sit within today’s watershed forest.",
+      "zh": "宽缓的旧路仍能看出这里曾用于种植。沿线可留意旅游资料记载的可可、橡胶与咖啡，观察它们怎样融入现在的流域森林。"
+    },
+    "route": [
+      {
+        "es": "Desde el acceso, camina por el camino ancho y observa la vegetación a ambos lados antes de los cruces de agua.",
+        "en": "Enter on the broad track and look at the vegetation on both sides before the stream crossings.",
+        "zh": "从入口沿宽路走，过小溪前先观察道路两侧的植被。"
+      },
+      {
+        "es": "Toma como meta una quebrada o un punto señalizado que puedas alcanzar con tiempo suficiente para regresar.",
+        "en": "Choose a creek or signed point you can reach with plenty of time to walk back.",
+        "zh": "选一处溪谷或有标志的地点作为目标，为原路返回留够时间。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Es necesario recorrer todo el sendero?",
+        "en": "Do I need to walk the entire trail?",
+        "zh": "一定要走完全程吗？"
+      },
+      "answer": {
+        "es": "Una ida y vuelta corta desde la entrada permite ver el antiguo trazado y detenerse en la vegetación sin comprometer el regreso.",
+        "en": "A short out-and-back shows the old road alignment and leaves time to look at the plants.",
+        "zh": "从入口做短程往返，就能看清旧路走向，也能腾出时间观察植物。"
+      }
+    },
+    "photoSpot": {
+      "es": "En un tramo recto y seco, encuadra los bordes del camino antiguo y la vegetación que los cubre.",
+      "en": "From a dry, straight stretch, frame the edges of the old road and the vegetation growing over them.",
+      "zh": "找一段笔直而干燥的路，拍旧路两侧边缘及覆盖其上的植被。"
+    },
+    "photo": {
+      "file": "/nearby/sendero-plantacion-view.webp",
+      "source": "https://keepyoureyespeeled.net/panama-day-4-canopy-tower-a-morning-hike-on-plantation-road-in-soberania-national-park/",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  "sendero-el-charco": {
+    "history": {
+      "es": "El sendero sigue una pequeña quebrada del bosque de Soberanía. Su escala corta permite ver cómo cambian la sombra, las piedras y el sonido del agua a medida que baja el camino.",
+      "en": "The trail follows a small creek in Soberanía forest. On this short walk, watch the shade and rocks change and listen as the sound of water grows closer.",
+      "zh": "步道沿索韦拉尼亚森林的一条小溪展开。路程不长，下行时可以观察树荫和岩石的变化，听水声一点点靠近。"
+    },
+    "route": [
+      {
+        "es": "Parte del puente y el letrero del acceso. Baja por la ruta marcada sin tomar atajos al agua.",
+        "en": "Start at the entrance bridge and sign. Descend on the marked trail and skip shortcuts to the creek.",
+        "zh": "从入口小桥和标牌出发，沿标记路线下行，勿抄近路下溪。"
+      },
+      {
+        "es": "Haz la pausa en el área habilitada antes de regresar por el tramo que esté abierto.",
+        "en": "Stop at the designated area, then return along the open route.",
+        "zh": "在允许停留的区域休息，再沿开放路线折返。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Qué hago si el caudal sube después de llover?",
+        "en": "What if the creek rises after rain?",
+        "zh": "雨后水位上涨怎么办？"
+      },
+      "answer": {
+        "es": "Quédate en el camino señalizado y vuelve al acceso si el agua cubre el paso.",
+        "en": "Stay on the marked trail and return to the entrance if water covers the crossing.",
+        "zh": "留在标记步道上，若积水淹没通行处，就返回入口。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde la parte estable del sendero, baja el ángulo hacia las piedras y el agua sin acercarte al cauce.",
+      "en": "From stable ground on the path, angle the camera toward rocks and water without approaching the streambed.",
+      "zh": "站在稳固的步道上向下取景，把岩石和流水拍进去，保持与溪床的距离。"
+    },
+    "photo": {
+      "file": "/nearby/sendero-el-charco-view.webp",
+      "source": "https://es.wikiloc.com/rutas-senderismo/sendero-el-charco-parque-nacional-soberania-19999843",
+      "width": 700,
+      "height": 525
+    }
+  },
+  "achiote": {
+    "history": {
+      "es": "El camino de Achiote, que figura en los inventarios de fauna de San Lorenzo, atraviesa la transición entre el poblado y el bosque bajo caribeño. Esa mezcla de bordes abiertos y arbolado cerrado permite variar las paradas de observación.",
+      "en": "Achiote Road, documented in San Lorenzo’s wildlife inventories, crosses the transition from village to Caribbean lowland forest. Open edges and dense trees offer different places to scan for birds.",
+      "zh": "阿乔特公路见于圣洛伦索的动物资源清单，从居民点过渡到加勒比低地森林。开阔林缘与密林相接，适合在不同位置分段观鸟。"
+    },
+    "route": [
+      {
+        "es": "Acuerda con el conductor una primera parada en un apartadero junto al bosque.",
+        "en": "Agree on a first stop with your driver at a safe forest-side pullout.",
+        "zh": "先和司机约好第一处临林的安全停车点。"
+      },
+      {
+        "es": "Observa desde una zona apartada del tráfico y cambia de punto cuando deje de verse el borde del bosque.",
+        "en": "Watch from clear of traffic, then move when the forest edge is no longer visible.",
+        "zh": "在远离车流的位置观察，林缘被遮挡时再换到下一处停车点。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Es una ruta peatonal continua?",
+        "en": "Is it a continuous walking trail?",
+        "zh": "这是一条可以一路走完的人行步道吗？"
+      },
+      "answer": {
+        "es": "La visita se organiza en paradas de carretera. Mantén la observación y las caminatas cortas fuera del carril vehicular.",
+        "en": "Plan this as a series of roadside stops. Watch and walk only where you can stay clear of the vehicle lane.",
+        "zh": "这里适合分段停车观察，短距离步行也要在车道外进行。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde un apartadero seguro, usa el borde de la vegetación como referencia y deja el carril fuera del encuadre.",
+      "en": "From a safe pullout, use the forest edge as a reference and keep the traffic lane out of the frame.",
+      "zh": "从安全停车点朝林缘取景，让车道留在画面之外。"
+    }
+  },
+  "punta-galeta": {
+    "history": {
+      "es": "Smithsonian estableció aquí su laboratorio caribeño en 1964. Los estudios del litoral aprovechan la cercanía de manglares, pastos marinos y arrecifes, tres ambientes que responden de forma distinta a las mareas y a los cambios en el agua.",
+      "en": "The Smithsonian established its Caribbean laboratory here in 1964. Its coastal research draws on nearby mangroves, seagrass and reefs, three habitats that respond differently to tides and changes in the water.",
+      "zh": "史密森尼于1964年在这里设立加勒比海实验室。周边的红树林、海草床和礁区对潮汐和水体变化反应不同，便于进行沿岸生态比较。"
+    },
+    "route": [
+      {
+        "es": "Antes de salir hacia Colón, comprueba con el instituto si hay una actividad autorizada y dónde se reúne el grupo.",
+        "en": "Before leaving for Colón, check with the institute for an authorized activity and its meeting point.",
+        "zh": "出发前往科隆之前，向研究所确认是否有获准活动及其集合位置。"
+      },
+      {
+        "es": "Durante una actividad autorizada, sigue el itinerario del personal y observa el manglar desde la pasarela indicada.",
+        "en": "During an authorized activity, follow the staff route and view the mangroves from the designated boardwalk.",
+        "zh": "参加获准活动时，依工作人员指定的路线，从指定栈道观察红树林。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Puedo presentarme en la entrada sin cita?",
+        "en": "Can I turn up at the entrance without an appointment?",
+        "zh": "可以直接到门口参观吗？"
+      },
+      "answer": {
+        "es": "La guía del instituto indica que el laboratorio permanece cerrado al público general. Organiza la salida solo con una actividad confirmada.",
+        "en": "The institute’s guide says the lab is closed to the general public. Arrange a trip only for a confirmed activity.",
+        "zh": "研究所指南注明实验室暂不对一般公众开放。有确认安排的活动再前往。"
+      }
+    },
+    "photoSpot": {
+      "es": "En una visita autorizada, busca la transición entre raíces de mangle y agua desde la pasarela designada.",
+      "en": "On an authorized visit, photograph the transition from mangrove roots to water from the designated boardwalk.",
+      "zh": "参加获准活动时，从指定栈道拍摄红树林根系与水面的交界。"
+    },
+    "photo": {
+      "file": "/nearby/punta-galeta-view.webp",
+      "source": "https://stri.si.edu/story/habitat-symbiosis",
+      "width": 1200,
+      "height": 799
+    }
+  },
+  "altos-campana": {
+    "history": {
+      "es": "En las laderas de Capira, el parque protege un relieve en el que la humedad de la montaña contrasta con la llanura del Pacífico. Desde un punto alto se distinguen crestas y valles superpuestos.",
+      "en": "In the hills above Capira, the park protects a landscape where moist uplands contrast with the Pacific plain. From high ground, look for overlapping ridges and valleys.",
+      "zh": "公园保护着卡皮拉山地到太平洋平原的过渡地貌。站在高处，可以分辨层层山脊和谷地。"
+    },
+    "route": [
+      {
+        "es": "Consulta en el puesto de acceso si están habilitados el mirador y el tramo de sendero que quieres recorrer.",
+        "en": "Ask at the entry station whether the lookout and the trail you want to walk are open.",
+        "zh": "在入口管理站确认观景台和拟走的步道是否开放。"
+      },
+      {
+        "es": "Empieza por el punto panorámico si hay visibilidad. Dedica la segunda parte a un sendero de bosque autorizado.",
+        "en": "Start with the panoramic viewpoint if visibility is good. Use the second part of the visit for an open forest trail.",
+        "zh": "能见度好时先上观景台，后半程走一段开放的林间步道。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Vale la pena ir con nubes bajas?",
+        "en": "Is it worth visiting in low cloud?",
+        "zh": "云层低时还能看什么？"
+      },
+      "answer": {
+        "es": "La panorámica pierde alcance, pero el sendero de bosque ofrece observación cercana de hojas, helechos y musgos.",
+        "en": "Long views become limited, though a forest walk gives close views of leaves, ferns and mosses.",
+        "zh": "远景会受影响，但可以在林间近距离看叶片、蕨类和苔藓。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde el mirador habilitado, encuadra una cresta cercana como primer plano y la llanura detrás.",
+      "en": "From the open viewpoint, place a nearby ridge in the foreground with the plain behind it.",
+      "zh": "在开放的观景台以近处山脊作前景，把远方平原放在后景。"
+    },
+    "photo": {
+      "file": "/nearby/altos-campana-view.webp",
+      "source": "https://www.pelago.com/en-IN/activity/pmvsm3fnv-the-pacific-coast-trails-shores-private-tour-panama-city/",
+      "width": 720,
+      "height": 480
+    }
+  },
+  "pedro-miguel": {
+    "history": {
+      "es": "Pedro Miguel es uno de los tres juegos originales de esclusas. Su cámara salva el escalón entre el lago Miraflores y el nivel alto de navegación; los muros laterales y las compuertas permiten leer el desnivel cuando entra un buque.",
+      "en": "Pedro Miguel is one of the three original lock complexes. Its chamber connects Miraflores Lake to the upper navigation level; watch the walls and gates to see the change in water level as a ship enters.",
+      "zh": "佩德罗米格尔是运河最早三组船闸之一。闸室连接米拉弗洛雷斯湖和上层航道，船只入闸时可从侧墙和闸门看出水位落差。"
+    },
+    "route": [
+      {
+        "es": "Aborda el tránsito autorizado en el punto que confirme el operador y busca una posición permitida en cubierta.",
+        "en": "Board the authorized transit at the operator’s confirmed dock and choose a permitted place on deck.",
+        "zh": "在运营方确认的码头登上获准通航的游船，到允许停留的甲板位置观察。"
+      },
+      {
+        "es": "Sigue primero la aproximación a la cámara y luego la relación del casco con el borde del muro mientras cambia el nivel.",
+        "en": "Watch the approach first, then compare the ship’s hull with the wall edge as the water level changes.",
+        "zh": "先看船舶接近闸室，再以闸墙上沿为参照观察船体怎样随水位移动。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Hay un acceso público a la cámara?",
+        "en": "Can the public enter the lock chamber from shore?",
+        "zh": "岸上游客可以进入闸室吗？"
+      },
+      "answer": {
+        "es": "La cámara forma parte del área operativa. Para observarla, usa un tránsito autorizado que incluya Pedro Miguel.",
+        "en": "The chamber sits within an operational area. See it on an authorized transit that includes Pedro Miguel.",
+        "zh": "闸室属于作业区，可选择包含佩德罗米格尔航段的获准通航游船观察。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde cubierta autorizada, usa el borde del muro como línea horizontal e incluye el casco para mostrar la diferencia de niveles.",
+      "en": "From permitted deck space, use the wall edge as a horizontal reference and include the hull to show the change in level.",
+      "zh": "在甲板许可区域以闸墙上沿作水平参照，将船体一起拍入画面，表现水位高差。"
+    },
+    "photo": {
+      "file": "/nearby/pedro-miguel-view.webp",
+      "source": "https://www.ecotvpanama.com/nacionales/canal-panama-trabajos-buscan-darle-otros-100-anos-mas-n5880377",
+      "width": 855,
+      "height": 481
+    }
+  },
+  "gatun-locks": {
+    "history": {
+      "es": "Gatún resolvió el desnivel entre el Caribe y el lago mediante cámaras sucesivas. Las compuertas, los muros y la escala de los barcos dejan ver en funcionamiento la ingeniería del canal inaugurado en 1914.",
+      "en": "Gatún overcame the rise from the Caribbean to the lake with a series of chambers. The gates, walls and scale of the ships show the engineering of the canal that opened in 1914 in operation.",
+      "zh": "加通船闸利用多级闸室跨越加勒比海与湖面之间的落差。闸门、闸墙和船舶的相对尺度，让人看见1914年启用的运河工程如何运转。"
+    },
+    "route": [
+      {
+        "es": "Presenta tu boleto en Agua Clara y confirma allí el traslado al mirador antiguo.",
+        "en": "Show your ticket at Agua Clara and confirm the transfer to the historic locks lookout.",
+        "zh": "在阿瓜克拉拉出示门票，确认前往旧船闸观景台的接驳。"
+      },
+      {
+        "es": "En el mirador, observa el recorrido de un mismo barco entre dos cámaras y luego cambia a una vista general.",
+        "en": "From the lookout, follow one ship between two chambers before moving to a wider viewpoint.",
+        "zh": "在观景台跟随同一艘船观察它从一间闸室进入下一间，再换到能看全景的位置。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿El mirador es parte de las esclusas nuevas?",
+        "en": "Is the viewpoint at the new locks?",
+        "zh": "这座观景台在扩建船闸旁吗？"
+      },
+      "answer": {
+        "es": "El mirador da a las esclusas históricas de Gatún. Su acceso se coordina en el centro de Agua Clara.",
+        "en": "It overlooks the historic Gatún Locks. Arrange access at the Agua Clara Visitor Center.",
+        "zh": "它俯瞰加通旧船闸，接驳可在阿瓜克拉拉游客中心安排。"
+      }
+    },
+    "photoSpot": {
+      "es": "En la baranda del mirador, encuadra en diagonal las cámaras para mostrar cómo se suceden.",
+      "en": "At the viewing rail, frame the chambers on a diagonal to show the sequence.",
+      "zh": "在观景台栏杆内侧沿对角线取景，拍出多级闸室接续的形态。"
+    },
+    "photo": {
+      "file": "/nearby/gatun-locks-view.webp",
+      "source": "https://www.ncl.com/au/en/shore-excursions/CLN_16/Land-Divided-World-United",
+      "width": 1200,
+      "height": 630
+    }
+  },
+  "puente-atlantico": {
+    "history": {
+      "es": "El puente atirantado permite cruzar por carretera la entrada de Colón. Sus torres llevan los tirantes que sostienen el tablero, dejando bajo el tramo principal el paso de los buques.",
+      "en": "The cable-stayed bridge carries road traffic across the canal entrance at Colón. Its towers anchor the cables that support the deck above the shipping passage.",
+      "zh": "斜拉桥把科隆运河入口两岸的公路连起来。桥塔拉索承担桥面荷载，主跨下方留出船舶通航空间。"
+    },
+    "route": [
+      {
+        "es": "Cruza como pasajero y observa cómo se alinean las dos torres con el canal.",
+        "en": "Cross as a passenger and look at how the two towers align with the canal.",
+        "zh": "乘车过桥，观察两座桥塔与运河航道的相对位置。"
+      },
+      {
+        "es": "Si quieres detenerte para mirar o fotografiar, continúa a un lugar público habilitado fuera de la calzada.",
+        "en": "If you want to stop to look or take photos, continue to a designated public spot off the roadway.",
+        "zh": "想停留观察或拍照，就继续前往车道以外允许停留的公共地点。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Dónde puedo detener el auto para tomar fotos?",
+        "en": "Where can I stop the car for photos?",
+        "zh": "可以在哪里停车拍照？"
+      },
+      "answer": {
+        "es": "Utiliza un punto autorizado fuera del puente. Para un encuadre frontal, considera un recorrido por agua que pase junto al puente.",
+        "en": "Use an authorized spot off the bridge. For a head-on view, choose a boat trip that passes close to the bridge.",
+        "zh": "在桥外的许可位置停车。想拍正对桥身的画面，可选经过桥旁水域的游船。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde el agua o un punto público fuera de la vía, alinea la torre con un buque para mostrar la altura del puente.",
+      "en": "From the water or an authorized public spot off the road, line up a tower with a ship to show the bridge’s height.",
+      "zh": "在船上或车道外的公共观察点，将桥塔与船舶放在同一画面，表现大桥高度。"
+    },
+    "photo": {
+      "file": "/nearby/puente-atlantico-view.webp",
+      "source": "https://worldpanamarealestate.com/third-bridge-over-the-panama-canal/",
+      "width": 800,
+      "height": 600
+    }
+  },
+  "corte-culebra": {
+    "history": {
+      "es": "La excavación atravesó la divisoria continental entre Gamboa y Pedro Miguel. Las laderas escalonadas muestran el volumen de roca retirado y ayudan a seguir el trazado angosto que dejaron los trabajos.",
+      "en": "Excavation cut through the continental divide between Gamboa and Pedro Miguel. Benched slopes convey the amount of rock removed and help trace the narrow channel left by the work.",
+      "zh": "工程在甘博阿与佩德罗米格尔之间切开大陆分水岭。阶梯状岩坡既展示了开挖规模，也勾勒出航道较窄的一段。"
+    },
+    "route": [
+      {
+        "es": "Pide al operador que marque en el itinerario cuándo entra el barco al corte.",
+        "en": "Ask your operator to point out when the boat enters the Cut.",
+        "zh": "请运营方在行程中指明船只何时驶入库莱布拉水道。"
+      },
+      {
+        "es": "Mira primero hacia las laderas y después hacia el eje de navegación para relacionar la excavación con el espacio que ocupa el barco.",
+        "en": "Look at the slopes first, then down the channel to connect the excavation with the space a ship occupies.",
+        "zh": "先看两侧岩坡，再沿航道轴线观察，把开挖宽度和船舶所占空间联系起来。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿El corte se ve desde cualquier paseo por el lago?",
+        "en": "Can I see the Cut from any lake outing?",
+        "zh": "随便一趟游湖行程都能看到水道吗？"
+      },
+      "answer": {
+        "es": "Elige un tránsito que confirme el tramo entre Gamboa y Pedro Miguel; un paseo local por el lago puede quedarse en otro sector.",
+        "en": "Choose a transit that confirms the Gamboa–Pedro Miguel section. A local lake trip may stay in a different sector.",
+        "zh": "选择明确经过甘博阿至佩德罗米格尔的通航行程；普通游湖可能只走其他湖区。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde cubierta, incluye una ladera escalonada y el agua en el mismo encuadre. El barco aporta escala a la excavación.",
+      "en": "From deck, include a benched hillside and the water in one frame. A ship gives the excavation scale.",
+      "zh": "从甲板把阶梯岩坡和水面放在同一幅画面，可用船舶衬托开挖规模。"
+    },
+    "photo": {
+      "file": "/nearby/corte-culebra-view.webp",
+      "source": "https://x.com/thepanamacanal/status/2022657327099179403",
+      "width": 1200,
+      "height": 782
+    }
+  },
+  "lago-alajuela": {
+    "history": {
+      "es": "El embalse se formó en el alto Chagres tras la construcción de la represa de Madden. Sus brazos siguen los antiguos valles y permiten ver la estrecha relación entre el relieve y el almacenamiento del agua.",
+      "en": "The reservoir formed on the upper Chagres after Madden Dam was built. Its arms follow former valleys and show how topography shapes water storage.",
+      "zh": "马登大坝建成后，上游查格雷斯河形成了这座水库。湖面伸入原有谷地，可以直接观察地形怎样塑造蓄水面积。"
+    },
+    "route": [
+      {
+        "es": "Inicia la visita en el embarcadero confirmado por tu operador y pregunta qué brazo del lago recorre la salida.",
+        "en": "Start at the operator’s confirmed dock and ask which arm of the lake the boat visits.",
+        "zh": "从运营方确认的码头出发，先问清船会走湖的哪条支湾。"
+      },
+      {
+        "es": "Durante el trayecto, observa dónde se estrecha el agua entre laderas y haz la pausa fotográfica solo en el punto autorizado.",
+        "en": "On the trip, look for water narrowing between slopes and stop for photos only at a permitted spot.",
+        "zh": "航行中观察水面在哪些山坡之间变窄，只在获准位置停留拍照。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Sirve el marcador del lago como punto de recogida?",
+        "en": "Is the lake pin a pickup point?",
+        "zh": "湖泊的地图标点能当接人地点吗？"
+      },
+      "answer": {
+        "es": "Comparte el nombre y la ubicación del embarcadero con el conductor. El marcador del lago representa un área extensa.",
+        "en": "Share the dock name and location with your driver. The lake pin represents a wide area.",
+        "zh": "请把具体码头名称和位置发给司机；湖泊标点代表的是较大水域。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde la lancha, fotografía una boca estrecha entre dos laderas y usa sus reflejos para marcar la dirección del agua.",
+      "en": "From the boat, photograph a narrow inlet between slopes and use reflections to lead the eye along the water.",
+      "zh": "从船上拍摄两山之间较窄的湖湾，利用倒影引导视线沿湖面延伸。"
+    },
+    "photo": {
+      "file": "/nearby/lago-alajuela-view.webp",
+      "source": "https://magpie.travel/things-to-do/lake-alajuela-stand-up-paddleboarding-tour/469d739a-46e7-4ae5-a8af-60c981b18f5f",
+      "width": 720,
+      "height": 480
+    }
+  },
+  "represa-madden": {
+    "history": {
+      "es": "La represa Madden se construyó entre 1932 y 1935 para regular el Chagres aguas arriba. El cuerpo de la presa, el vertedero y el lago muestran las distintas partes de una misma obra de regulación.",
+      "en": "Madden Dam was built from 1932 to 1935 to regulate the upper Chagres. The dam body, spillway and lake show different parts of the same water-control system.",
+      "zh": "马登大坝在1932至1935年间修建，用于调节查格雷斯河上游。坝体、溢洪道和水库是同一套水量调节工程的不同部分。"
+    },
+    "route": [
+      {
+        "es": "Comprueba los avisos de tránsito y usa solo los espacios de observación públicos o señalizados.",
+        "en": "Check traffic notices and use public or signed observation areas only.",
+        "zh": "先看交通公告，只在开放或明确标示的位置观察。"
+      },
+      {
+        "es": "Desde una parada permitida localiza primero el lado del embalse y luego el tramo de descarga aguas abajo.",
+        "en": "From an authorized stop, identify the reservoir side first and then the discharge reach downstream.",
+        "zh": "在许可停留处先辨认水库一侧，再找下游的排水河段。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Se puede caminar hasta el vertedero?",
+        "en": "Can I walk up to the spillway?",
+        "zh": "能步行走到溢洪道吗？"
+      },
+      "answer": {
+        "es": "El vertedero forma parte de la infraestructura operativa. Mantente en el espacio público y respeta los cierres de la vía.",
+        "en": "The spillway is operational infrastructure. Stay in public space and observe road closures.",
+        "zh": "溢洪道属于作业设施。请在公共区域活动，并遵守道路封闭安排。"
+      }
+    },
+    "photoSpot": {
+      "es": "En un punto permitido fuera del área operativa, separa en dos planos el agua alta del embalse y la descarga aguas abajo.",
+      "en": "From a permitted place outside the operational area, use separate frames for the high reservoir and the downstream discharge.",
+      "zh": "在作业区外的许可地点，分别拍上游高水面和下游泄水区。"
+    },
+    "photo": {
+      "file": "/nearby/represa-madden-view.webp",
+      "source": "https://www.telemetro.com/nacionales/2019/04/11/cierran-temporalmente-vehicular-represa-madden/1040136.html",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "fuerte-sherman": {
+    "history": {
+      "es": "La posición de Sherman, en la margen occidental del acceso atlántico, explica su antigua función defensiva. Los restos de baterías y el trazado de la base permiten relacionar la costa militar con el tráfico actual del canal.",
+      "en": "Sherman’s position on the west bank of the Atlantic entrance explains its former defensive role. Battery remains and the base layout connect the military shoreline with present-day canal traffic.",
+      "zh": "谢尔曼位于大西洋入口西岸，这解释了它曾承担的防御功能。炮台遗迹和军营格局能帮助游客把昔日军事海岸与今日航道联系起来。"
+    },
+    "route": [
+      {
+        "es": "Entra por la carretera habilitada del sector Sherman y ubica primero la relación entre el recinto y la costa.",
+        "en": "Use the authorized road into Sherman and first look at how the former base relates to the shore.",
+        "zh": "由谢尔曼一带的开放道路进入，先辨认旧军营与海岸的相对位置。"
+      },
+      {
+        "es": "Observa las estructuras desde el exterior permitido; continúa hacia otro punto abierto si una barrera corta el recorrido.",
+        "en": "View structures from permitted exterior areas. If a barrier stops the route, continue to another open point.",
+        "zh": "只从许可的外部位置看建筑；遇到栏杆或封闭路段，改去其他开放点。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Se puede entrar a las construcciones militares vacías?",
+        "en": "Can I enter vacant military buildings?",
+        "zh": "能进入空置的军事建筑吗？"
+      },
+      "answer": {
+        "es": "Limita la visita a los exteriores autorizados. Las puertas abiertas no indican acceso público.",
+        "en": "Limit your visit to authorized exteriors. An open doorway does not establish public access.",
+        "zh": "只在开放的外部区域参观；门开着并不代表允许入内。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde una vía pública habilitada, busca un ángulo lateral que muestre el espesor del hormigón de las estructuras defensivas.",
+      "en": "From an open public road, look for a side angle that shows the thickness of the defensive concrete.",
+      "zh": "在开放公共道路上选侧向角度，拍出防御建筑混凝土墙的厚度。"
+    },
+    "photo": {
+      "file": "/nearby/fuerte-sherman-view.webp",
+      "source": "https://www.expedia.com/Fort-Sherman.dx6223313",
+      "width": 1200,
+      "height": 900
+    }
+  },
+  "fort-davis": {
+    "history": {
+      "es": "El antiguo puesto de la Zona del Canal se integró al poblado José Dominador Bazán. Los edificios dispersos y las calles interiores muestran la escala de una instalación militar convertida en tejido residencial e institucional.",
+      "en": "The former Canal Zone post became part of José Dominador Bazán. Its scattered buildings and internal streets show the scale of a military site adapted to residential and institutional use.",
+      "zh": "原运河区营区后来融入何塞·多米纳多尔·巴赞社区。分散建筑和内部路网反映出旧军事用地转为居住与机构使用后的格局。"
+    },
+    "route": [
+      {
+        "es": "Comienza en la avenida del poblado y elige aceras o calles de circulación pública.",
+        "en": "Start on the town avenue and choose sidewalks or public streets.",
+        "zh": "从社区大道起步，走人行道或公共街道。"
+      },
+      {
+        "es": "Reconoce los volúmenes de las construcciones visibles y vuelve por la misma vía sin atravesar recintos comerciales.",
+        "en": "Look at the massing of visible buildings, then retrace your route without crossing commercial compounds.",
+        "zh": "观察能够从街上看见的旧建筑体量，再原路返回，不穿越商用围合区域。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿La zona franca es un museo de la antigua base?",
+        "en": "Is the free trade zone a museum of the former base?",
+        "zh": "自由贸易区是旧军营博物馆吗？"
+      },
+      "answer": {
+        "es": "La zona tiene actividad económica y recintos con control de acceso. El paseo se limita a las calles públicas del poblado.",
+        "en": "The zone has active businesses and controlled compounds. Keep the visit to the town’s public streets.",
+        "zh": "贸易区是仍在运营的商业区域，部分场所有门禁。游览限于社区公共街道。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde la calle pública, incluye parte de la vía para mostrar cómo quedan integrados los edificios antiguos en el poblado.",
+      "en": "From the public street, include part of the roadway to show how former buildings fit into the town.",
+      "zh": "在公共街道拍摄时可带上路面，表现旧建筑怎样融入现有社区。"
+    },
+    "photo": {
+      "file": "/nearby/fort-davis-view.webp",
+      "source": "https://ikirk.site/14thInfantry/7-Panama/h736pix.html",
+      "width": 720,
+      "height": 426,
+      "historical": true
+    }
+  },
+  "ferrocarril-panama": {
+    "history": {
+      "es": "La estación de pasajeros de Corozal utiliza un antiguo economato de las fuerzas estadounidenses adaptado al ferrocarril. El edificio y el andén muestran cómo el servicio actual aprovecha infraestructura de la antigua Zona del Canal.",
+      "en": "Corozal’s passenger station reuses a former U.S. military commissary adapted for rail service. The building and platform show how the railway uses infrastructure from the former Canal Zone.",
+      "zh": "科罗萨尔客运站由原美军军需商店改造。站房与站台可以看出铁路如何利用原运河区的旧设施。"
+    },
+    "route": [
+      {
+        "es": "Llega al edificio de pasajeros y comprueba en el acceso si la compañía está atendiendo viajeros.",
+        "en": "Go to the passenger building and check at the entrance whether the company is serving passengers.",
+        "zh": "先到客运站房，在入口确认铁路公司的当日接待安排。"
+      },
+      {
+        "es": "Si el acceso al andén está habilitado, observa la disposición entre el edificio y el tren desde allí.",
+        "en": "If platform access is open, observe how the building sits relative to the train from there.",
+        "zh": "若站台开放，从站台观察站房和列车相对位置。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Puedo contar con una salida diaria del tren?",
+        "en": "Can I count on a daily passenger departure?",
+        "zh": "可以按每天都有客运列车来安排行程吗？"
+      },
+      "answer": {
+        "es": "Confirma el servicio con la compañía antes de reservar el resto de la excursión. El edificio de Corozal identifica la estación, pero el viaje depende del calendario de operación.",
+        "en": "Confirm passenger service with the railway before booking the rest of the outing. The building identifies the station, while service follows the operating calendar.",
+        "zh": "安排其他行程之前，请向铁路公司确认客运服务。车站地址可以定位，乘车取决于运营日程。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde el acceso público de la estación, alinea el letrero y el edificio. Si está abierto el andén, fotografía el tren desde la zona indicada.",
+      "en": "At the public entrance, frame the sign and station together. If the platform is open, photograph the train from the designated area.",
+      "zh": "在车站公共入口把站牌和站房一起拍入；站台开放时，可从指定位置拍列车。"
+    },
+    "photo": {
+      "file": "/nearby/ferrocarril-panama-view.webp",
+      "source": "https://www.pinterest.com/pin/panam-railroad-station-corozal--682436149800329840/",
+      "width": 675,
+      "height": 900
+    }
+  },
+  "taboga": {
+    "history": {
+      "es": "El poblado insular creció alrededor de su costa abrigada. Las calles ascienden desde el muelle, dejando perspectivas distintas de las casas, la bahía y los barcos próximos a la entrada pacífica del canal.",
+      "en": "The island village grew around its sheltered coast. Streets rise from the pier, opening different views of the houses, bay and ships near the canal’s Pacific entrance.",
+      "zh": "村镇环绕避风岸线发展。街道从码头向坡上延伸，沿途能从不同高度观察房屋、海湾和运河太平洋入口附近的船只。"
+    },
+    "route": [
+      {
+        "es": "Al desembarcar, sigue el malecón y orienta el paseo con el muelle como referencia para el retorno.",
+        "en": "On landing, follow the waterfront with the pier as your reference for the return.",
+        "zh": "下船后先走海边步道，把码头当作返程定位点。"
+      },
+      {
+        "es": "Sube por una de las calles del pueblo para una vista elevada y vuelve al muelle con margen para el transbordador.",
+        "en": "Climb one village street for an elevated view, then return to the pier with time to spare for the ferry.",
+        "zh": "选一条村镇坡道上行找较高视角，再提前返回码头候船。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Dónde conviene observar pelícanos sin molestarlos?",
+        "en": "Where can I watch pelicans without disturbing them?",
+        "zh": "在哪里看鹈鹕不容易干扰它们？"
+      },
+      "answer": {
+        "es": "Usa el malecón y otros puntos públicos de la orilla. Los prismáticos permiten seguir su pesca sin acercarte a zonas de descanso.",
+        "en": "Use the waterfront and other public shore points. Binoculars let you watch them fish without approaching resting areas.",
+        "zh": "从海边步道等公共岸线用望远镜看捕食过程，避免靠近它们休息的位置。"
+      }
+    },
+    "photoSpot": {
+      "es": "En el malecón, usa las lanchas como primer plano y las casas de la ladera como fondo.",
+      "en": "On the waterfront, frame boats in the foreground with the hillside houses behind them.",
+      "zh": "在滨海道以小船作前景，用山坡上的村屋作背景。"
+    },
+    "photo": {
+      "file": "/nearby/taboga-view.webp",
+      "source": "https://www.atlasandboots.com/travel-blog/best-day-trips-from-panama-city-panama/",
+      "width": 1000,
+      "height": 667
+    }
+  },
+  "veracruz": {
+    "history": {
+      "es": "La playa también se identifica localmente con el sector de Playa Venado. Su ubicación al oeste de la boca del canal permite ver la costa urbana desde otro ángulo y distinguir el litoral de Panamá Oeste.",
+      "en": "The beach is also identified locally with the Playa Venado sector. West of the canal entrance, it gives a different angle on the urban coast and the shore of Panamá Oeste.",
+      "zh": "这里也有当地人称为贝纳多海滩的一带。它位于运河口西侧，可以从另一角度看城市海岸，并辨认西巴拿马省的沿海轮廓。"
+    },
+    "route": [
+      {
+        "es": "Llega al acceso del pueblo y recorre primero la franja pública de arena junto al punto donde dejarás el vehículo.",
+        "en": "Reach the village access and first walk the public stretch near the point where you leave your vehicle.",
+        "zh": "从村镇入口抵达后，先走停车点附近的公共沙滩。"
+      },
+      {
+        "es": "Continúa según el espacio que deje la marea y conserva una salida clara para regresar.",
+        "en": "Continue only as far as the tide leaves room and keep a clear way back.",
+        "zh": "按潮水留下的岸线宽度决定前行距离，并留好清楚的回程出口。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Cuándo hay más espacio para caminar por la arena?",
+        "en": "When is there more sand to walk on?",
+        "zh": "什么时候沙滩比较好走？"
+      },
+      "answer": {
+        "es": "Consulta la bajamar para encontrar una franja más ancha. Mantén distancia de entradas de agua y zonas resbaladizas.",
+        "en": "Check low tide for a wider strip of beach. Stay clear of water inlets and slippery surfaces.",
+        "zh": "查低潮时间，退潮时岸滩更宽。避开进水口和湿滑地带。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde un tramo seco de la playa, coloca la línea de espuma en diagonal para mostrar la curva de la costa.",
+      "en": "From a dry stretch of beach, frame the foam line diagonally to show the curve of the shore.",
+      "zh": "在干燥沙滩上拍摄，让浪花线斜穿画面，表现岸线弧度。"
+    },
+    "photo": {
+      "file": "/nearby/veracruz-view.webp",
+      "source": "https://elsiglo.com.pa/panama/nacionales/navidad-al-aire-libre-panamenos-disfrutan-playas-y-rios-GN18628394",
+      "width": 700,
+      "height": 393
+    }
+  },
+  "humedales-costa-del-este": {
+    "history": {
+      "es": "La planicie de lodo que deja la marea forma parte de los humedales de la bahía de Panamá. Los seguimientos de Audubon incluyen este sector porque las aves playeras lo usan para alimentarse durante sus migraciones.",
+      "en": "The exposed mudflat forms part of the Bay of Panama wetlands. Audubon’s monitoring covers this section because shorebirds feed here during migration.",
+      "zh": "潮水退去后露出的泥滩属于巴拿马湾湿地。迁徙滨鸟在这里觅食，因此这一带纳入了奥杜邦学会的监测范围。"
+    },
+    "route": [
+      {
+        "es": "Empieza en un tramo público del paseo costero desde el que puedas mirar oblicuamente hacia el lodo.",
+        "en": "Start on a public section of the waterfront path with an angled view across the mud.",
+        "zh": "从公共滨海步道中一处可以斜看泥滩的位置开始。"
+      },
+      {
+        "es": "Avanza por el paseo para buscar otro ángulo si las aves se alejan con la marea; conserva siempre la distancia.",
+        "en": "Move along the promenade for another angle as birds shift with the tide, always keeping your distance.",
+        "zh": "鸟群随潮线移动时，可沿步道换角度，仍要保持距离。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Se puede cruzar el lodo para ver mejor las aves?",
+        "en": "Can I cross the mud to get a better view?",
+        "zh": "能踩进泥滩看得更清楚吗？"
+      },
+      "answer": {
+        "es": "Observa desde el paseo con prismáticos. Así puedes seguir la bandada sin ocupar su zona de alimentación.",
+        "en": "Watch from the path with binoculars. You can follow the flock without entering its feeding area.",
+        "zh": "在步道上用望远镜就能跟踪鸟群，也不会踏进它们的觅食区。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde el paseo, utiliza un teleobjetivo para incluir un ave y su reflejo cerca de la línea de marea.",
+      "en": "From the promenade, use a telephoto lens to include a bird and its reflection at the tide line.",
+      "zh": "从步道用长焦拍潮线附近的滨鸟及其倒影。"
+    },
+    "photo": {
+      "file": "/nearby/humedales-costa-del-este-view.webp",
+      "source": "https://www.wikiloc.com/trails/hiking/panama/panama/costa-del-este",
+      "width": 700,
+      "height": 525
+    }
+  },
+  "parque-omar": {
+    "history": {
+      "es": "El antiguo campo de golf dio lugar a un parque recreativo con amplias áreas de césped y arbolado. El recorrido alterna espacios abiertos y zonas más protegidas del sol.",
+      "en": "A former golf course became a recreation park with broad lawns and trees. The walking circuit alternates open areas with more sheltered stretches.",
+      "zh": "公园由旧高尔夫球场改建，大面积草地与树木交错。步行环线会在开阔处与遮阴路段之间交替。"
+    },
+    "route": [
+      {
+        "es": "Entra por Vía Porras y toma el camino principal hasta el primer espacio abierto.",
+        "en": "Enter from Vía Porras and take the main path to the first open lawn.",
+        "zh": "由波拉斯大道入园，沿主路走到第一片开阔草地。"
+      },
+      {
+        "es": "Regresa por el borde arbolado o enlaza con el circuito principal según el tiempo que tengas.",
+        "en": "Return along the wooded edge or connect to the main loop if you have more time.",
+        "zh": "可沿林缘折返，时间宽裕再接上主环线。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Cómo aprovecho una visita corta?",
+        "en": "How can I make the most of a short visit?",
+        "zh": "只留一点时间怎么逛？"
+      },
+      "answer": {
+        "es": "Combina un tramo de césped con el camino sombreado más cercano y retorna por Vía Porras.",
+        "en": "Combine a stretch by the lawn with the nearest shaded path, then return to Vía Porras.",
+        "zh": "走一段草地边，再接邻近的遮阴步道，最后从波拉斯大道一侧离开。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde un borde de la pradera, encuadra el césped abierto con los árboles laterales para mostrar el contraste entre sol y sombra.",
+      "en": "From the lawn edge, frame the open grass with trees on the sides to show sun and shade.",
+      "zh": "从草地边缘拍摄，以两侧树木衬托开阔草坪上的光影。"
+    },
+    "photo": {
+      "file": "/nearby/parque-omar-view.webp",
+      "source": "https://www.ecotvpanama.com/nacionales/parque-omar-no-cobrara-uso-estacionamientos-n6023378",
+      "width": 855,
+      "height": 569
+    }
+  },
+  "parque-andres-bello": {
+    "history": {
+      "es": "El parque ocupa un punto de encuentro en la Vía Argentina de El Cangrejo. La fuente, los espacios de juego y la sombra del arbolado explican su uso cotidiano dentro de un barrio de comercios y viviendas.",
+      "en": "The park is a gathering place on Vía Argentina in El Cangrejo. The fountain, play areas and tree shade explain how it serves a neighborhood of homes and shops.",
+      "zh": "公园是埃尔坎格雷霍社区阿根廷大道上的聚会点。喷泉、游乐区和树荫，为周边住宅和商铺提供日常停留空间。"
+    },
+    "route": [
+      {
+        "es": "Desde el metro sigue la Vía Argentina y entra por un cruce peatonal frente al parque.",
+        "en": "From the metro follow Vía Argentina and enter via a marked crossing near the park.",
+        "zh": "出地铁后沿阿根廷大道走，在公园附近走标示的人行横道。"
+      },
+      {
+        "es": "Pasa por la fuente y recorre el borde arbolado antes de volver a los comercios de la avenida.",
+        "en": "Pass the fountain and walk the wooded edge before continuing to the shops on the avenue.",
+        "zh": "经过喷泉，再沿树荫边缘走一圈，之后回到大道商铺一侧。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Se puede combinar con un paseo de barrio?",
+        "en": "Does it work as part of a neighborhood walk?",
+        "zh": "能把这里和街区散步安排在一起吗？"
+      },
+      "answer": {
+        "es": "Haz la vuelta al parque antes de seguir por Vía Argentina. La fuente sirve como punto de reunión si el grupo se separa.",
+        "en": "Walk around the park before continuing along Vía Argentina. The fountain works as a meeting point if your group splits up.",
+        "zh": "可先绕公园一圈，再沿阿根廷大道散步。同行者分开时，可约在喷泉旁会合。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde el paseo central, sitúa la fuente en primer plano y deja los árboles enmarcar la avenida.",
+      "en": "From the central path, place the fountain in the foreground and let the trees frame the avenue.",
+      "zh": "从中央步道取景，喷泉放在前景，用树木框住后方大道。"
+    },
+    "photo": {
+      "file": "/nearby/parque-andres-bello-view.webp",
+      "source": "https://www.pinterest.com/pin/andres-bello-park-view-from-one-of-our-apartments-located-in-el-cangrejo--501377370985356366/",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "plaza-5-mayo": {
+    "history": {
+      "es": "La plaza se entiende al verla junto a la antigua estación del Ferrocarril Transístmico. El monumento central y la relación con Avenida Central muestran cómo se juntaban los recorridos a pie y el antiguo acceso ferroviario.",
+      "en": "The square makes most sense beside the old Transisthmian Railway station. Its central monument and connection to Avenida Central show where pedestrian routes and railway access once met.",
+      "zh": "和旧跨地峡铁路车站一起看，才能理解这座广场。中心纪念碑与中央大道的关系，显示了过去步行路线和铁路进站通道的交汇。"
+    },
+    "route": [
+      {
+        "es": "Sal del metro y busca primero un punto desde el que puedas identificar el centro de la plaza.",
+        "en": "Leave the metro and first pick a spot where you can identify the center of the square.",
+        "zh": "从地铁出来，先找一个能辨认广场中心的位置。"
+      },
+      {
+        "es": "Usa el cruce peatonal para ver la antigua estación de frente y luego continúa hacia Avenida Central.",
+        "en": "Use the pedestrian crossing to face the former station, then continue toward Avenida Central.",
+        "zh": "过人行横道到正对旧火车站的一侧，再继续走向中央大道。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Desde dónde se relacionan la estación y la plaza en una sola foto?",
+        "en": "Where can I show the station and square in one photo?",
+        "zh": "从哪里能把车站和广场同时拍进去？"
+      },
+      "answer": {
+        "es": "Sitúate en un borde público de la plaza y usa un plano amplio que incluya el frente de la estación.",
+        "en": "Stand on a public edge of the square and use a wide frame that includes the station frontage.",
+        "zh": "站在广场开放边缘，用广角把车站正立面一同纳入画面。"
+      }
+    },
+    "photoSpot": {
+      "es": "En un borde peatonal de la plaza, usa un encuadre amplio que incluya el monumento y la antigua estación.",
+      "en": "From a pedestrian edge of the square, use a wide frame with the monument and former station together.",
+      "zh": "在广场人行边缘用广角，将纪念碑和旧车站放在同一画面。"
+    },
+    "photo": {
+      "file": "/nearby/plaza-5-mayo-view.webp",
+      "source": "https://pty.life/5-de-mayo/",
+      "width": 695,
+      "height": 559,
+      "historical": true
+    }
+  },
+  "museo-afroantillano": {
+    "history": {
+      "es": "El museo ocupa la antigua iglesia de la Misión Cristiana, levantada en 1909 por trabajadores de Barbados. El edificio de madera y las fotografías de la colección documentan el aporte de las comunidades antillanas al ferrocarril y al canal.",
+      "en": "The museum occupies a former Christian Mission church built in 1909 by workers from Barbados. Its timber building and photographic collection document the contribution of West Indian communities to the railway and canal.",
+      "zh": "博物馆位于巴巴多斯工人1909年修建的旧基督教会教堂内。木构馆舍与历史照片记录了安的列斯社群在铁路和运河建设中的贡献。"
+    },
+    "route": [
+      {
+        "es": "Empieza en la acera de Calle 24 Este para ver el perfil completo del antiguo templo.",
+        "en": "Start on the sidewalk on Calle 24 Este to see the former church’s full outline.",
+        "zh": "先在东二十四街人行道看旧教堂的整体轮廓。"
+      },
+      {
+        "es": "En sala, comienza con las fotografías de trabajo y continúa con las escenas de familia y comunidad.",
+        "en": "Inside, start with the photographs of work and then look at family and community scenes.",
+        "zh": "入馆后先看劳动与施工照片，再看家庭与社群生活的影像。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Cuál es el mejor punto para empezar la visita?",
+        "en": "What is the best place to begin the visit?",
+        "zh": "从哪里开始看最容易理解展览？"
+      },
+      "answer": {
+        "es": "Empieza por la historia del propio edificio. Ayuda a relacionar la arquitectura de la iglesia con las comunidades retratadas dentro.",
+        "en": "Begin with the building’s story. It connects the former church to the communities pictured inside.",
+        "zh": "从馆舍自己的历史看起，再把教堂建筑与馆内影像记录的社群联系起来。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde la acera, fotografía el frente de madera con un ligero ángulo para mostrar también el volumen lateral.",
+      "en": "From the sidewalk, shoot the wooden façade at a slight angle to show the side of the building as well.",
+      "zh": "站在人行道上略微斜拍木构立面，同时带到侧边建筑体量。"
+    },
+    "photo": {
+      "file": "/nearby/museo-afroantillano-view.webp",
+      "source": "https://lacabanga.com/museo-afroantillano/",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "antigua-estacion-ferrocarril": {
+    "history": {
+      "es": "La terminal del Ferrocarril Transístmico dio a la plaza un frente neoclásico. Tras su adaptación como museo antropológico, sus espacios pasaron a servir a la conservación de colecciones nacionales.",
+      "en": "The Transisthmian Railway terminus gave the square a neoclassical frontage. After adaptation as an anthropology museum, its rooms came to serve a national collection.",
+      "zh": "旧跨地峡铁路总站给广场留下了新古典主义立面。车站改作人类学博物馆后，空间转用于保存国家馆藏。"
+    },
+    "route": [
+      {
+        "es": "Desde la salida del metro, gira hacia el frente del inmueble y busca un punto público de la plaza.",
+        "en": "From the metro exit, turn toward the building and find a public spot on the square.",
+        "zh": "出地铁后朝旧站正面走，在广场公共区域找观察点。"
+      },
+      {
+        "es": "Desplázate en paralelo a la fachada para ver el ritmo de los vanos y la profundidad del pórtico.",
+        "en": "Walk parallel to the frontage to see the rhythm of the openings and the depth of the portico.",
+        "zh": "沿立面平行走一段，观察窗洞排列和门廊的进深。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Qué parte se puede ver si el museo tiene acceso restringido?",
+        "en": "What can I see if museum access is restricted?",
+        "zh": "馆内限制开放时还能看什么？"
+      },
+      "answer": {
+        "es": "Desde los espacios públicos de la plaza se aprecian el pórtico, las alas laterales y la simetría de la antigua terminal.",
+        "en": "Public areas of the square offer views of the portico, wings and symmetry of the former terminal.",
+        "zh": "在广场公共区域仍能看清门廊、两侧翼楼和旧总站的对称布局。"
+      }
+    },
+    "photoSpot": {
+      "es": "En la plaza, alinea el pórtico con el centro del encuadre para mostrar la simetría de las alas.",
+      "en": "In the square, center the portico in the frame to show the symmetry of the wings.",
+      "zh": "在广场把门廊放在画面中央，表现两侧翼楼的对称。"
+    },
+    "photo": {
+      "file": "/nearby/antigua-estacion-ferrocarril-view.webp",
+      "source": "https://anabf.org/pierredangle/magazine/la-rehabilitation-de-la-gare-de-la-ville-de-panama-un-exemple-de-transformation-du-patrimoine-du-xx-sup-e-siecle",
+      "width": 1200,
+      "height": 730,
+      "historical": true
+    }
+  },
+  "monumento-martires": {
+    "history": {
+      "es": "Inaugurado en 2003, el monumento recuerda los hechos del 9 de enero de 1964 en terrenos de la antigua Escuela de Balboa. La composición vertical alude al izamiento de la bandera que estuvo en el centro de los acontecimientos.",
+      "en": "Inaugurated in 2003, the memorial commemorates the events of January 9, 1964 on the grounds of the former Balboa school. The vertical composition recalls the raising of the flag at the center of those events.",
+      "zh": "纪念碑于2003年揭幕，坐落于原巴尔博亚学校范围内，纪念1964年1月9日的事件。垂直向上的雕塑构图呼应了事件中的升旗行动。"
+    },
+    "route": [
+      {
+        "es": "Desde el acceso público, ubica primero el monumento en relación con el antiguo edificio escolar.",
+        "en": "From the public approach, first locate the memorial relative to the former school building.",
+        "zh": "从公共入口先确认雕塑与旧校舍的相对位置。"
+      },
+      {
+        "es": "Acércate a leer las inscripciones y vuelve unos pasos para abarcar la escultura completa.",
+        "en": "Move in to read the inscriptions, then step back to frame the whole sculpture.",
+        "zh": "走近阅读碑文，再退几步看雕塑整体。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Qué otro punto enlaza con esta historia?",
+        "en": "What nearby site continues this story?",
+        "zh": "附近哪里还可以接着了解这段历史？"
+      },
+      "answer": {
+        "es": "El Edificio de la Administración del Canal permite continuar por Balboa y ver otra parte de la historia institucional del canal.",
+        "en": "The Panama Canal Administration Building continues the Balboa visit and covers another part of the canal’s institutional history.",
+        "zh": "可以继续在巴尔博亚游览运河管理大楼，补看这条运河的机构与工程历史。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde un punto público, encuadra la escultura vertical con parte del antiguo edificio escolar como contexto.",
+      "en": "From a public spot, frame the vertical sculpture with part of the former school for context.",
+      "zh": "在公共位置取景，把向上的雕塑和部分旧校舍同时纳入画面。"
+    },
+    "photo": {
+      "file": "/nearby/monumento-martires-view.webp",
+      "source": "https://www.ellas.pa/mundo-ellas/9-de-enero-de-1964-se-cumplen-61-anos-de-una-gesta-heroica/",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "aduana-portobelo": {
+    "history": {
+      "es": "La Real Aduana relaciona el puerto colonial con el comercio transatlántico. Su fachada larga, la galería de arcos y los dos niveles separan visualmente este edificio mercantil de las baterías defensivas de la bahía.",
+      "en": "The Royal Customs House connects the colonial port with transatlantic trade. Its long frontage, arcade and two levels distinguish this trading building from the bay’s defensive batteries.",
+      "zh": "皇家海关连接了殖民港与跨大西洋贸易。狭长正面、拱廊和两层布局，与海湾上的防御炮台形成区别。"
+    },
+    "route": [
+      {
+        "es": "En el centro de Portobelo, comienza frente a la galería para ver la fachada completa.",
+        "en": "In central Portobelo, start opposite the arcade for a view of the full façade.",
+        "zh": "到镇中心后，先站在拱廊对面看完整立面。"
+      },
+      {
+        "es": "Si el museo está atendiendo, entra por el acceso indicado; después continúa hacia el litoral para comparar aduana y defensas.",
+        "en": "If the museum is receiving visitors, use its marked entrance, then continue toward the waterfront to compare customs house and defenses.",
+        "zh": "如馆内开放，从标示入口参观；之后走到岸边，对照看海关建筑和防御设施。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿La aduana y las fortificaciones son la misma parada?",
+        "en": "Are the customs house and fortifications one stop?",
+        "zh": "皇家海关和防御工事是同一个参观点吗？"
+      },
+      "answer": {
+        "es": "Reserva tiempo para cada lugar. La aduana explica el comercio portuario y las baterías muestran cómo se protegía la bahía.",
+        "en": "Allow time for each site. The customs house explains trade, while the batteries show how the bay was defended.",
+        "zh": "建议分别留时间。海关讲的是港口贸易，炮台展示的是海湾防御。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde el frente de la plaza, fotografía la arcada en diagonal para mostrar la repetición de los vanos.",
+      "en": "From across the square, frame the arcade diagonally to show the repeated openings.",
+      "zh": "在广场对面斜拍拱廊，突出一连串拱口的节奏。"
+    },
+    "photo": {
+      "file": "/nearby/aduana-portobelo-view.webp",
+      "source": "https://encounterpanama.com/producto/portobelo-mamey-island-2/",
+      "width": 1200,
+      "height": 675
+    }
+  },
+  "punta-chame": {
+    "history": {
+      "es": "La península baja de Punta Chame separa la bahía de un litoral expuesto al Pacífico. La arena y la vegetación baja hacen visible el cambio de forma y oleaje entre ambas orillas.",
+      "en": "Low-lying Punta Chame separates the sheltered bay from the exposed Pacific shore. Sand and low vegetation reveal how the two shorelines differ in shape and wave action.",
+      "zh": "低矮的蓬塔查梅半岛把较遮蔽的海湾与外侧太平洋岸分开。沙滩和低矮植被让两面岸线的形态及浪况差异更容易看见。"
+    },
+    "route": [
+      {
+        "es": "Comienza por un acceso público del lado de la bahía y mira cómo se abre la zona somera.",
+        "en": "Start at a public bay-side access and look at how shallow water opens out.",
+        "zh": "先从海湾一侧公共入口进入，观察浅水区怎样向外展开。"
+      },
+      {
+        "es": "Si el viento y la marea permiten seguir, toma otro acceso público al lado del Pacífico para comparar las condiciones.",
+        "en": "If wind and tide permit, use another public access on the Pacific side to compare conditions.",
+        "zh": "风况和潮汐合适时，再从外海一侧另一个公共入口观察浪况。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Qué lado conviene para un paseo tranquilo?",
+        "en": "Which side suits a quieter walk?",
+        "zh": "想走一段安静的岸线，该选哪一侧？"
+      },
+      "answer": {
+        "es": "El lado de la bahía está más resguardado. Comprueba viento, marea y actividad deportiva antes de elegir el tramo.",
+        "en": "The bay side is more sheltered. Check wind, tide and sports activity before choosing your stretch.",
+        "zh": "海湾侧较遮蔽，选具体路段前仍可先看风、潮水和水上运动活动。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde un acceso público de la bahía, baja el ángulo para incluir los bancos de arena y la costa al fondo.",
+      "en": "From a public bay access, lower the angle to include sandbars with the coast behind them.",
+      "zh": "在海湾公共入口放低角度，把浅滩沙脊和远处岸线一起拍入。"
+    },
+    "photo": {
+      "file": "/nearby/punta-chame-view.webp",
+      "source": "https://www.expedia.com/es/Punta-Chame.dx6145606",
+      "width": 1176,
+      "height": 900
+    }
+  },
+  "parque-nacional-portobelo": {
+    "history": {
+      "es": "El área protegida de Portobelo incluye bosque húmedo y un sector marino. El cambio entre quebradas, bosque y costa explica por qué conviene organizar la caminata según el sector y la lluvia del día.",
+      "en": "The Portobelo protected area includes humid forest and a marine sector. The transition from streams and forest to coast makes the choice of trail and the day’s rainfall important.",
+      "zh": "波托韦洛保护区包含湿润森林和海域。溪谷、林地与海岸之间变化明显，适合根据游览片区和当天降雨来选路线。"
+    },
+    "route": [
+      {
+        "es": "Acuerda con el guía el acceso exacto y el punto de retorno antes de internarte en el bosque.",
+        "en": "Agree on the exact trailhead and turnaround with your guide before entering the forest.",
+        "zh": "入林前与向导确认具体入口和折返点。"
+      },
+      {
+        "es": "Combina una pausa en el bosque con una observación desde un punto estable junto a la quebrada, según el tramo habilitado.",
+        "en": "Combine a forest stop with a look from stable ground near the stream, depending on the open section.",
+        "zh": "按开放路段安排，在林中停留观察，再从溪边稳固的位置看水景。"
+      }
+    ],
+    "faq": {
+      "question": {
+        "es": "¿Puedo añadir una caminata a la visita de los fuertes?",
+        "en": "Can I add a forest walk to a fort visit?",
+        "zh": "看完炮台可以顺便走雨林吗？"
+      },
+      "answer": {
+        "es": "Reserva por separado el traslado y el tiempo para el sendero. El acceso depende del tramo natural que elijas.",
+        "en": "Plan trail transport and walking time separately. The entrance depends on the nature route you choose.",
+        "zh": "为步道单独安排接驳和步行时间，入口取决于所选自然线路。"
+      }
+    },
+    "photoSpot": {
+      "es": "Desde suelo firme en el sendero habilitado, encuadra la quebrada con vegetación en ambos márgenes.",
+      "en": "From firm ground on an open trail, frame the stream with vegetation on both banks.",
+      "zh": "从开放步道的稳固位置取景，把溪流和两侧植被一起拍进去。"
+    },
+    "photo": {
+      "file": "/nearby/parque-nacional-portobelo-view.webp",
+      "source": "https://es.tourismpanama.com/lugares-para-visitar/portobelo/cosas-para-hacer/aire-libre-y-naturaleza/senderismo/",
+      "width": 1200,
+      "height": 535
+    }
+  }
+}

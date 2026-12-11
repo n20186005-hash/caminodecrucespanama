@@ -1,11 +1,14 @@
 import { getLocale, getTranslations } from 'next-intl/server';
 
 import type { Locale } from '@/i18n/routing';
-import { nearbyTitle } from '@/lib/nearby';
+import { nearbyLabels, nearbyPlaces, nearbyTitle } from '@/lib/nearby';
 
 export default async function NearbyLandmarks() {
   const locale = await getLocale() as Locale;
   const t = await getTranslations('landmarks');
+  const featured = nearbyPlaces.filter(({ slug }) =>
+    ['rainforest-discovery', 'canal-interactivo', 'edificio-administracion'].includes(slug),
+  );
   const items = (t.raw('items') || []) as { name: string; desc: string }[];
 
   return (
@@ -56,6 +59,20 @@ export default async function NearbyLandmarks() {
               </p>
             </div>
           ))}
+        </div>
+        <div className="mt-8">
+          <h3 className="font-display text-xl font-semibold mb-3">{nearbyLabels.featured[locale]}</h3>
+          <ul className="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            {featured.map((place) => (
+              <li key={place.slug}>
+                <a href={`/${locale}/nearby/${place.slug}`}
+                  className="block rounded-xl border p-4 font-medium hover:underline"
+                  style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)', color: 'var(--accent)' }}>
+                  {place.name[locale]}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
         <a href={`/${locale}/nearby/`} className="mt-6 inline-flex rounded-full px-5 py-2.5 text-sm font-medium"
           style={{ color: 'var(--accent)', border: '1px solid var(--accent)' }}>

@@ -56,6 +56,8 @@ export const sources: Record<string, { url: string; operator?: Record<Locale, st
   achiote: { url: 'https://miambiente.gob.pa/mejoras-al-parque-nacional-san-lorenzo-impulsaran-el-turismo-ecologico-y-brindaran-mejores-experiencias-al-visitante/', operator: localized('Ministerio de Ambiente (tramo del área protegida)', 'Ministry of Environment (protected-area section)', '巴拿马环境部（保护区路段）') },
   galeta: { url: 'https://stri.si.edu/es/visitenos/punta-galeta/planifique-su-visita', operator: smithsonian },
   campana: { url: 'https://miambiente.gob.pa/mejoras-al-parque-nacional-san-lorenzo-impulsaran-el-turismo-ecologico-y-brindaran-mejores-experiencias-al-visitante/', operator: environment },
+  pedromiguel: { url: 'https://pancanal.com/en/history-of-the-panama-canal/', operator: acp },
+  culebracut: { url: 'https://pancanal.com/en/culebra-cut/', operator: acp },
   gatunview: { url: 'https://visitcanaldepanama.com/es/sitios-de-interes/centro-de-visitantes-de-agua-clara/', operator: acp },
   alajuela: { url: 'https://pancanal.com/cuenca-hidrografica/', operator: acp },
   sanlorenzo: { url: 'https://www.miambiente.gob.pa/wp-content/uploads/2024/02/SAN-LORENZO-DOCUMENTO-DE-LA-SOLICITUD-DE-CONCESION-SENDEROS-EN-EL-BPPPSL-vFINAL-ajustado-04022024b.pdf', operator: localized('Ministerio de Ambiente (sector del área protegida)', 'Ministry of Environment (protected-area sector)', '巴拿马环境部（保护区范围）') },
@@ -113,6 +115,15 @@ export function routeAlternates(path: string) {
 
 export const nearbyLabels = {
   map: localized('Ver en Google Maps', 'Open in Google Maps', '在 Google 地图中打开'),
+  mapFor: localized('Mapa de', 'Map for', '打开地图：'),
+  about: localized('Acerca de', 'About', '关于'),
+  management: localized('Gestión y contexto', 'Management and background', '管理主体与景点背景'),
+  managementQuestion: localized('¿Qué entidad se encarga de este lugar?', 'Who looks after this site?', '这里由谁管理？'),
+  route: localized('Recorrido recomendado', 'Suggested route', '建议游览路线'),
+  viewpoints: localized('Puntos para fotografiar', 'Where to take photos', '拍照机位'),
+  gallery: localized('Fotos del lugar', 'Photos of the site', '实景照片'),
+  archivePhoto: localized('Fotografía histórica y fuente', 'Historical photograph and source', '历史照片与来源'),
+  featured: localized('Explora los alrededores', 'Explore nearby', '周边游览'),
   reviews: localized('Opiniones de visitantes', 'Visitor reviews', '游客评价'),
   ratingSource: {
     google: localized('Google Maps', 'Google Maps', 'Google 地图'),

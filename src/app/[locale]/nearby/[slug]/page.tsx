@@ -6,8 +6,36 @@ import { routing, type Locale } from '@/i18n/routing';
 import { groups, nearbyLabels, nearbyPlaces, nearbySource, nearbyTitle, placeMap, placeRatings, routeAlternates, visitDetails } from '@/lib/nearby';
 import { SITE } from '@/lib/site';
 import photos from '@/lib/nearby-photos.json';
+import guides from '@/lib/nearby-guides.json';
 
-const images: Record<string, { file: string; source: string; width: number; height: number }> = photos;
+type Photo = { file: string; source: string; width: number; height: number; historical?: boolean };
+type LocalizedText = Record<Locale, string>;
+
+const enhancedGuides: Record<string, {
+  history: LocalizedText;
+  route: LocalizedText[];
+  photoSpot: LocalizedText;
+  faq: { question: LocalizedText; answer: LocalizedText };
+  photo?: Photo;
+}> = guides;
+
+const mapLabel = (locale: Locale, name: string) =>
+  `${nearbyLabels.mapFor[locale]}${locale === 'zh' ? '' : ' '}${name}`;
+
+function PlacePhoto({ photo, name, credit }: { photo: Photo; name: string; credit: string }) {
+  return (
+    <figure>
+      {/* Static export serves the resized photograph directly. */}
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={photo.file} alt={name} width={photo.width} height={photo.height} className="w-full max-h-[32rem] object-contain rounded-xl" />
+      <figcaption className="pt-2 text-sm">
+        <a className="font-medium underline underline-offset-4 text-[var(--accent)]" href={photo.source}>{credit}</a>
+      </figcaption>
+    </figure>
+  );
+}
+
+const images: Record<string, Photo> = photos;
 const detailPath = (slug: string) => `/nearby/${slug}/`;
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
 
@@ -41,6 +69,7 @@ export default async function NearbyDetail({ params }: Props) {
   setRequestLocale(locale);
 
   const name = place.name[locale];
+  const guide = enhancedGuides[slug];
   const map = placeMap(place);
   const rating = placeRatings[slug];
   const source = nearbySource(place);
@@ -53,11 +82,13 @@ export default async function NearbyDetail({ params }: Props) {
   const link = 'font-medium underline underline-offset-4 text-[var(--accent)]';
   const url = routeAlternates(detailPath(slug))[locale];
   const questions = [
-    [labels.questions.location[locale], place.address, labels.map[locale], map],
+    [labels.questions.location[locale], place.address, guide ? mapLabel(locale, name) : labels.map[locale], map],
     [labels.questions.access[locale], place.access[locale]],
     [labels.questions.see[locale], place.description[locale]],
     [labels.questions.reviews[locale], '', labels.readReviews[locale], map],
     [labels.questions.combine[locale], peers.map((peer) => peer.name[locale]).join(' · '), nearbyTitle[locale], `/${locale}/nearby/`],
+    ...(guide ? [[guide.faq.question[locale], guide.faq.answer[locale]]] : []),
+    ...(guide && operator ? [[labels.managementQuestion[locale], operator, labels.source[locale], source.url]] : []),
   ];
   const schema = {
     '@context': 'https://schema.org',
@@ -69,7 +100,9 @@ export default async function NearbyDetail({ params }: Props) {
         name,
         alternateName: place.name.es,
         description: place.description[locale],
-        image: photo && new URL(photo.file, SITE.url).href,
+        image: guide?.photo && photo
+          ? [new URL(photo.file, SITE.url).href, new URL(guide.photo.file, SITE.url).href]
+          : photo && new URL(photo.file, SITE.url).href,
         address: place.address,
         hasMap: map,
       },
@@ -91,8 +124,23 @@ export default async function NearbyDetail({ params }: Props) {
         <p className="text-sm" style={{ color: 'var(--text-muted)' }}>{group}</p>
         <h1 className="font-display text-3xl sm:text-4xl font-semibold">{name}</h1>
         <p className="text-lg" style={{ color: 'var(--text-secondary)' }}>{place.description[locale]}</p>
-        <a className={link} href={map}>{labels.map[locale]}</a>
+        {guide && details?.hours && <p>{details.hours[locale]}</p>}
+        <a className={link} href={map}>{guide ? mapLabel(locale, name) : labels.map[locale]}</a>
       </header>
+
+      {guide && photo && <PlacePhoto photo={photo} name={name} credit={labels.photo[locale]} />}
+
+      {guide && (
+        <section className="space-y-3 rounded-xl border p-5 sm:p-6"
+          style={{ borderColor: 'var(--border-color)', background: 'var(--card-bg)' }}>
+          <h2 className="font-display text-xl font-semibold">
+            {labels.about[locale]}{locale === 'zh' ? '' : ' '}{name}
+          </h2>
+          <h3 className="text-sm font-semibold">{labels.management[locale]}</h3>
+          {operator && <p>{labels.operator[locale]} · <a className={link} href={source.url}>{operator}</a></p>}
+          <p>{guide.history[locale]}</p>
+        </section>
+      )}
 
       <section className="space-y-3">
         <h2 className="font-display text-xl font-semibold">{labels.information[locale]}</h2>
@@ -105,14 +153,7 @@ export default async function NearbyDetail({ params }: Props) {
         </dl>
       </section>
 
-      {photo && (
-        <figure>
-          {/* Static export serves the downloaded and resized photograph directly. */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={photo.file} alt={name} width={photo.width} height={photo.height} className="w-full max-h-[32rem] object-contain rounded-xl" />
-          <figcaption className="pt-2 text-sm"><a className={link} href={photo.source}>{labels.photo[locale]}</a></figcaption>
-        </figure>
-      )}
+      {!guide && photo && <PlacePhoto photo={photo} name={name} credit={labels.photo[locale]} />}
 
       <section className="space-y-3">
         <h2 className="font-display text-xl font-semibold">{labels.highlight[locale]}</h2>
@@ -124,6 +165,27 @@ export default async function NearbyDetail({ params }: Props) {
         <p>{place.access[locale]}</p>
         <a className={link} href={source.url}>{labels.source[locale]}</a>
       </section>
+
+      {guide && (
+        <>
+          <section className="space-y-3">
+            <h2 className="font-display text-xl font-semibold">{labels.route[locale]}</h2>
+            <ol className="list-decimal space-y-2 pl-6">
+              {guide.route.map((step) => <li key={step[locale]}>{step[locale]}</li>)}
+            </ol>
+          </section>
+          <section className="space-y-3">
+            <h2 className="font-display text-xl font-semibold">{labels.viewpoints[locale]}</h2>
+            <p>{guide.photoSpot[locale]}</p>
+            {guide.photo && (
+              <>
+                <h3 className="font-semibold">{labels.gallery[locale]}</h3>
+                <PlacePhoto photo={guide.photo} name={name} credit={guide.photo.historical ? labels.archivePhoto[locale] : labels.photo[locale]} />
+              </>
+            )}
+          </section>
+        </>
+      )}
 
       <section className="space-y-3">
         <h2 className="font-display text-xl font-semibold">{labels.reviews[locale]}</h2>
@@ -149,6 +211,14 @@ export default async function NearbyDetail({ params }: Props) {
           </details>
         ))}
       </section>
+
+      {guide && (
+        <section className="space-y-3">
+          <h2 className="font-display text-xl font-semibold">{labels.mapFor[locale]}{locale === 'zh' ? '' : ' '}{name}</h2>
+          <p>{place.address}</p>
+          <a className={link} href={map}>{labels.map[locale]}</a>
+        </section>
+      )}
 
       <section className="space-y-3">
         <h2 className="font-display text-xl font-semibold">{nearbyTitle[locale]}</h2>
