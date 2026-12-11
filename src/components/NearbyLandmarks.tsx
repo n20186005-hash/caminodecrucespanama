@@ -1,6 +1,10 @@
-import { getTranslations } from 'next-intl/server';
+import { getLocale, getTranslations } from 'next-intl/server';
+
+import type { Locale } from '@/i18n/routing';
+import { nearbyTitle } from '@/lib/nearby';
 
 export default async function NearbyLandmarks() {
+  const locale = await getLocale() as Locale;
   const t = await getTranslations('landmarks');
   const items = (t.raw('items') || []) as { name: string; desc: string }[];
 
@@ -53,6 +57,10 @@ export default async function NearbyLandmarks() {
             </div>
           ))}
         </div>
+        <a href={`/${locale}/nearby/`} className="mt-6 inline-flex rounded-full px-5 py-2.5 text-sm font-medium"
+          style={{ color: 'var(--accent)', border: '1px solid var(--accent)' }}>
+          {nearbyTitle[locale]} <span className="ml-2" aria-hidden="true">→</span>
+        </a>
       </div>
     </section>
   );

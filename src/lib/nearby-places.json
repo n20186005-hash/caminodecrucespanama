@@ -1,0 +1,782 @@
+[
+  {
+    "slug": "soberania",
+    "group": "forest",
+    "address": "Gamboa, Panamá",
+    "source": "soberania",
+    "name": {
+      "es": "Parque Nacional Soberanía",
+      "en": "Soberanía National Park",
+      "zh": "索韦拉尼亚国家公园"
+    },
+    "description": {
+      "es": "El bosque del canal reúne rutas de observación de aves y tramos del camino colonial.",
+      "en": "Canal watershed forest protects birding trails and sections of a colonial road.",
+      "zh": "运河流域雨林保留了观鸟步道和殖民时期古道。"
+    },
+    "access": {
+      "es": "Elige la entrada de tu sendero antes de salir por la avenida Omar Torrijos hacia Gamboa.",
+      "en": "Choose your trailhead before driving along Avenida Omar Torrijos toward Gamboa.",
+      "zh": "沿奥马尔·托里霍斯大道前往甘博阿前，先确认所选步道的入口。"
+    },
+    "highlight": {
+      "es": "Para observar aves, recorre un tramo del Camino del Oleoducto a primera hora y detente a escuchar en los claros. Para una salida familiar, elige El Charco y usa las zonas de picnic.",
+      "en": "For birding, walk part of Pipeline Road early and stop to listen in the clearings. For a family outing, choose El Charco and use its picnic areas.",
+      "zh": "观鸟可清早走输油管道步道的一段，在林间空地停下听鸟鸣。带孩子出游可选埃尔查尔科步道及野餐区。"
+    }
+  },
+  {
+    "slug": "summit",
+    "group": "forest",
+    "address": "Km 18, Avenida Omar Torrijos Herrera, Ancón",
+    "source": "city",
+    "name": {
+      "es": "Parque Municipal Summit",
+      "en": "Summit Municipal Park",
+      "zh": "萨米特市立公园"
+    },
+    "description": {
+      "es": "Un jardín botánico de la antigua Zona del Canal reúne colecciones vegetales y recintos de fauna.",
+      "en": "A former Canal Zone botanical garden brings together plant collections and wildlife enclosures.",
+      "zh": "这座原运河区植物园设有植物展区和动物园舍。"
+    },
+    "access": {
+      "es": "Empieza por los jardines y reserva la parte más calurosa para las zonas de sombra; consulta el acceso en la entrada municipal.",
+      "en": "Start with the gardens and use the shaded areas in the hotter hours; check access at the municipal entrance.",
+      "zh": "先逛植物展区，正午可走有树荫的路段，并在市立公园入口查看当天安排。"
+    },
+    "highlight": {
+      "es": "Alterna las colecciones de plantas con los recintos de fauna. Usa los senderos señalizados y mantén comida y manos fuera de los recintos.",
+      "en": "Alternate between plant collections and wildlife enclosures. Stay on signed paths and keep food and hands outside the enclosures.",
+      "zh": "植物展区与动物园舍可以交替参观。沿有指示的步道行走，勿向园舍内伸手或投食。"
+    }
+  },
+  {
+    "slug": "metropolitano",
+    "group": "forest",
+    "address": "Avenida Juan Pablo II, Panamá",
+    "source": "metro",
+    "name": {
+      "es": "Parque Natural Metropolitano",
+      "en": "Metropolitan Natural Park",
+      "zh": "大都会自然公园"
+    },
+    "description": {
+      "es": "Las laderas de bosque urbano ofrecen un contraste entre la copa de los árboles y los edificios del centro.",
+      "en": "Urban forest slopes frame the downtown skyline above the canopy.",
+      "zh": "城市森林的山坡上能同时看到树冠和市中心高楼。"
+    },
+    "access": {
+      "es": "Entra por el centro de visitantes de la avenida Juan Pablo II y pregunta por el circuito hacia Cerro Cedro.",
+      "en": "Enter at the Avenida Juan Pablo II visitor center and ask about the loop toward Cerro Cedro.",
+      "zh": "从胡安·巴勃罗二世大道游客中心进入，询问通往塞德罗山的环线。"
+    },
+    "highlight": {
+      "es": "En el mirador, busca el contraste entre los edificios y el bosque. Al bajar, haz pausas junto a árboles grandes para observar la copa sin salir del sendero.",
+      "en": "At the lookout, look for the contrast between the buildings and forest. On the way down, pause by large trees to scan the canopy from the trail.",
+      "zh": "在观景台看高楼与森林的对比；下山时可在大树旁停步，从步道上观察树冠。"
+    }
+  },
+  {
+    "slug": "chagres",
+    "group": "forest",
+    "address": "Panamá y Colón",
+    "source": "chagres",
+    "name": {
+      "es": "Parque Nacional Chagres",
+      "en": "Chagres National Park",
+      "zh": "查格雷斯国家公园"
+    },
+    "description": {
+      "es": "El parque protege bosques y ríos que alimentan el sistema hídrico del canal.",
+      "en": "The park protects forests and rivers that feed the canal's water system.",
+      "zh": "公园保护着为运河供水的森林和河流。"
+    },
+    "access": {
+      "es": "Define el sector que vas a visitar antes de conducir; para una salida por el río, acuerda el embarque con tu operador.",
+      "en": "Choose your destination within the park before driving; for a river outing, confirm the launch point with your operator.",
+      "zh": "驾车前先确定要去的片区；如安排河上游览，提前向运营方确认登船点。"
+    },
+    "highlight": {
+      "es": "Para una excursión cultural, coordina la visita directamente con una comunidad anfitriona. Si el objetivo es el paisaje fluvial, consulta el nivel del agua y el tiempo de navegación.",
+      "en": "For a cultural outing, arrange the visit with a host community. If your focus is the river landscape, ask about water levels and time on the boat.",
+      "zh": "文化游览可直接联系接待社区。以河景为主的行程可先询问水位和乘船时间。"
+    }
+  },
+  {
+    "slug": "gamboa",
+    "group": "forest",
+    "address": "Colón, Panamá",
+    "source": "",
+    "name": {
+      "es": "Gamboa",
+      "en": "Gamboa",
+      "zh": "甘博阿"
+    },
+    "description": {
+      "es": "El poblado de la antigua Zona del Canal queda junto a la desembocadura del río Chagres en el lago Gatún.",
+      "en": "This former Canal Zone town sits where the Chagres River reaches Gatún Lake.",
+      "zh": "这座原运河区小镇位于查格雷斯河汇入加通湖的地方。"
+    },
+    "access": {
+      "es": "Llega por la avenida Omar Torrijos y cruza el puente de Gamboa; combina la visita con una salida al lago desde un muelle acordado.",
+      "en": "Follow Avenida Omar Torrijos and cross the Gamboa bridge; pair the town visit with a lake outing from a confirmed dock.",
+      "zh": "沿奥马尔·托里霍斯大道过甘博阿桥，可搭配从指定码头出发的游湖行程。"
+    },
+    "highlight": {
+      "es": "Pasea por las calles públicas para ver las casas de la antigua Zona del Canal y deja los caminos forestales para una segunda parada. Mantén distancia de las propiedades privadas.",
+      "en": "Walk the public streets to see former Canal Zone houses and save forest trails for a second stop. Respect private property.",
+      "zh": "沿公共街道看原运河区房屋，把雨林步道留作下一站，并尊重私人住宅范围。"
+    }
+  },
+  {
+    "slug": "gatun-lake",
+    "group": "canal",
+    "address": "Cuenca del Canal de Panamá",
+    "source": "acp",
+    "name": {
+      "es": "Lago Gatún",
+      "en": "Gatún Lake",
+      "zh": "加通湖"
+    },
+    "description": {
+      "es": "El lago artificial forma parte de la ruta navegable del canal y conserva islas que antes eran colinas.",
+      "en": "The artificial lake carries the canal shipping route past islands that were once hilltops.",
+      "zh": "运河航线穿过这座人工湖，湖中的岛屿原是山丘。"
+    },
+    "access": {
+      "es": "Reserva un recorrido y confirma el muelle exacto; para fotos lleva un zoom que permita mantener distancia de los animales.",
+      "en": "Book a boat outing and confirm the exact pier; use a zoom to photograph wildlife from a distance.",
+      "zh": "预订船程后确认具体码头，拍野生动物时用长焦保持距离。"
+    },
+    "highlight": {
+      "es": "Desde el agua, encuadra las islas del bosque y el canal de navegación en planos distintos. Pide al operador que explique qué tramos comparte la lancha con el tráfico comercial.",
+      "en": "From the water, frame the forest islands and the navigation channel separately. Ask your operator which sections the boat shares with commercial traffic.",
+      "zh": "在水面上分别取景林岛和航道，并请运营方说明哪些湖段与商船共用。"
+    }
+  },
+  {
+    "slug": "miraflores",
+    "group": "canal",
+    "address": "Miraflores, Panamá",
+    "source": "miraflores",
+    "name": {
+      "es": "Centro de Visitantes de Miraflores",
+      "en": "Miraflores Visitor Center",
+      "zh": "米拉弗洛雷斯游客中心"
+    },
+    "description": {
+      "es": "Las terrazas permiten seguir la maniobra de los barcos en las esclusas del lado Pacífico.",
+      "en": "Terraces offer a view of ships maneuvering in the Pacific-side locks.",
+      "zh": "从观景台可观察船舶通过运河太平洋一侧的船闸。"
+    },
+    "access": {
+      "es": "Consulta los tránsitos antes de ir y usa la entrada del centro de visitantes, por la vía a Miraflores.",
+      "en": "Check ship transits before leaving and use the visitor-center entrance off the road to Miraflores.",
+      "zh": "出发前查询过闸时段，沿米拉弗洛雷斯道路前往游客中心入口。"
+    },
+    "highlight": {
+      "es": "En la terraza, sigue un barco desde su entrada en la cámara hasta el cambio de nivel. Para una vista más amplia, prueba las gradas antes de cambiar de plataforma.",
+      "en": "On the terrace, follow one vessel from its entry into the chamber through the change in water level. Try the stepped seating for a wider perspective before switching platforms.",
+      "zh": "在露台上跟着一艘船观察，直到它入闸并完成水位转换。想看得更宽可先到阶梯座席，再换观景台。"
+    }
+  },
+  {
+    "slug": "agua-clara",
+    "group": "canal",
+    "address": "Calle Golf, Colón",
+    "source": "agua",
+    "name": {
+      "es": "Centro de Visitantes de Agua Clara",
+      "en": "Agua Clara Visitor Center",
+      "zh": "阿瓜克拉拉游客中心"
+    },
+    "description": {
+      "es": "El mirador caribeño permite ver las esclusas de la ampliación y el lago Gatún en una misma visita.",
+      "en": "This Caribbean-side viewpoint overlooks the expanded locks and Gatún Lake.",
+      "zh": "这个加勒比海一侧的观景点同时俯瞰扩建船闸和加通湖。"
+    },
+    "access": {
+      "es": "Planifica el traslado desde Colón y confirma la programación de buques antes de partir.",
+      "en": "Plan your transfer from Colón and check ship schedules before departing.",
+      "zh": "从科隆安排接驳，出发前查询船只通行安排。"
+    },
+    "highlight": {
+      "es": "Empieza en el mirador panorámico y dedica otra parada a la sala de proyecciones. El sendero ecológico ofrece un paseo corto si quieres añadir un tramo a pie.",
+      "en": "Start at the panoramic lookout and make a second stop at the screening room. Add the short ecological trail if you want a walk.",
+      "zh": "先到全景观景台，再去放映室；想步行加一段，可选较短的生态步道。"
+    }
+  },
+  {
+    "slug": "centenario",
+    "group": "canal",
+    "address": "Corte Culebra, Canal de Panamá",
+    "source": "",
+    "name": {
+      "es": "Puente Centenario",
+      "en": "Centennial Bridge",
+      "zh": "百年大桥"
+    },
+    "description": {
+      "es": "El puente atirantado cruza el canal cerca del Corte Culebra.",
+      "en": "The cable-stayed bridge spans the canal near the Culebra Cut.",
+      "zh": "这座斜拉桥横跨运河，靠近库莱布拉水道。"
+    },
+    "access": {
+      "es": "Contémplalo en un recorrido en barco que incluya el corte o como pasajero al cruzar; evita detenerte en la calzada.",
+      "en": "See it from a boat trip that includes the Cut or as a passenger crossing the bridge; keep the roadway clear.",
+      "zh": "可乘坐经过水道的游船仰望大桥，或在乘车过桥时观赏；车道上请勿停车。"
+    },
+    "highlight": {
+      "es": "Desde el agua, un encuadre amplio muestra cómo se abren los tirantes desde las torres sobre el corte. Consulta al operador el itinerario, porque no todos los paseos llegan a este tramo.",
+      "en": "From the water, a wide frame shows the cables fanning out from the towers over the Cut. Check the itinerary because boat trips follow different routes.",
+      "zh": "从水面用广角可拍到桥塔斜拉索在水道上方展开。各游船航线不同，提前确认是否经过百年大桥。"
+    }
+  },
+  {
+    "slug": "americas",
+    "group": "canal",
+    "address": "Balboa y Veracruz, Panamá",
+    "source": "",
+    "name": {
+      "es": "Puente de las Américas",
+      "en": "Bridge of the Americas",
+      "zh": "美洲大桥"
+    },
+    "description": {
+      "es": "El arco de acero salva la entrada del Pacífico al canal.",
+      "en": "The steel arch spans the Pacific entrance to the canal.",
+      "zh": "钢拱桥横跨巴拿马运河的太平洋入口。"
+    },
+    "access": {
+      "es": "Para fotografiarlo desde tierra, busca un encuadre desde la Calzada de Amador; para cruzarlo, sigue la vía hacia Panamá Oeste.",
+      "en": "For photos from land, frame it from the Amador Causeway; to cross it, follow the road toward Panamá Oeste.",
+      "zh": "拍照可在阿马多尔堤道取景；过桥可沿通往西巴拿马省的道路行驶。"
+    },
+    "highlight": {
+      "es": "Desde Amador, espera a que un barco se acerque al vano para incluir una referencia de escala en la foto. Un teleobjetivo ayuda a separar el arco del horizonte.",
+      "en": "From Amador, wait for a ship to approach the span to give your photo a sense of scale. A telephoto lens helps isolate the arch against the horizon.",
+      "zh": "在阿马多尔取景时，可等船靠近桥跨再拍，带出尺度感。长焦有助于从地平线背景中突出钢拱。"
+    }
+  },
+  {
+    "slug": "barro-colorado",
+    "group": "canal",
+    "address": "Lago Gatún, Panamá",
+    "source": "stri",
+    "name": {
+      "es": "Isla Barro Colorado",
+      "en": "Barro Colorado Island",
+      "zh": "巴罗科罗拉多岛"
+    },
+    "description": {
+      "es": "El bosque de la isla es una estación de investigación tropical en medio del lago Gatún.",
+      "en": "The island forest is a tropical research station in the middle of Gatún Lake.",
+      "zh": "加通湖中的岛屿森林设有热带研究站。"
+    },
+    "access": {
+      "es": "Consulta con el Smithsonian si hay visitas programadas y sigue sus indicaciones de embarque y acceso.",
+      "en": "Ask the Smithsonian about scheduled visits and follow its access and boarding instructions.",
+      "zh": "向史密森尼热带研究所咨询参观安排，并按其指引登船和入岛。"
+    },
+    "highlight": {
+      "es": "Presenta la reserva antes de desplazarte al muelle Smithsonian. En el recorrido guiado, fíjate en las distintas capas del bosque y deja que el personal marque el ritmo de marcha.",
+      "en": "Arrange the reservation before traveling to the Smithsonian dock. On the guided walk, look for the forest’s different layers and let staff set the pace.",
+      "zh": "先办好预约再前往研究所码头。跟随导览观察森林的不同层次，并按工作人员引导的节奏行走。"
+    }
+  },
+  {
+    "slug": "amador",
+    "group": "city",
+    "address": "Amador, Ciudad de Panamá",
+    "source": "amador",
+    "name": {
+      "es": "Calzada de Amador",
+      "en": "Amador Causeway",
+      "zh": "阿马多尔堤道"
+    },
+    "description": {
+      "es": "La calzada enlaza islas en la boca del canal y abre vistas hacia la bahía y la ciudad.",
+      "en": "The causeway links islands at the canal entrance with views of the bay and skyline.",
+      "zh": "堤道连接运河入口附近的岛屿，可眺望海湾和城市天际线。"
+    },
+    "access": {
+      "es": "Empieza cerca del Biomuseo y continúa por el paseo hacia las islas; deja tiempo para el regreso si vas a pie.",
+      "en": "Start near the Biomuseo and follow the promenade toward the islands; allow time to walk back.",
+      "zh": "可从生物博物馆附近沿步道前往各岛，步行游览记得预留回程时间。"
+    },
+    "highlight": {
+      "es": "Para ver el horizonte, detente en el lado de la bahía. Para observar la entrada del canal, busca un punto abierto mirando hacia el Puente de las Américas.",
+      "en": "Stop on the bay side for the city skyline. For the canal entrance, find an open view toward the Bridge of the Americas.",
+      "zh": "看城市天际线可在海湾一侧停步，观察运河入口则找一处朝向美洲大桥的开阔位置。"
+    }
+  },
+  {
+    "slug": "biomuseo",
+    "group": "city",
+    "address": "Calzada de Amador, Ciudad de Panamá",
+    "source": "bio",
+    "name": {
+      "es": "Biomuseo",
+      "en": "Biomuseo",
+      "zh": "巴拿马生物博物馆"
+    },
+    "description": {
+      "es": "El edificio de Frank Gehry alberga exposiciones sobre el istmo y el intercambio de especies entre continentes.",
+      "en": "Frank Gehry’s building houses exhibitions about the isthmus and the exchange of species between continents.",
+      "zh": "弗兰克·盖里设计的馆舍介绍巴拿马地峡形成及两大陆之间的物种交流。"
+    },
+    "access": {
+      "es": "Revisa las entradas del museo y recorre luego el exterior de la calzada para fotografiar sus cubiertas de colores.",
+      "en": "Check museum admission, then step out onto the causeway to photograph the colorful roofs.",
+      "zh": "先查看博物馆票务，参观后可在堤道上拍摄彩色屋顶。"
+    },
+    "highlight": {
+      "es": "Conecta la explicación de la formación del istmo con las salas sobre biodiversidad. Al salir, distingue en la fachada los planos de color que habías visto desde la calzada.",
+      "en": "Connect the story of the isthmus’s formation with the galleries about biodiversity. Outside, pick out the colored roof planes you saw from the causeway.",
+      "zh": "可把地峡形成的展览与生物多样性展厅串起来看。离馆后再从外面仔细看堤道上就能见到的彩色屋面。"
+    }
+  },
+  {
+    "slug": "punta-culebra",
+    "group": "city",
+    "address": "Isla Naos, Ciudad de Panamá",
+    "source": "culebra",
+    "name": {
+      "es": "Centro Natural Punta Culebra",
+      "en": "Punta Culebra Nature Center",
+      "zh": "蓬塔库莱布拉自然中心"
+    },
+    "description": {
+      "es": "En la isla Naos, las exhibiciones costeras y el bosque seco explican ecosistemas del Pacífico panameño.",
+      "en": "On Naos Island, coastal exhibits and dry forest introduce Panama’s Pacific ecosystems.",
+      "zh": "瑙斯岛上的海岸展区与干燥森林介绍巴拿马太平洋沿岸生态。"
+    },
+    "access": {
+      "es": "Sigue la Calzada de Amador hasta el acceso de Naos y consulta la programación del centro para detenerte en las exhibiciones que te interesen.",
+      "en": "Take the Amador Causeway to the Naos entrance and check the center's program for the exhibits you want to see.",
+      "zh": "沿阿马多尔堤道抵达瑙斯岛入口，先查看自然中心的展区安排。"
+    },
+    "highlight": {
+      "es": "Alterna las exhibiciones marinas con el sendero de bosque seco. Para fotos de animales, espera a que se muevan por sí solos y evita tocar los recintos.",
+      "en": "Combine the marine exhibits with the dry forest walk. Wait for animals to move on their own for photos and avoid touching enclosures.",
+      "zh": "将海洋展览和干燥森林步道安排在同一次游览中。拍动物时等它们自然活动，勿触碰展缸。"
+    }
+  },
+  {
+    "slug": "ancon",
+    "group": "city",
+    "address": "Ancón, Ciudad de Panamá",
+    "source": "ancon",
+    "name": {
+      "es": "Cerro Ancón",
+      "en": "Ancón Hill",
+      "zh": "安孔山"
+    },
+    "description": {
+      "es": "El cerro coronado por la bandera panameña domina el Casco Antiguo y la zona de Balboa.",
+      "en": "Topped by Panama’s flag, the hill overlooks Casco Antiguo and Balboa.",
+      "zh": "山顶飘扬着巴拿马国旗，可俯瞰老城和巴尔博亚。"
+    },
+    "access": {
+      "es": "Usa el acceso señalizado en Ancón, pregunta por el horario del portón y lleva agua para la subida pavimentada.",
+      "en": "Use the signed entrance in Ancón, check the gate hours and take water for the paved climb.",
+      "zh": "从安孔有指示牌的入口出发，先问清闸门开放时间，并带水走铺装上坡路。"
+    },
+    "highlight": {
+      "es": "Empieza temprano para evitar el calor de la subida. En la cima, compara la cuadrícula del Casco Antiguo con las instalaciones portuarias del lado del canal.",
+      "en": "Start early to avoid the heat on the climb. At the top, compare the street grid of Casco Antiguo with the port facilities on the canal side.",
+      "zh": "可趁早上凉快时上山。到顶后，对照看老城区的街巷格局与运河侧的港口设施。"
+    }
+  },
+  {
+    "slug": "panama-viejo",
+    "group": "city",
+    "address": "Vía Cincuentenario, Ciudad de Panamá",
+    "source": "viejo",
+    "name": {
+      "es": "Sitio Arqueológico de Panamá Viejo",
+      "en": "Panamá Viejo Archaeological Site",
+      "zh": "巴拿马古城遗址"
+    },
+    "description": {
+      "es": "Las ruinas y la torre de la antigua catedral marcan el emplazamiento de la ciudad fundada en 1519.",
+      "en": "Ruins and the old cathedral tower mark the site of the city founded in 1519.",
+      "zh": "遗址和古主教座堂塔楼标记着这座城市于1519年初建的位置。"
+    },
+    "access": {
+      "es": "Llega por Vía Cincuentenario y dedica tiempo al museo del sitio antes de recorrer los tramos al aire libre.",
+      "en": "Arrive via Vía Cincuentenario and allow time for the site museum before walking the open-air ruins.",
+      "zh": "从百年纪念大道抵达，先看遗址博物馆，再参观露天遗迹。"
+    },
+    "highlight": {
+      "es": "Desde la torre, ubica el trazado de la ciudad antigua y contrástalo con los edificios modernos. En terreno abierto, deja los tramos más expuestos para las horas menos calurosas.",
+      "en": "From the tower, pick out the old city’s layout against the modern buildings. Save the most exposed stretches for the cooler hours.",
+      "zh": "从塔楼辨认古城街区的布局，对照远处的现代建筑。无遮阴的露天路段可留在较凉快的时段。"
+    }
+  },
+  {
+    "slug": "casco-antiguo",
+    "group": "heritage",
+    "address": "San Felipe, Ciudad de Panamá",
+    "source": "casco",
+    "name": {
+      "es": "Casco Antiguo",
+      "en": "Casco Antiguo",
+      "zh": "巴拿马历史城区"
+    },
+    "description": {
+      "es": "El barrio histórico combina plazas, murallas y arquitectura colonial tras el traslado de la ciudad en el siglo XVII.",
+      "en": "Squares, ramparts and colonial architecture tell the story of the city’s 17th-century relocation.",
+      "zh": "广场、城墙和殖民时期建筑记录了巴拿马城在17世纪迁址后的历史。"
+    },
+    "access": {
+      "es": "Empieza a pie en Plaza de la Independencia y termina en Paseo Esteban Huertas para ver la bahía.",
+      "en": "Start on foot in Plaza de la Independencia and finish at Paseo Esteban Huertas for the bay view.",
+      "zh": "从独立广场步行出发，最后到埃斯特万·韦尔塔斯步道观赏海湾。"
+    },
+    "highlight": {
+      "es": "Haz un circuito entre Independencia, Bolívar y Francia para enlazar arquitectura religiosa, vida cultural y vistas de la bahía. Lleva calzado cómodo para los adoquines.",
+      "en": "Walk a loop linking Independencia, Bolívar and Francia for religious architecture, cultural venues and bay views. Wear shoes suited to cobblestones.",
+      "zh": "可串走独立广场、玻利瓦尔广场和法国广场，沿路看宗教建筑、文化场馆和海湾。石板路适合穿舒适的鞋。"
+    }
+  },
+  {
+    "slug": "museo-del-canal",
+    "group": "heritage",
+    "address": "Plaza de la Independencia, San Felipe",
+    "source": "museocanal",
+    "name": {
+      "es": "Museo del Canal",
+      "en": "Panama Canal Museum",
+      "zh": "巴拿马运河博物馆"
+    },
+    "description": {
+      "es": "Las salas documentan la construcción del canal y su historia política y social desde un edificio histórico del Casco.",
+      "en": "Galleries in a historic Casco building explain the canal’s construction and its political and social history.",
+      "zh": "博物馆位于老城历史建筑内，展览讲述运河建设及其政治和社会历史。"
+    },
+    "access": {
+      "es": "Entra desde Plaza de la Independencia y revisa los horarios de exposición antes de combinar la visita con la catedral.",
+      "en": "Enter from Plaza de la Independencia and check exhibition hours before pairing the visit with the cathedral.",
+      "zh": "从独立广场入馆，若同游主教座堂，可先核对展览开放时间。"
+    },
+    "highlight": {
+      "es": "Busca la transición entre la etapa francesa y la estadounidense en los mapas y documentos. Si después vas a Miraflores, compara esos planos con el movimiento real de las esclusas.",
+      "en": "Use maps and documents to follow the shift from the French to the American construction period. If you go to Miraflores afterward, compare the plans with the locks in operation.",
+      "zh": "从地图和档案中看运河建设如何由法国阶段转至美国阶段。之后若去米拉弗洛雷斯，可以把图纸与船闸实况对照。"
+    }
+  },
+  {
+    "slug": "teatro-nacional",
+    "group": "heritage",
+    "address": "Avenida B, San Felipe",
+    "source": "cultura",
+    "name": {
+      "es": "Teatro Nacional",
+      "en": "National Theatre of Panama",
+      "zh": "巴拿马国家剧院"
+    },
+    "description": {
+      "es": "El teatro del Casco Antiguo conserva pinturas de Roberto Lewis y un auditorio de época republicana.",
+      "en": "The Casco theatre holds paintings by Roberto Lewis and an auditorium from Panama’s early republican era.",
+      "zh": "这座老城剧院保留了罗伯托·刘易斯的绘画和共和国早期的观众厅。"
+    },
+    "access": {
+      "es": "Acércate desde Plaza Bolívar y consulta la cartelera si quieres ver el interior durante una función.",
+      "en": "Approach from Plaza Bolívar and check the program if you want to see the interior during a performance.",
+      "zh": "从玻利瓦尔广场步行前往，想进场看演出可先查询节目单。"
+    },
+    "highlight": {
+      "es": "Desde la plaza, mira la fachada antes de entrar. Si tienes entrada a una función, reserva unos minutos para observar la decoración del auditorio y su techo pintado.",
+      "en": "Look at the façade from the square before entering. If attending a performance, leave time to see the auditorium decoration and painted ceiling.",
+      "zh": "入场前先从广场看建筑立面。若买了演出票，预留几分钟观察观众厅装饰和彩绘天花板。"
+    }
+  },
+  {
+    "slug": "plaza-francia",
+    "group": "heritage",
+    "address": "Las Bóvedas, San Felipe",
+    "source": "casco",
+    "name": {
+      "es": "Plaza de Francia",
+      "en": "Plaza de Francia",
+      "zh": "法国广场"
+    },
+    "description": {
+      "es": "El obelisco recuerda la etapa francesa del canal, junto al antiguo recinto defensivo de Las Bóvedas.",
+      "en": "The obelisk commemorates the French canal effort beside the former Las Bóvedas defenses.",
+      "zh": "方尖碑纪念法国参与开凿运河，旁边是拉斯博韦达斯防御遗迹。"
+    },
+    "access": {
+      "es": "Sigue hasta el extremo de San Felipe y sube al Paseo Esteban Huertas para completar el paseo por la muralla.",
+      "en": "Head to the tip of San Felipe and climb to Paseo Esteban Huertas to finish the walk along the wall.",
+      "zh": "走到圣费利佩半岛尽头，再登上埃斯特万·韦尔塔斯步道沿城墙散步。"
+    },
+    "highlight": {
+      "es": "Mira el obelisco desde el nivel de la plaza y vuelve a encuadrarlo desde el paseo alto. El segundo ángulo deja ver la relación entre las defensas y la bahía.",
+      "en": "See the obelisk from plaza level, then frame it again from the upper promenade. The higher angle shows how the defenses relate to the bay.",
+      "zh": "先在广场地面看方尖碑，再到上方步道取景。高处能看清旧防御工事与海湾的相对位置。"
+    }
+  },
+  {
+    "slug": "catedral-metropolitana",
+    "group": "heritage",
+    "address": "Plaza de la Independencia, San Felipe",
+    "source": "archdiocese",
+    "name": {
+      "es": "Catedral Basílica Santa María la Antigua",
+      "en": "Metropolitan Cathedral Basilica",
+      "zh": "圣玛利亚大都会主教座堂"
+    },
+    "description": {
+      "es": "Las dos torres y la fachada de piedra enmarcan la plaza principal del barrio histórico.",
+      "en": "Twin towers and a stone façade frame the main square of the historic quarter.",
+      "zh": "双塔与石质立面构成老城主广场的一侧。"
+    },
+    "access": {
+      "es": "Llega a pie por Plaza de la Independencia; acomoda la visita interior al horario de culto.",
+      "en": "Arrive on foot via Plaza de la Independencia and plan interior visits around worship services.",
+      "zh": "从独立广场步行抵达，入内参观以礼拜时段安排为准。"
+    },
+    "highlight": {
+      "es": "Aléjate hacia el centro de la plaza para ver las dos torres en el mismo encuadre. Si hay misa, mantén la visita exterior y vuelve después del oficio.",
+      "en": "Step toward the middle of the square to frame both towers together. If Mass is underway, stay outside and return after the service.",
+      "zh": "退到广场中央可以把双塔拍在同一画面。如正举行弥撒，可先在外参观，礼拜结束后再回来。"
+    }
+  },
+  {
+    "slug": "mercado-mariscos",
+    "group": "city",
+    "address": "Avenida Balboa, Ciudad de Panamá",
+    "source": "market",
+    "name": {
+      "es": "Mercado de Mariscos",
+      "en": "Seafood Market",
+      "zh": "巴拿马城海鲜市场"
+    },
+    "description": {
+      "es": "Los puestos de pescado y los comedores de ceviche muestran dos caras del mercado junto a la bahía.",
+      "en": "Fish counters and ceviche stalls show two sides of the market beside the bay.",
+      "zh": "海湾旁的市场一边卖鱼获，一边供应酸橘汁腌海鲜。"
+    },
+    "access": {
+      "es": "Acércate desde la Cinta Costera por los cruces peatonales y pregunta el precio antes de pedir en los comedores.",
+      "en": "Use pedestrian crossings from the Cinta Costera and ask for prices before ordering at the food stalls.",
+      "zh": "从滨海步道经人行横道抵达，在餐饮摊位点餐前先问价。"
+    },
+    "highlight": {
+      "es": "Comienza por los puestos si quieres conocer los productos del día. Después elige el comedor según su menú y continúa hacia el paseo costero.",
+      "en": "Start with the stalls to see the day’s catch. Then choose a dining counter by its menu and continue toward the waterfront.",
+      "zh": "可先到摊位看看当日鱼获，再按菜单挑一家用餐，之后继续走滨海步道。"
+    }
+  },
+  {
+    "slug": "cinta-costera",
+    "group": "city",
+    "address": "Avenida Balboa, Ciudad de Panamá",
+    "source": "tour",
+    "name": {
+      "es": "Cinta Costera",
+      "en": "Cinta Costera Waterfront",
+      "zh": "巴拿马城滨海步道"
+    },
+    "description": {
+      "es": "El paseo público bordea la bahía frente a los rascacielos de Avenida Balboa.",
+      "en": "The public promenade follows the bay opposite the high-rises of Avenida Balboa.",
+      "zh": "公共步道沿海湾延伸，对面是巴尔博亚大道的高楼。"
+    },
+    "access": {
+      "es": "Escoge el tramo de Avenida Balboa para caminar entre la bahía y la ciudad; al atardecer, reserva tiempo para los cruces al Casco.",
+      "en": "Walk the Avenida Balboa section between the bay and the city; at dusk, allow time at crossings toward Casco.",
+      "zh": "可选巴尔博亚大道旁的步道，傍晚去老城时预留过街时间。"
+    },
+    "highlight": {
+      "es": "Al ir hacia el Casco, busca un tramo con vista al perfil de San Felipe. Hacia Punta Paitilla, la perspectiva gira hacia las torres modernas al otro lado del paseo.",
+      "en": "Toward Casco, look for an open stretch with a view of San Felipe. Toward Punta Paitilla the view turns to modern towers beyond the promenade.",
+      "zh": "向老城走可挑开阔路段看圣费利佩天际线；去蓬塔帕蒂利亚方向，视野则转向步道另一侧的现代高楼。"
+    }
+  },
+  {
+    "slug": "museo-mola",
+    "group": "heritage",
+    "address": "Calle José de Obaldía, San Felipe",
+    "source": "mumo",
+    "name": {
+      "es": "Museo de la Mola",
+      "en": "Mola Museum",
+      "zh": "莫拉织物博物馆"
+    },
+    "description": {
+      "es": "Las exposiciones explican cómo las mujeres guna cosen capas de tela para construir diseños de mola.",
+      "en": "Exhibits show how Guna women stitch layers of fabric to create mola designs.",
+      "zh": "展览介绍古纳女性如何缝合多层织物，制作莫拉图案。"
+    },
+    "access": {
+      "es": "Busca la entrada en el Casco y empieza por la explicación de la técnica para reconocer las capas en las piezas expuestas.",
+      "en": "Find the Casco entrance and start with the technique display so you can recognize the layers in the finished pieces.",
+      "zh": "在老城区找到馆门，先看技法展，再试着辨认展品中的布料层次。"
+    },
+    "highlight": {
+      "es": "Compara un diseño geométrico con otro figurativo para ver cómo el corte y la superposición cambian la profundidad del dibujo. Consulta las reglas antes de fotografiar piezas.",
+      "en": "Compare a geometric design with a figurative one to see how cutting and layering affect the design’s depth. Check museum rules before photographing the pieces.",
+      "zh": "可对照几何图样与具象图样，看剪裁和叠层怎样形成深浅。拍摄展品前先查看馆内规定。"
+    }
+  },
+  {
+    "slug": "museo-libertad",
+    "group": "city",
+    "address": "Amador, Ciudad de Panamá",
+    "source": "libertad",
+    "name": {
+      "es": "Museo de la Libertad y los Derechos Humanos",
+      "en": "Museum of Freedom and Human Rights",
+      "zh": "自由与人权博物馆"
+    },
+    "description": {
+      "es": "Las exposiciones de Amador exploran derechos humanos y memoria democrática en Panamá.",
+      "en": "The Amador exhibitions explore human rights and democratic memory in Panama.",
+      "zh": "阿马多尔的这座博物馆探讨巴拿马的人权与民主历史。"
+    },
+    "access": {
+      "es": "Comprueba los horarios del museo y organiza la parada durante un recorrido por la Calzada de Amador.",
+      "en": "Check the museum’s hours and include it as a stop on an Amador Causeway outing.",
+      "zh": "查询开放时间后，可把这里安排为阿马多尔堤道行程的一站。"
+    },
+    "highlight": {
+      "es": "Deja tiempo para leer los testimonios y los paneles de contexto. Desde el exterior, observa la geometría del edificio antes de seguir hacia los demás museos de Amador.",
+      "en": "Allow time for the testimonies and context panels. Outside, look at the building’s geometry before continuing to Amador’s other museums.",
+      "zh": "留出时间读见证资料和背景说明。离馆可观察馆舍外部的几何造型，再前往阿马多尔的其他博物馆。"
+    }
+  },
+  {
+    "slug": "portobelo",
+    "group": "caribbean",
+    "address": "Bahía de Portobelo, Colón",
+    "source": "unesco",
+    "name": {
+      "es": "Conjunto fortificado de Portobelo",
+      "en": "Portobelo Fortifications",
+      "zh": "波托韦洛防御工事"
+    },
+    "description": {
+      "es": "Los fuertes de la bahía custodiaron el puerto caribeño de la ruta colonial.",
+      "en": "Bayfront forts guarded the colonial trading route’s Caribbean port.",
+      "zh": "海湾堡垒曾守卫殖民贸易路线在加勒比海一侧的港口。"
+    },
+    "access": {
+      "es": "Desde Colón sigue la carretera hacia Portobelo y recorre a pie las defensas frente al pueblo, respetando las áreas cerradas.",
+      "en": "From Colón follow the Portobelo road and walk the defenses facing town, observing any closures.",
+      "zh": "从科隆沿公路到波托韦洛，步行参观面向小镇的防御工事，避开封闭区域。"
+    },
+    "highlight": {
+      "es": "Empieza junto a la batería de San Jerónimo y observa cómo sus cañoneras miran al agua. La posición ayuda a entender por qué el sistema defensivo rodeaba la bahía.",
+      "en": "Start by the San Jerónimo battery and look at how its gun openings face the water. Its position explains why the defenses encircled the bay.",
+      "zh": "可先到圣赫罗尼莫炮台，看炮眼怎样面向水面。炮台的位置能帮助理解防御工事为何沿海湾布置。"
+    }
+  },
+  {
+    "slug": "san-lorenzo",
+    "group": "caribbean",
+    "address": "Desembocadura del Río Chagres, Colón",
+    "source": "unesco",
+    "name": {
+      "es": "Fuerte San Lorenzo",
+      "en": "Fort San Lorenzo",
+      "zh": "圣洛伦索堡"
+    },
+    "description": {
+      "es": "El fuerte se alza sobre la desembocadura del Chagres, donde el río entra al Caribe.",
+      "en": "The fort rises above the mouth of the Chagres where it meets the Caribbean.",
+      "zh": "堡垒立在查格雷斯河注入加勒比海的河口上方。"
+    },
+    "access": {
+      "es": "Planifica el acceso por el sector de Sherman y consulta los avisos de ingreso antes de salir de Colón.",
+      "en": "Plan the approach through the Sherman area and check access notices before leaving Colón.",
+      "zh": "从科隆出发前查看入场公告，并安排经谢尔曼一带前往。"
+    },
+    "highlight": {
+      "es": "Desde los espacios habilitados, mira río arriba y luego hacia el Caribe. Ese cambio de perspectiva explica el control que daba el promontorio sobre ambas rutas de agua.",
+      "en": "From designated areas, look upstream and then toward the Caribbean. The changing view shows how the headland commanded both water approaches.",
+      "zh": "在开放区域先往上游看，再转向加勒比海，就能理解岬角如何同时控制两条水上通路。"
+    }
+  },
+  {
+    "slug": "iglesia-san-felipe",
+    "group": "caribbean",
+    "address": "Centro de Portobelo, Colón",
+    "source": "porto",
+    "name": {
+      "es": "Iglesia de San Felipe de Portobelo",
+      "en": "Church of San Felipe, Portobelo",
+      "zh": "波托韦洛圣费利佩教堂"
+    },
+    "description": {
+      "es": "El templo de Portobelo alberga la imagen del Cristo Negro, centro de una peregrinación de octubre.",
+      "en": "Portobelo’s church houses the Black Christ, the focus of an October pilgrimage.",
+      "zh": "教堂供奉的黑基督像是当地十月朝圣活动的中心。"
+    },
+    "access": {
+      "es": "Desde el centro de Portobelo acércate a pie y deja más tiempo para llegar durante la peregrinación.",
+      "en": "Walk from central Portobelo and allow extra time for access during the pilgrimage.",
+      "zh": "从波托韦洛镇中心步行前往，朝圣活动期间应预留更多通行时间。"
+    },
+    "highlight": {
+      "es": "Mira primero la fachada desde la calle para situar el templo en el pueblo. Si la iglesia está abierta, cede el paso a los fieles y ajusta la visita al culto.",
+      "en": "Start with the façade from the street to see how the church sits in town. If it is open, give worshippers room and plan around services.",
+      "zh": "先从街上看教堂立面及其在镇中的位置。教堂开放时给信众让路，并按礼拜安排参观。"
+    }
+  },
+  {
+    "slug": "gatun-dam",
+    "group": "canal",
+    "address": "Gatún, Colón",
+    "source": "acp",
+    "name": {
+      "es": "Represa de Gatún",
+      "en": "Gatún Dam",
+      "zh": "加通大坝"
+    },
+    "description": {
+      "es": "La represa retiene las aguas del Chagres y ayuda a mantener el nivel del lago del canal.",
+      "en": "The dam holds back the Chagres River and helps maintain the level of the canal lake.",
+      "zh": "大坝拦蓄查格雷斯河水，帮助维持运河湖泊水位。"
+    },
+    "access": {
+      "es": "Para ver la infraestructura, consulta recorridos autorizados del sector de Gatún y respeta los controles de acceso.",
+      "en": "For a view of the infrastructure, check authorized tours in the Gatún area and follow access controls.",
+      "zh": "想观察坝体可查询加通一带的获准游览路线，遵守出入管制。"
+    },
+    "highlight": {
+      "es": "Distingue el vertedero, que permite liberar agua, de las esclusas, que trasladan barcos entre niveles. Para conocer el tramo por dentro, prioriza los centros de visitantes autorizados.",
+      "en": "Distinguish the spillway, which releases water, from the locks, which move ships between levels. Use authorized visitor centers to learn about the canal works.",
+      "zh": "区分泄水的溢洪道和让船舶升降的船闸。想深入了解设施，优先选择获准接待游客的中心。"
+    }
+  },
+  {
+    "slug": "monumento-goethals",
+    "group": "city",
+    "address": "Balboa, Ciudad de Panamá",
+    "source": "goethals",
+    "name": {
+      "es": "Monumento a Goethals",
+      "en": "Goethals Monument",
+      "zh": "戈瑟尔斯纪念碑"
+    },
+    "description": {
+      "es": "El monumento de Balboa honra al ingeniero que dirigió la fase estadounidense de construcción del canal.",
+      "en": "The Balboa monument honors the engineer who led the American construction phase of the canal.",
+      "zh": "巴尔博亚的这座纪念碑纪念主持运河美国建设阶段的工程师。"
+    },
+    "access": {
+      "es": "Acércate a pie desde el entorno del Edificio de la Administración del Canal para ver su emplazamiento al pie de la colina.",
+      "en": "Approach on foot from the Canal Administration Building area to see the monument at the foot of the hill.",
+      "zh": "可从运河管理大楼一带步行接近，观察纪念碑在山坡下的位置。"
+    },
+    "highlight": {
+      "es": "Desde la base de las escalinatas, encuadra el monumento con la ladera detrás. Luego aléjate hacia Balboa para apreciar su eje con el Edificio de la Administración.",
+      "en": "From the base of the steps, frame the monument with the hillside behind it. Then move back toward Balboa to see its alignment with the Administration Building.",
+      "zh": "从台阶下可把纪念碑和背后的山坡纳入画面；再向巴尔博亚方向退远，看纪念碑与运河管理大楼的轴线关系。"
+    }
+  }
+]

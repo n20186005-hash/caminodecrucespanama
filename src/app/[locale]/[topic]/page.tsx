@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
-import { getTranslations } from 'next-intl/server';
+import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import { SITE } from '@/lib/site';
 import TopicPage from '@/components/TopicPage';
@@ -73,6 +73,7 @@ export default async function TopicRoute({
 }) {
   const { locale, topic } = await params;
   if (!TOPIC_SET.has(topic)) notFound();
+  setRequestLocale(locale);
 
   const t = await getTranslations({ locale, namespace: 'topics' });
   const data = {
@@ -98,7 +99,7 @@ export default async function TopicRoute({
       {
         '@type': 'ListItem',
         position: 1,
-        name: 'Home',
+        name: SITE.fullName,
         item: `${SITE.url}/${locale}`,
       },
       {

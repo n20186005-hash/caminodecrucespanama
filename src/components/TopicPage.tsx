@@ -1,3 +1,6 @@
+import type { Locale } from '@/i18n/routing';
+import { nearbyLabels, nearbyTitle, sources } from '@/lib/nearby';
+import Reviews from './Reviews';
 import { SITE } from '@/lib/site';
 
 export interface TopicData {
@@ -24,13 +27,15 @@ export default function TopicPage({
   data: TopicData;
   siblings: Sibling[];
 }) {
+  const language = locale as Locale;
+  const labels = nearbyLabels;
   return (
     <main>
       <section className="section-padding">
         <div className="max-w-3xl mx-auto">
           <nav aria-label="breadcrumb" className="text-sm mb-6" style={{ color: 'var(--text-muted)' }}>
             <a href={`/${locale}`} style={{ color: 'var(--accent)' }}>
-              {SITE.name}
+              {SITE.fullName}
             </a>
             <span className="mx-2">/</span>
             <span>{data.title}</span>
@@ -54,6 +59,19 @@ export default function TopicPage({
             {data.intro}
           </p>
 
+          <section className="mb-10 space-y-3">
+            <h2 className="font-display text-xl font-semibold">{labels.information[language]}</h2>
+            <dl className="grid grid-cols-[max-content_1fr] gap-x-4 gap-y-2">
+              <dt className="font-medium">{labels.address[language]}</dt>
+              <dd><a className="underline" href={SITE.mapsShareUrl}>{SITE.displayAddress}</a></dd>
+              <dt className="font-medium">{labels.operator[language]}</dt>
+              <dd><a className="underline" href={SITE.managementUrl}>{sources.mi.operator?.[language]}</a></dd>
+            </dl>
+            <a className="inline-block underline" href={topic === 'comoLlegar' ? SITE.mapsShareUrl : `/${locale}/comoLlegar/`}>
+              {topic === 'comoLlegar' ? labels.map[language] : labels.visit[language]}
+            </a>
+          </section>
+
           <div className="space-y-8">
             {data.sections.map((s, i) => (
               <div key={i}>
@@ -69,6 +87,7 @@ export default function TopicPage({
               </div>
             ))}
           </div>
+          <a className="mt-8 inline-block underline" href={`/${locale}/nearby/`}>{nearbyTitle[language]}</a>
         </div>
       </section>
 
@@ -102,6 +121,8 @@ export default function TopicPage({
         </div>
       </section>
 
+      <Reviews />
+
       {siblings.length > 0 && (
         <section className="section-padding">
           <div className="max-w-3xl mx-auto">
@@ -109,7 +130,7 @@ export default function TopicPage({
               className="font-display text-xl font-semibold mb-4"
               style={{ color: 'var(--text-primary)' }}
             >
-              {SITE.name}
+              {SITE.fullName}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {siblings.map((s) => (

@@ -1,0 +1,52 @@
+{
+  "summit": {
+    "id": "ChIJSZKRQspYq48ReWkzuXQEaMk",
+    "rating": 4.4,
+    "count": 4883
+  },
+  "chagres": {
+    "id": "ChIJXcE-n6pLq48R3i85lN1NUjE",
+    "rating": 4.6,
+    "count": 1395
+  },
+  "miraflores": {
+    "id": "ChIJZ0w5Lk2mrI8RRkUdX6_3je4",
+    "rating": 4.6,
+    "count": 26249
+  },
+  "barro-colorado": {
+    "id": "ChIJzc_fFBZkq48R8lfm5tAs6y4",
+    "rating": 4.9,
+    "count": 26
+  },
+  "punta-culebra": {
+    "id": "ChIJdz7HUAivrI8RkhRNI6pGCpY",
+    "rating": 4.6,
+    "count": 1775
+  },
+  "panama-viejo": {
+    "id": "ChIJiVtmmaKprI8RqLILNCnerPU",
+    "rating": 4.6,
+    "count": 296
+  },
+  "teatro-nacional": {
+    "id": "ChIJ7xpfTsuorI8RFywhsz6fIfI",
+    "rating": 4.7,
+    "count": 1961
+  },
+  "plaza-francia": {
+    "id": "ChIJHQLBgjSvrI8RQlIeNUhOvy4",
+    "rating": 4.6,
+    "count": 8780
+  },
+  "iglesia-san-felipe": {
+    "id": "ChIJC0SVi6Y8q48RZsHCbWRKRgY",
+    "rating": 4.6,
+    "count": 582
+  },
+  "monumento-goethals": {
+    "id": "ChIJ4wqZ56uorI8RfuGqpupdnf8",
+    "rating": 4.8,
+    "count": 1339
+  }
+}

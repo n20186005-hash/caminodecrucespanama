@@ -1,0 +1,182 @@
+{
+  "agua-clara": {
+    "file": "/nearby/agua-clara.webp",
+    "source": "https://www.marlonitorres.com/blog/2018/02/01/agua-clara-locks-visitor-center-at-the-panama-canal",
+    "width": 1000,
+    "height": 749
+  },
+  "amador": {
+    "file": "/nearby/amador.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Isla_Naos_e_Isla_Perico.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "americas": {
+    "file": "/nearby/americas.webp",
+    "source": "https://megaconstrucciones.net/?construccion=puente-americas",
+    "width": 800,
+    "height": 600
+  },
+  "ancon": {
+    "file": "/nearby/ancon.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Bandera_de_Panam%C3%A1_en_el_Cerro_Anc%C3%B3n.jpg",
+    "width": 1200,
+    "height": 900
+  },
+  "barro-colorado": {
+    "file": "/nearby/barro-colorado.webp",
+    "source": "https://stri.si.edu/facility/barro-colorado",
+    "width": 1200,
+    "height": 717
+  },
+  "biomuseo": {
+    "file": "/nearby/biomuseo.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Biomuseo_rear_stereo_pair_R.agr_%28cropped%29.jpg",
+    "width": 1200,
+    "height": 782
+  },
+  "casco-antiguo": {
+    "file": "/nearby/casco-antiguo.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Casco_Antiguo_%28San_Felipe%29_-_Pamama.jpg",
+    "width": 1200,
+    "height": 900
+  },
+  "catedral-metropolitana": {
+    "file": "/nearby/catedral-metropolitana.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Panama_Catedral_Metropolitana.jpg",
+    "width": 611,
+    "height": 768
+  },
+  "centenario": {
+    "file": "/nearby/centenario.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Centenario1_%281%29.jpg",
+    "width": 501,
+    "height": 326
+  },
+  "chagres": {
+    "file": "/nearby/chagres.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Chagres.jpg",
+    "width": 604,
+    "height": 453
+  },
+  "cinta-costera": {
+    "file": "/nearby/cinta-costera.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Cinta_Costera_Panam%C3%A1.jpg",
+    "width": 1200,
+    "height": 900
+  },
+  "gamboa": {
+    "file": "/nearby/gamboa.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Gamboa_and_the_Canal_%28Jan_2003%29.jpg",
+    "width": 1000,
+    "height": 601
+  },
+  "gatun-dam": {
+    "file": "/nearby/gatun-dam.webp",
+    "source": "https://elfarodelcanal.com/prueba-de-vertido-adelantada/",
+    "width": 1024,
+    "height": 683
+  },
+  "gatun-lake": {
+    "file": "/nearby/gatun-lake.webp",
+    "source": "https://www.tvn-2.com/nacionales/lago-gatun-proximo-alcanzar-capacidad-almacenamiento-agua-canal-de-panama_1_2167265.html",
+    "width": 880,
+    "height": 495
+  },
+  "iglesia-san-felipe": {
+    "file": "/nearby/iglesia-san-felipe.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Iglsia_San_Felipe.JPG",
+    "width": 1200,
+    "height": 900
+  },
+  "mercado-mariscos": {
+    "file": "/nearby/mercado-mariscos.webp",
+    "source": "https://camino-libre.jp/articles/en/panama",
+    "width": 1200,
+    "height": 900
+  },
+  "metropolitano": {
+    "file": "/nearby/metropolitano.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Metropolitan_Natural_Park%2C_Panama_City.jpg",
+    "width": 1200,
+    "height": 705
+  },
+  "miraflores": {
+    "file": "/nearby/miraflores.webp",
+    "source": "https://www.canalmuseum.com/canalphotos/canal-visitor-center-0115.html",
+    "width": 640,
+    "height": 480
+  },
+  "monumento-goethals": {
+    "file": "/nearby/monumento-goethals.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Monumento_a_Goethals-vertical.jpg",
+    "width": 675,
+    "height": 900
+  },
+  "museo-del-canal": {
+    "file": "/nearby/museo-del-canal.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:La_Historia_del_Canal_de_Panam%C3%A1%2C_en_un_solo_lugar.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "museo-libertad": {
+    "file": "/nearby/museo-libertad.webp",
+    "source": "https://mallolarquitectos.com/work/museo-de-la-libertad/",
+    "width": 1200,
+    "height": 703
+  },
+  "museo-mola": {
+    "file": "/nearby/museo-mola.webp",
+    "source": "https://museodelamola.org/actividades/",
+    "width": 815,
+    "height": 523
+  },
+  "panama-viejo": {
+    "file": "/nearby/panama-viejo.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Torre_de_panama_viejo.jpg",
+    "width": 600,
+    "height": 900
+  },
+  "plaza-francia": {
+    "file": "/nearby/plaza-francia.webp",
+    "source": "https://www.plazadefranciapanama.com/es",
+    "width": 1200,
+    "height": 900
+  },
+  "portobelo": {
+    "file": "/nearby/portobelo.webp",
+    "source": "https://www.expedia.com/es/Fuerte-San-Jeronimo-Portobelo.d553248621532964862.Guia-Turistica",
+    "width": 1200,
+    "height": 800
+  },
+  "punta-culebra": {
+    "file": "/nearby/punta-culebra.webp",
+    "source": "https://www.organojudicial.gob.pa/excursion-al-centro-natural-punta-culebra",
+    "width": 800,
+    "height": 533
+  },
+  "san-lorenzo": {
+    "file": "/nearby/san-lorenzo.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Toma_a%C3%A9rea_del_Fuerte_San_Lorenzo.jpg",
+    "width": 1200,
+    "height": 900
+  },
+  "soberania": {
+    "file": "/nearby/soberania.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_ggallice_-_Rainforest_%281%29.jpg",
+    "width": 1200,
+    "height": 800
+  },
+  "summit": {
+    "file": "/nearby/summit.webp",
+    "source": "https://www.excelenciaspanama.com/noticia/la-joya-verde-de-summit",
+    "width": 800,
+    "height": 533
+  },
+  "teatro-nacional": {
+    "file": "/nearby/teatro-nacional.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Teatro_Nacional_-_Flickr_-_Chito.jpg",
+    "width": 1200,
+    "height": 800
+  }
+}
